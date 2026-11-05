@@ -319,7 +319,13 @@ static void MX_GPIO_Init(void)
   HAL_GPIO_Init(ADC_SAMPLE_GPIO_Port, &GPIO_InitStruct);
 
   /* EXTI interrupt init*/
+  
+#ifdef VG_FREERTOS
+  HAL_NVIC_SetPriority(EXTI4_15_IRQn, 3, 0);
+#else
   HAL_NVIC_SetPriority(EXTI4_15_IRQn, 0, 0);
+#endif
+  
   HAL_NVIC_EnableIRQ(EXTI4_15_IRQn);
 
 /* USER CODE BEGIN MX_GPIO_Init_2 */

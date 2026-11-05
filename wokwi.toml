@@ -1,6 +1,6 @@
 [wokwi]
 version = 1
-firmware = 'firmware/build/firmware.hex'
-elf = 'firmware/build/firmware.elf'
-rfc2217ServerPort = 4136
-vcdFile = 'docs/captures/lab3/vendguard-current.vcd'
+firmware = "docs/firmware/lab4/firmware.hex"
+elf = "docs/firmware/lab4/firmware.elf"
+rfc2217ServerPort = 48447
+vcdFile = 'local/demo/recording.vcd'

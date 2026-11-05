@@ -1,6 +1,9 @@
 #include "board.h"
 #include "main.h"
 #include "instrument.h"
+#ifdef VG_FREERTOS
+#include "rtos.h"
+#endif
 extern ADC_HandleTypeDef hadc1;
 extern I2C_HandleTypeDef hi2c1;
 extern UART_HandleTypeDef huart2;
@@ -9,7 +12,16 @@ static char console_rx[64];
 static uint32_t console_stamp[64];
 static volatile uint32_t rx_dropped, rx_overrun, pir_dropped;
 static uint32_t tx_timeouts, tx_errors;
+#ifdef VG_FREERTOS
+static uint32_t last_tx_us;
+#endif
 static uint32_t pir_edges[16];
+#ifdef VG_FREERTOS
+static uint32_t pir_irq_edges[16],dequeued_pir_irq;
+static volatile uint32_t pir_irq_entered;
+void board_pir_irq_enter(void) {pir_irq_entered=vg_now();}
+uint32_t board_customer_irq_time(void) {return dequeued_pir_irq;}
+#endif
 static volatile uint8_t pir_in, pir_out;
 /* RM0490 I2C: program CR2 in one write, avoiding intermediate START states. */
 static void wire_pause(void)
@@ -96,12 +108,36 @@ bool board_light(uint16_t *counts)
 bool board_customer(void) { return HAL_GPIO_ReadPin(PIR_GPIO_Port, PIR_Pin) == GPIO_PIN_SET; }
 void board_console_start(void)
 {
+  
+#ifdef VG_FREERTOS
+  HAL_NVIC_SetPriority(USART2_IRQn, 3, 0);
+#else
   HAL_NVIC_SetPriority(USART2_IRQn, 1, 0);
+#endif
+  
   HAL_NVIC_EnableIRQ(USART2_IRQn);
   __HAL_UART_ENABLE_IT(&huart2, UART_IT_RXNE);
 }
 int board_console_putchar(int ch)
 {
+#ifdef VG_FREERTOS
+  /* The sole console task owns TX. HAL's per-byte TC wait previously lost
+   * bytes under load. TXE gates every write; TC is awaited only at line end. */
+  /* Preserve the physical 115200 8N1 frame budget even when this simulator
+   * leaves TXE asserted before its previous byte is emitted. */
+  while((uint32_t)(vg_now()-last_tx_us)<88U) {}
+  uint32_t started=HAL_GetTick();
+  while(!(USART2->ISR&USART_ISR_TXE_TXFNF)) {
+    if((uint32_t)(HAL_GetTick()-started)>2U){++tx_timeouts;return -1;}
+  }
+  USART2->TDR=(uint8_t)ch;
+  last_tx_us=vg_now();
+  if(ch=='\n') {
+    while(!(USART2->ISR&USART_ISR_TC)) {
+      if((uint32_t)(HAL_GetTick()-started)>2U){++tx_timeouts;break;}
+    }
+  }
+#else
   uint8_t byte = (uint8_t)ch;
   /* A missing TC must not hold the foreground forever. HAL uses a strict
    * tick difference > timeout, so 2 ticks can span up to about 3 ms. */
@@ -113,6 +149,7 @@ int board_console_putchar(int ch)
     __HAL_UART_ENABLE_IT(&huart2,UART_IT_RXNE);
     return -1;
   }
+#endif
   return ch;
 }
 void board_tx_stats(uint32_t *timeouts, uint32_t *errors)
@@ -147,11 +184,21 @@ void HAL_GPIO_EXTI_Rising_Callback(uint16_t pin)
   if (pin != PIR_Pin) return;
   uint8_t next = (uint8_t)((pir_in+1U)%16U);
   if (next == pir_out) { ++pir_dropped; return; }
-  pir_edges[pir_in] = vg_now(); pir_in = next;
+  pir_edges[pir_in] = vg_now();
+#ifdef VG_FREERTOS
+  pir_irq_edges[pir_in]=pir_irq_entered;
+#endif
+  pir_in = next;
+#ifdef VG_FREERTOS
+  vg_customer_wake();
+#endif
 }
 bool board_customer_event(uint32_t *us)
 {
   if (pir_in == pir_out) return false;
+#ifdef VG_FREERTOS
+  dequeued_pir_irq=pir_irq_edges[pir_out];
+#endif
   *us = pir_edges[pir_out]; pir_out = (uint8_t)((pir_out+1U)%16U); return true;
 }
 void board_rx_stats(uint32_t *dropped, uint32_t *overrun, uint32_t *edges)

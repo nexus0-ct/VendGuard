@@ -13,6 +13,8 @@ void board_console_irq(void);
 bool board_console_byte(char *ch);
 bool board_console_timed(char *ch, uint32_t *us);
 bool board_customer_event(uint32_t *us);
+void board_pir_irq_enter(void);
+uint32_t board_customer_irq_time(void);
 void board_rx_stats(uint32_t *dropped, uint32_t *overrun, uint32_t *edges);
 void board_console_discard(void);
 void board_heartbeat(void);

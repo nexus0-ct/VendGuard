@@ -11,8 +11,24 @@ void vg_clock_init(void)
   TIM3->CR1 = 0; TIM3->PSC = SystemCoreClock/1000000U-1U;
   TIM3->ARR = 65535; TIM3->EGR = TIM_EGR_UG; TIM3->SR = 0;
   timer_epoch = 0; TIM3->CNT = 0; TIM3->DIER = TIM_DIER_UIE;
-  HAL_NVIC_SetPriority(TIM3_IRQn,0,0); HAL_NVIC_EnableIRQ(TIM3_IRQn);
+  
+#ifdef VG_FREERTOS
+  HAL_NVIC_SetPriority(TIM3_IRQn,3,0);
+#else
+  HAL_NVIC_SetPriority(TIM3_IRQn,0,0);
+#endif
+   HAL_NVIC_EnableIRQ(TIM3_IRQn);
+#ifdef VG_HAL_TIM3_COMPARE
+  TIM3->CCR1=1000;TIM3->DIER|=TIM_DIER_CC1IE;
+#endif
   TIM3->CR1 = TIM_CR1_CEN;
+#ifdef VG_HAL_TIM14
+  __HAL_RCC_TIM14_CLK_ENABLE();
+  TIM14->CR1=0;TIM14->PSC=SystemCoreClock/1000000U-1U;TIM14->ARR=999;
+  TIM14->EGR=TIM_EGR_UG;TIM14->SR=0;TIM14->CNT=0;TIM14->DIER=TIM_DIER_UIE;
+  HAL_NVIC_SetPriority(TIM14_IRQn,3,0);HAL_NVIC_EnableIRQ(TIM14_IRQn);
+  TIM14->CR1=TIM_CR1_CEN;
+#endif
   __HAL_RCC_GPIOA_CLK_ENABLE();
   GPIO_InitTypeDef pins = {0};
   pins.Pin = GPIO_PIN_6 | GPIO_PIN_7 | GPIO_PIN_8;
@@ -21,7 +37,15 @@ void vg_clock_init(void)
 }
 void TIM3_IRQHandler(void)
 {
-  if (TIM3->SR & TIM_SR_UIF) { TIM3->SR = 0; timer_epoch += 65536U; }
+  if (TIM3->SR & TIM_SR_UIF) { TIM3->SR &= ~TIM_SR_UIF; timer_epoch += 65536U; }
+#ifdef VG_HAL_TIM3_COMPARE
+  if (TIM3->SR & TIM_SR_CC1IF) {
+    TIM3->SR &= ~TIM_SR_CC1IF;
+    uint32_t steps=1U+(uint16_t)(TIM3->CNT-TIM3->CCR1)/1000U;
+    TIM3->CCR1=(uint16_t)(TIM3->CCR1+steps*1000U);
+    uwTick+=steps;
+  }
+#endif
 }
 static uint64_t clock_snapshot(void)
 {
@@ -91,6 +115,19 @@ vg_nvm_t vg_internal_flash(void)
 { return (vg_nvm_t){NULL,flash_read,flash_erase,flash_program}; }
 vg_heap_t vg_heap_read(void)
 {
+#ifdef VG_FREERTOS
+  extern unsigned vg_c_heap_bytes(void);
+  unsigned bytes=vg_c_heap_bytes();
+  return (vg_heap_t){bytes,bytes,0};
+#else
   struct mallinfo h = mallinfo();
   return (vg_heap_t){(unsigned)h.arena,(unsigned)h.uordblks,(unsigned)h.fordblks};
+#endif
 }
+
+#ifdef VG_HAL_TIM14
+void TIM14_IRQHandler(void)
+{
+  if(TIM14->SR&TIM_SR_UIF){TIM14->SR=0;HAL_IncTick();}
+}
+#endif

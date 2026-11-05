@@ -9,7 +9,7 @@ image:
 build: image
 	docker run --rm -v "$(CURDIR):/workspace" -w /workspace \
 		--user "$(shell id -u):$(shell id -g)" $(IMAGE) \
-		make -C firmware all
+		make -C firmware RTOS=1 BUILD_DIR=build-lab4 all
 
 clean:
 	$(MAKE) -C firmware clean

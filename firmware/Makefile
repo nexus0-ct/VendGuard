@@ -29,7 +29,7 @@ OPT = -Os
 # paths
 #######################################
 # Build path
-BUILD_DIR = build
+BUILD_DIR ?= build
 
 ######################################
 # source
@@ -136,6 +136,19 @@ C_INCLUDES =  \
 -IDrivers/CMSIS/Include
 
 
+
+ifeq ($(RTOS),1)
+C_SOURCES := $(filter-out Board/runtime.c,$(C_SOURCES)) Board/runtime_rtos.c Board/rtos.c Board/format.c Middlewares/FreeRTOS/tasks.c Middlewares/FreeRTOS/queue.c Middlewares/FreeRTOS/list.c Middlewares/FreeRTOS/portable/MemMang/heap_4.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/port.c Middlewares/FreeRTOS/portable/GCC/ARM_CM0/portasm.c
+ifneq ($(EXPERIMENT),)
+C_SOURCES := $(filter-out Board/runtime_rtos.c,$(C_SOURCES)) Board/os_experiments.c
+C_DEFS += -DVG_EXPERIMENT=$(EXPERIMENT)
+endif
+C_INCLUDES += -IMiddlewares/FreeRTOS/include -IMiddlewares/FreeRTOS/portable/GCC/ARM_CM0
+C_DEFS += -DVG_FREERTOS=1 -DVG_HAL_TIM14=1 -Dprintf=vg_printf $(EXTRA_DEFS)
+CFLAGS += -flto
+LDFLAGS += -flto
+endif
+
 # compile gcc flags
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
 
@@ -159,14 +172,14 @@ LDSCRIPT = STM32C031C6Tx_FLASH.ld
 # libraries
 LIBS = -lc -lm -lnosys 
 LIBDIR = 
-LDFLAGS = $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
+LDFLAGS = $(if $(filter 1,$(RTOS)),-flto) $(MCU) -specs=nano.specs -T$(LDSCRIPT) $(LIBDIR) $(LIBS) -Wl,-Map=$(BUILD_DIR)/$(TARGET).map,--cref -Wl,--gc-sections,--print-memory-usage
 
 # default action: build all
 all: $(BUILD_DIR)/$(TARGET).elf $(BUILD_DIR)/$(TARGET).hex $(BUILD_DIR)/$(TARGET).bin
 
 .PHONY: FORCE
 FORCE:
-$(BUILD_DIR)/runtime.o: FORCE
+$(BUILD_DIR)/runtime.o $(BUILD_DIR)/runtime_rtos.o: FORCE
 
 
 #######################################
@@ -214,3 +227,10 @@ clean:
 # Keep warnings strict for application code without modifying ST sources.
 $(addprefix $(BUILD_DIR)/,board.o runtime.o mpu6050.o event_log.o impact.o controller.o): CFLAGS += -Wextra -Werror
 $(addprefix $(BUILD_DIR)/,audit.o cadence.o instrument.o): CFLAGS += -Wextra -Werror
+ifeq ($(RTOS),1)
+$(BUILD_DIR)/port.o $(BUILD_DIR)/portasm.o: CFLAGS += -fno-lto
+endif
+
+ifeq ($(RTOS),1)
+$(BUILD_DIR)/port.o: CFLAGS += -DSysTick_Handler=vg_kernel_systick
+endif
