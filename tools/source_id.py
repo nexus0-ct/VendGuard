@@ -5,9 +5,9 @@ import hashlib
 
 root = Path(__file__).resolve().parents[1]
 files = [p for p in (root / 'firmware').rglob('*') if p.is_file()
-         and 'build' not in p.parts and 'Drivers' not in p.parts]
+         and not any(x.startswith('build') for x in p.parts) and 'Drivers' not in p.parts]
 files += [root / 'diagram.json', root / 'wokwi.toml']
 h = hashlib.sha256()
 for p in sorted(files):
     h.update(str(p.relative_to(root)).encode() + b'\0' + p.read_bytes())
-print('vg3-' + h.hexdigest()[:16])
+print(('vg4-' if (root/'firmware/Board/runtime_rtos.c').exists() else 'vg3-') + h.hexdigest()[:16])
