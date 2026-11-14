@@ -1,0 +1,2617 @@
+{
+  "log": "/Users/pliffdax/Projects/university/Study/People/Шостак Богдан/2026-Fall/SP/Lab03/Work/captures/eed2-S3-A-20261029.uart.log",
+  "log_sha256": "4f87789944f4496b1b54c73f9cda1fea3fa1c73a5c556ad642e764b3037d6cf7",
+  "analyzer_sha256": "65e434b21afb22302ac2e53be306326e7e905803e15b65f08d4ee1c553aac1df",
+  "stats": [
+    {
+      "name": "console",
+      "n": 97462,
+      "min_us": 149,
+      "avg_us": 1483,
+      "max_us": 640246
+    },
+    {
+      "name": "customer",
+      "n": 22242,
+      "min_us": 140,
+      "avg_us": 176,
+      "max_us": 9923
+    },
+    {
+      "name": "mechanical",
+      "n": 11537,
+      "min_us": 1238,
+      "avg_us": 1269,
+      "max_us": 11648
+    },
+    {
+      "name": "light",
+      "n": 6009,
+      "min_us": 228,
+      "avg_us": 247,
+      "max_us": 303
+    },
+    {
+      "name": "recovery",
+      "n": 243,
+      "min_us": 140,
+      "avg_us": 157,
+      "max_us": 167
+    },
+    {
+      "name": "audit",
+      "n": 96216,
+      "min_us": 138,
+      "avg_us": 158,
+      "max_us": 220
+    },
+    {
+      "name": "telemetry",
+      "n": 433,
+      "min_us": 16498,
+      "avg_us": 16745,
+      "max_us": 19565
+    },
+    {
+      "name": "heartbeat",
+      "n": 243,
+      "min_us": 135,
+      "avg_us": 156,
+      "max_us": 169
+    },
+    {
+      "name": "loop",
+      "n": 315173,
+      "min_us": 153,
+      "avg_us": 756,
+      "max_us": 666648
+    },
+    {
+      "name": "loop_interval",
+      "n": 315173,
+      "min_us": 170,
+      "avg_us": 774,
+      "max_us": 666665
+    },
+    {
+      "name": "pir_latency",
+      "n": 40,
+      "min_us": 556,
+      "avg_us": 160640,
+      "max_us": 609230
+    },
+    {
+      "name": "command_latency",
+      "n": 202,
+      "min_us": 66,
+      "avg_us": 1051,
+      "max_us": 17520
+    },
+    {
+      "name": "command_complete_latency",
+      "n": 202,
+      "min_us": 622301,
+      "avg_us": 629462,
+      "max_us": 654867
+    },
+    {
+      "name": "clock_read",
+      "n": 256,
+      "min_us": 9,
+      "avg_us": 10,
+      "max_us": 12
+    }
+  ],
+  "scheduler": [
+    {
+      "name": "console",
+      "skipped": 146528,
+      "deadline_miss": 2473,
+      "jitter_min_us": -662,
+      "jitter_max_us": 665666,
+      "release_late_max_us": 665986
+    },
+    {
+      "name": "customer",
+      "skipped": 26555,
+      "deadline_miss": 62,
+      "jitter_min_us": -4344,
+      "jitter_max_us": 656472,
+      "release_late_max_us": 656724
+    },
+    {
+      "name": "mechanical",
+      "skipped": 12862,
+      "deadline_miss": 187,
+      "jitter_min_us": -8055,
+      "jitter_max_us": 656547,
+      "release_late_max_us": 656937
+    },
+    {
+      "name": "light",
+      "skipped": 6190,
+      "deadline_miss": 5,
+      "jitter_min_us": -19043,
+      "jitter_max_us": 656747,
+      "release_late_max_us": 658236
+    },
+    {
+      "name": "recovery",
+      "skipped": 0,
+      "deadline_miss": 0,
+      "jitter_min_us": -655943,
+      "jitter_max_us": 213063,
+      "release_late_max_us": 657698
+    },
+    {
+      "name": "audit",
+      "skipped": 147775,
+      "deadline_miss": 2795,
+      "jitter_min_us": -663,
+      "jitter_max_us": 660648,
+      "release_late_max_us": 660679
+    },
+    {
+      "name": "telemetry",
+      "skipped": 54,
+      "deadline_miss": 9,
+      "jitter_min_us": -481100,
+      "jitter_max_us": 633348,
+      "release_late_max_us": 635126
+    },
+    {
+      "name": "heartbeat",
+      "skipped": 0,
+      "deadline_miss": 0,
+      "jitter_min_us": -634443,
+      "jitter_max_us": 213072,
+      "release_late_max_us": 651927
+    }
+  ],
+  "jitter": [
+    {
+      "name": "console",
+      "n": 97462,
+      "avg_us": 1503,
+      "abs_le10": 952,
+      "abs_le100": 42012,
+      "abs_le1000": 47690,
+      "abs_gt1000": 6808
+    },
+    {
+      "name": "customer",
+      "n": 22241,
+      "avg_us": 5969,
+      "abs_le10": 2092,
+      "abs_le100": 5602,
+      "abs_le1000": 11175,
+      "abs_gt1000": 3372
+    },
+    {
+      "name": "mechanical",
+      "n": 11536,
+      "avg_us": 11149,
+      "abs_le10": 981,
+      "abs_le100": 2643,
+      "abs_le1000": 6587,
+      "abs_gt1000": 1325
+    },
+    {
+      "name": "light",
+      "n": 6008,
+      "avg_us": 20605,
+      "abs_le10": 476,
+      "abs_le100": 1149,
+      "abs_le1000": 2851,
+      "abs_gt1000": 1532
+    },
+    {
+      "name": "recovery",
+      "n": 242,
+      "avg_us": -159,
+      "abs_le10": 1,
+      "abs_le100": 8,
+      "abs_le1000": 26,
+      "abs_gt1000": 207
+    },
+    {
+      "name": "audit",
+      "n": 96215,
+      "avg_us": 1535,
+      "abs_le10": 466,
+      "abs_le100": 35156,
+      "abs_le1000": 51070,
+      "abs_gt1000": 9523
+    },
+    {
+      "name": "telemetry",
+      "n": 432,
+      "avg_us": 61252,
+      "abs_le10": 1,
+      "abs_le100": 2,
+      "abs_le1000": 6,
+      "abs_gt1000": 423
+    },
+    {
+      "name": "heartbeat",
+      "n": 242,
+      "avg_us": -157,
+      "abs_le10": 3,
+      "abs_le100": 4,
+      "abs_le1000": 19,
+      "abs_gt1000": 216
+    }
+  ],
+  "memory": [
+    {
+      "stack_used": 972,
+      "stack_reserve": 2048,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "heap_free": 0
+    },
+    {
+      "stack_used": 972,
+      "stack_reserve": 2048,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "heap_free": 0
+    }
+  ],
+  "counters": [
+    {
+      "rx_dropped": 15554,
+      "rx_overrun": 0,
+      "pir_dropped": 0,
+      "audit_dropped": 110,
+      "audit_failed": 1,
+      "audit_queued": 8,
+      "tx_timeouts": 721,
+      "tx_errors": 0
+    }
+  ],
+  "measurement": [
+    {
+      "build": "vg3-eed2dae477f4fd8f",
+      "elapsed_us": 243991976,
+      "task_load_permille": 623,
+      "busy_spin": 1,
+      "clock": "TIM3_1MHz"
+    }
+  ],
+  "vcd_sha256": "c655fead5b81d489735bbdc5eea451279651d60881f4e31843d697a2d5b8c113",
+  "vcd_window_source": {
+    "decoded_uart": "/Users/pliffdax/Projects/university/Study/People/Шостак Богдан/2026-Fall/SP/Lab03/Work/captures/eed2-S3-A-20261029-decoded.json",
+    "window_index": 0,
+    "trim_us": 1000,
+    "note": "Interior window excludes ACK tail and stats dispatch/printing. Boundary quantization may omit a task."
+  },
+  "gpio": {
+    "last_transition_us": 333309205.025,
+    "channels": [
+      "UART_TX",
+      "UART_RX",
+      "PIR",
+      "ADC_SAMPLE",
+      "MPU_TASK",
+      "AUDIT_TASK",
+      "CUSTOMER_RESPONSE",
+      "LDR_DO"
+    ],
+    "method": "VCD transition timestamps",
+    "window_start_us": 15962346.705555554,
+    "window_end_us": 259953875.5,
+    "window_note": "Only complete pulses and periods within the specified VCD window. None means entire capture, including startup and stats output.",
+    "initial_observations": {
+      "PIR": {
+        "time_us": 0.0,
+        "value": 0
+      },
+      "ADC_SAMPLE": {
+        "time_us": 0.0,
+        "value": 0
+      },
+      "MPU_TASK": {
+        "time_us": 0.0,
+        "value": 0
+      },
+      "AUDIT_TASK": {
+        "time_us": 0.0,
+        "value": 0
+      },
+      "CUSTOMER_RESPONSE": {
+        "time_us": 0.0,
+        "value": 0
+      },
+      "LDR_DO": {
+        "time_us": 0.0,
+        "value": 1
+      }
+    },
+    "initial_level_note": "A first observed high without a prior low is not counted as a proven rising edge. Some Wokwi captures omit initial levels.",
+    "MPU_TASK": {
+      "width": {
+        "n": 11537,
+        "min_us": 1094.15,
+        "avg_us": 1109.9840448123427,
+        "max_us": 11473.65,
+        "p99_us": 1107.575
+      },
+      "period": {
+        "n": 11536,
+        "min_us": 1946.2,
+        "avg_us": 21149.417586251733,
+        "max_us": 666560.3,
+        "p99_us": 633972.85
+      }
+    },
+    "ADC_SAMPLE": {
+      "width": {
+        "n": 6009,
+        "min_us": 69.675,
+        "avg_us": 73.31150357796638,
+        "max_us": 92.05,
+        "p99_us": 75.675
+      },
+      "period": {
+        "n": 6008,
+        "min_us": 958.675,
+        "avg_us": 40605.8727072237,
+        "max_us": 676759.925,
+        "p99_us": 645484.475
+      }
+    },
+    "AUDIT_TASK": {
+      "width": {
+        "n": 0
+      },
+      "period": {
+        "n": 0
+      }
+    },
+    "CUSTOMER_RESPONSE": {
+      "width": {
+        "n": 40,
+        "min_us": 9516.95,
+        "avg_us": 9594.719375,
+        "max_us": 9760.075,
+        "p99_us": 9760.075
+      },
+      "period": {
+        "n": 39,
+        "min_us": 2089792.7,
+        "avg_us": 3156188.3628205126,
+        "max_us": 13373299.9,
+        "p99_us": 13373299.9
+      }
+    },
+    "pir_to_response": {
+      "n": 40,
+      "min_us": 564.25,
+      "avg_us": 160648.765625,
+      "max_us": 609237.925,
+      "p99_us": 609237.925
+    },
+    "pir_edges": 40,
+    "pir_trials": [
+      {
+        "edge_us": 30012011.275,
+        "response_us": 30105588.525,
+        "latency_us": 93577.25
+      },
+      {
+        "edge_us": 32920948.225,
+        "response_us": 32921681.2,
+        "latency_us": 732.975
+      },
+      {
+        "edge_us": 35379278.525,
+        "response_us": 35381906.45,
+        "latency_us": 2627.925
+      },
+      {
+        "edge_us": 37879212.275,
+        "response_us": 38446275.375,
+        "latency_us": 567063.1
+      },
+      {
+        "edge_us": 40379343.55,
+        "response_us": 40820483.65,
+        "latency_us": 441140.1
+      },
+      {
+        "edge_us": 42887675.625,
+        "response_us": 43197624.075,
+        "latency_us": 309948.45
+      },
+      {
+        "edge_us": 45678508.675,
+        "response_us": 45681657.125,
+        "latency_us": 3148.45
+      },
+      {
+        "edge_us": 48229341.275,
+        "response_us": 48231717.0,
+        "latency_us": 2375.725
+      },
+      {
+        "edge_us": 50970973.2,
+        "response_us": 51556163.225,
+        "latency_us": 585190.025
+      },
+      {
+        "edge_us": 53404402.75,
+        "response_us": 53937423.575,
+        "latency_us": 533020.825
+      },
+      {
+        "edge_us": 55878434.2,
+        "response_us": 56322480.6,
+        "latency_us": 444046.4
+      },
+      {
+        "edge_us": 58820971.65,
+        "response_us": 58822175.35,
+        "latency_us": 1203.7
+      },
+      {
+        "edge_us": 61295500.825,
+        "response_us": 61296658.8,
+        "latency_us": 1157.975
+      },
+      {
+        "edge_us": 64453541.725,
+        "response_us": 64609389.65,
+        "latency_us": 155847.925
+      },
+      {
+        "edge_us": 67446079.175,
+        "response_us": 67446643.425,
+        "latency_us": 564.25
+      },
+      {
+        "edge_us": 70471019.075,
+        "response_us": 70582737.0,
+        "latency_us": 111717.925
+      },
+      {
+        "edge_us": 72966348.5,
+        "response_us": 72976107.725,
+        "latency_us": 9759.225
+      },
+      {
+        "edge_us": 75450279.425,
+        "response_us": 75451641.9,
+        "latency_us": 1362.475
+      },
+      {
+        "edge_us": 88350242.65,
+        "response_us": 88486694.65,
+        "latency_us": 136452.0
+      },
+      {
+        "edge_us": 91008577.8,
+        "response_us": 91011892.225,
+        "latency_us": 3314.425
+      },
+      {
+        "edge_us": 93125204.9,
+        "response_us": 93228299.8,
+        "latency_us": 103094.9
+      },
+      {
+        "edge_us": 95441932.675,
+        "response_us": 95607847.4,
+        "latency_us": 165914.725
+      },
+      {
+        "edge_us": 98300269.125,
+        "response_us": 98302229.825,
+        "latency_us": 1960.7
+      },
+      {
+        "edge_us": 100683699.15,
+        "response_us": 100686454.675,
+        "latency_us": 2755.525
+      },
+      {
+        "edge_us": 103267030.675,
+        "response_us": 103271904.05,
+        "latency_us": 4873.375
+      },
+      {
+        "edge_us": 105966165.875,
+        "response_us": 106280271.55,
+        "latency_us": 314105.675
+      },
+      {
+        "edge_us": 108650301.575,
+        "response_us": 108669346.9,
+        "latency_us": 19045.325
+      },
+      {
+        "edge_us": 111516938.525,
+        "response_us": 111522208.675,
+        "latency_us": 5270.15
+      },
+      {
+        "edge_us": 114392076.85,
+        "response_us": 114608548.425,
+        "latency_us": 216471.575
+      },
+      {
+        "edge_us": 117217013.775,
+        "response_us": 117221658.675,
+        "latency_us": 4644.9
+      },
+      {
+        "edge_us": 119883746.2,
+        "response_us": 119886920.65,
+        "latency_us": 3174.45
+      },
+      {
+        "edge_us": 122225377.925,
+        "response_us": 122226456.675,
+        "latency_us": 1078.75
+      },
+      {
+        "edge_us": 124717007.725,
+        "response_us": 125326245.65,
+        "latency_us": 609237.925
+      },
+      {
+        "edge_us": 127125337.475,
+        "response_us": 127696350.275,
+        "latency_us": 571012.8
+      },
+      {
+        "edge_us": 129608770.625,
+        "response_us": 130074050.475,
+        "latency_us": 465279.85
+      },
+      {
+        "edge_us": 131917000.275,
+        "response_us": 132438599.9,
+        "latency_us": 521599.625
+      },
+      {
+        "edge_us": 145808779.35,
+        "response_us": 145811899.8,
+        "latency_us": 3120.45
+      },
+      {
+        "edge_us": 148283810.225,
+        "response_us": 148286926.475,
+        "latency_us": 3116.25
+      },
+      {
+        "edge_us": 150375537.7,
+        "response_us": 150376719.175,
+        "latency_us": 1181.475
+      },
+      {
+        "edge_us": 153192173.6,
+        "response_us": 153196934.675,
+        "latency_us": 4761.075
+      }
+    ],
+    "unmatched_pir": 0,
+    "unmatched_response": 0,
+    "latency_pairing_note": "FIFO pairing is valid only with equal event/response counts and zero dropped edges; otherwise latency association is uncertain.",
+    "light_trials": [],
+    "light_notification_latency": {
+      "n": 0
+    },
+    "light_pairing_note": "Controlled 1-lux/bright steps cross LDR_DO. Mode-change-triggered LDR events are excluded. Last ADC completion before a direct EVENT is a lower endpoint; first UART EVENT byte is an upper endpoint. Missing notification does not prove missing RAM event when TX errors occur.",
+    "pir_pairing_valid": true,
+    "pir_pairing_basis": {
+      "cumulative_pir_dropped": [
+        0
+      ],
+      "note": "Missing counters, unequal counts, or any dropped edges make inferred FIFO latencies provisional."
+    }
+  },
+  "journal_exports": [
+    {
+      "start_us": 16377666.4,
+      "end_us": 17000025.630555555,
+      "records": 64,
+      "output_bytes": 5393,
+      "span_us": 622359.2305555553,
+      "wire_min_us": 468142.3611111111,
+      "extra_percent": 32.9423017986278
+    },
+    {
+      "start_us": 17569360.8,
+      "end_us": 18191961.08055556,
+      "records": 64,
+      "output_bytes": 5393,
+      "span_us": 622600.2805555572,
+      "wire_min_us": 468142.3611111111,
+      "extra_percent": 32.993792545893186
+    },
+    {
+      "start_us": 18761458.975,
+      "end_us": 19384342.055555556,
+      "records": 64,
+      "output_bytes": 5393,
+      "span_us": 622883.0805555573,
+      "wire_min_us": 468142.3611111111,
+      "extra_percent": 33.054201520489876
+    },
+    {
+      "start_us": 19953131.9,
+      "end_us": 20575861.480555557,
+      "records": 64,
+      "output_bytes": 5393,
+      "span_us": 622729.5805555573,
+      "wire_min_us": 468142.3611111111,
+      "extra_percent": 33.02141234934211
+    },
+    {
+      "start_us": 21135579.525,
+      "end_us": 21758885.00555556,
+      "records": 64,
+      "output_bytes": 5393,
+      "span_us": 623305.4805555573,
+      "wire_min_us": 468142.3611111111,
+      "extra_percent": 33.14443048396105
+    },
+    {
+      "start_us": 22336599.0,
+      "end_us": 22960075.305555556,
+      "records": 64,
+      "output_bytes": 5393,
+      "span_us": 623476.3055555573,
+      "wire_min_us": 468142.3611111111,
+      "extra_percent": 33.1809204524387
+    },
+    {
+      "start_us": 23536292.0,
+      "end_us": 24159560.08055556,
+      "records": 64,
+      "output_bytes": 5393,
+      "span_us": 623268.0805555573,
+      "wire_min_us": 468142.3611111111,
+      "extra_percent": 33.13644146115371
+    },
+    {
+      "start_us": 24736314.25,
+      "end_us": 25358554.105555557,
+      "records": 64,
+      "output_bytes": 5393,
+      "span_us": 622239.8555555573,
+      "wire_min_us": 468142.3611111111,
+      "extra_percent": 32.91680207676655
+    },
+    {
+      "start_us": 25927648.675,
+      "end_us": 26550297.530555557,
+      "records": 64,
+      "output_bytes": 5393,
+      "span_us": 622648.8555555573,
+      "wire_min_us": 468142.3611111111,
+      "extra_percent": 33.00416866308213
+    },
+    {
+      "start_us": 27102688.675,
+      "end_us": 27723408.33055556,
+      "records": 64,
+      "output_bytes": 5393,
+      "span_us": 620719.6555555572,
+      "wire_min_us": 468142.3611111111,
+      "extra_percent": 32.59207179677395
+    },
+    {
+      "start_us": 28295390.6,
+      "end_us": 28918261.105555557,
+      "records": 64,
+      "output_bytes": 5393,
+      "span_us": 622870.5055555572,
+      "wire_min_us": 468142.3611111111,
+      "extra_percent": 33.05151537177857
+    },
+    {
+      "start_us": 29484594.325,
+      "end_us": 30105429.930555556,
+      "records": 64,
+      "output_bytes": 5393,
+      "span_us": 620835.6055555573,
+      "wire_min_us": 468142.3611111111,
+      "extra_percent": 32.616839903579084
+    },
+    {
+      "start_us": 30682454.375,
+      "end_us": 31303053.08055556,
+      "records": 64,
+      "output_bytes": 5395,
+      "span_us": 620598.7055555573,
+      "wire_min_us": 468315.97222222225,
+      "extra_percent": 32.51709152919406
+    },
+    {
+      "start_us": 31873659.05,
+      "end_us": 32493989.055555556,
+      "records": 64,
+      "output_bytes": 5395,
+      "span_us": 620330.0055555572,
+      "wire_min_us": 468315.97222222225,
+      "extra_percent": 32.45971573679367
+    },
+    {
+      "start_us": 33075109.025,
+      "end_us": 33697796.85555556,
+      "records": 64,
+      "output_bytes": 5397,
+      "span_us": 622687.8305555573,
+      "wire_min_us": 468489.5833333333,
+      "extra_percent": 32.91391158050807
+    },
+    {
+      "start_us": 34248338.325,
+      "end_us": 34869085.70555556,
+      "records": 64,
+      "output_bytes": 5397,
+      "span_us": 620747.3805555572,
+      "wire_min_us": 468489.5833333333,
+      "extra_percent": 32.49971880674485
+    },
+    {
+      "start_us": 35440379.5,
+      "end_us": 36061673.655555554,
+      "records": 64,
+      "output_bytes": 5399,
+      "span_us": 621294.1555555572,
+      "wire_min_us": 468663.19444444444,
+      "extra_percent": 32.56730268568289
+    },
+    {
+      "start_us": 36632278.175,
+      "end_us": 37255347.255555555,
+      "records": 64,
+      "output_bytes": 5399,
+      "span_us": 623069.0805555573,
+      "wire_min_us": 468663.19444444444,
+      "extra_percent": 32.94602348583109
+    },
+    {
+      "start_us": 37825171.8,
+      "end_us": 38446118.030555554,
+      "records": 64,
+      "output_bytes": 5399,
+      "span_us": 620946.2305555573,
+      "wire_min_us": 468663.19444444444,
+      "extra_percent": 32.49306493795186
+    },
+    {
+      "start_us": 39007180.675,
+      "end_us": 39630243.780555554,
+      "records": 64,
+      "output_bytes": 5401,
+      "span_us": 623063.1055555573,
+      "wire_min_us": 468836.80555555556,
+      "extra_percent": 32.89551890390705
+    },
+    {
+      "start_us": 40198390.125,
+      "end_us": 40820320.98055556,
+      "records": 64,
+      "output_bytes": 5401,
+      "span_us": 621930.8555555573,
+      "wire_min_us": 468836.80555555556,
+      "extra_percent": 32.65401695982262
+    },
+    {
+      "start_us": 41390394.275,
+      "end_us": 42015058.08055556,
+      "records": 64,
+      "output_bytes": 5403,
+      "span_us": 624663.8055555573,
+      "wire_min_us": 469010.4166666667,
+      "extra_percent": 33.18761873033536
+    },
+    {
+      "start_us": 42573654.625,
+      "end_us": 43197465.48055556,
+      "records": 64,
+      "output_bytes": 5403,
+      "span_us": 623810.8555555573,
+      "wire_min_us": 469010.4166666667,
+      "extra_percent": 33.00575709790894
+    },
+    {
+      "start_us": 43765439.275,
+      "end_us": 44390098.85555556,
+      "records": 64,
+      "output_bytes": 5405,
+      "span_us": 624659.5805555573,
+      "wire_min_us": 469184.02777777775,
+      "extra_percent": 33.13743511563405
+    },
+    {
+      "start_us": 44982568.675,
+      "end_us": 45606073.255555555,
+      "records": 64,
+      "output_bytes": 5405,
+      "span_us": 623504.5805555573,
+      "wire_min_us": 469184.02777777775,
+      "extra_percent": 32.891263052729336
+    },
+    {
+      "start_us": 46148634.65,
+      "end_us": 46770761.505555555,
+      "records": 64,
+      "output_bytes": 5407,
+      "span_us": 622126.8555555573,
+      "wire_min_us": 469357.6388888889,
+      "extra_percent": 32.548573626780474
+    },
+    {
+      "start_us": 47348288.15,
+      "end_us": 47970538.48055556,
+      "records": 64,
+      "output_bytes": 5407,
+      "span_us": 622250.3305555573,
+      "wire_min_us": 469357.6388888889,
+      "extra_percent": 32.57488085814722
+    },
+    {
+      "start_us": 48539739.575,
+      "end_us": 49164069.08055556,
+      "records": 64,
+      "output_bytes": 5408,
+      "span_us": 624329.5055555572,
+      "wire_min_us": 469444.44444444444,
+      "extra_percent": 32.993267455621655
+    },
+    {
+      "start_us": 49732507.975,
+      "end_us": 50357082.280555554,
+      "records": 64,
+      "output_bytes": 5408,
+      "span_us": 624574.3055555573,
+      "wire_min_us": 469444.44444444444,
+      "extra_percent": 33.04541420118379
+    },
+    {
+      "start_us": 50931721.75,
+      "end_us": 51555983.280555554,
+      "records": 64,
+      "output_bytes": 5408,
+      "span_us": 624261.5305555572,
+      "wire_min_us": 469444.44444444444,
+      "extra_percent": 32.978787573964865
+    },
+    {
+      "start_us": 52123301.65,
+      "end_us": 52747900.005555555,
+      "records": 64,
+      "output_bytes": 5409,
+      "span_us": 624598.3555555573,
+      "wire_min_us": 469531.25,
+      "extra_percent": 33.025939286374935
+    },
+    {
+      "start_us": 53315303.825,
+      "end_us": 53937263.23055556,
+      "records": 64,
+      "output_bytes": 5409,
+      "span_us": 621959.4055555572,
+      "wire_min_us": 469531.25,
+      "extra_percent": 32.46390001848807
+    },
+    {
+      "start_us": 54507447.0,
+      "end_us": 55130107.630555555,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 622660.6305555572,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.58873316081365
+    },
+    {
+      "start_us": 55698820.175,
+      "end_us": 56322327.755555555,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 623507.5805555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.769081848429195
+    },
+    {
+      "start_us": 56890331.1,
+      "end_us": 57514343.155555554,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 624012.0555555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.876504251386685
+    },
+    {
+      "start_us": 58065260.375,
+      "end_us": 58687702.05555556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 622441.6805555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.54211016635895
+    },
+    {
+      "start_us": 59248345.725,
+      "end_us": 59874294.005555555,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 625948.2805555572,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.28880207024065
+    },
+    {
+      "start_us": 60432349.8,
+      "end_us": 61057166.93055556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 624817.1305555572,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.047936118299795
+    },
+    {
+      "start_us": 61623669.25,
+      "end_us": 62246609.73055556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 622940.4805555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.64832414048095
+    },
+    {
+      "start_us": 62798706.275,
+      "end_us": 63422328.33055556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 623622.0555555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.793458040665804
+    },
+    {
+      "start_us": 63984780.55,
+      "end_us": 64609229.05555556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 624448.5055555572,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.96944147874341
+    },
+    {
+      "start_us": 65182337.1,
+      "end_us": 65804319.95555556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 621982.8555555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.44440842883587
+    },
+    {
+      "start_us": 66365789.2,
+      "end_us": 66990006.85555556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 624217.6555555572,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.92028451016671
+    },
+    {
+      "start_us": 67557237.375,
+      "end_us": 68179796.25555556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 622558.8805555572,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.56706661737559
+    },
+    {
+      "start_us": 68756657.15,
+      "end_us": 69379068.00555556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 622410.8555555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.53554632162698
+    },
+    {
+      "start_us": 69957439.375,
+      "end_us": 70582549.90555556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 625110.5305555572,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.11041242144213
+    },
+    {
+      "start_us": 71148717.55,
+      "end_us": 71773331.35555556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 624613.8055555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.00464029574896
+    },
+    {
+      "start_us": 72332337.9,
+      "end_us": 72956838.48055556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 624500.5805555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.980530277264684
+    },
+    {
+      "start_us": 73528339.975,
+      "end_us": 74151285.30555555,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 622945.3305555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.64935689463992
+    },
+    {
+      "start_us": 74719709.65,
+      "end_us": 75344590.20555556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 624880.5555555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.06144177449204
+    },
+    {
+      "start_us": 75911566.825,
+      "end_us": 76536375.88055556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 624809.0555555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.04621663585987
+    },
+    {
+      "start_us": 77111570.325,
+      "end_us": 77734187.90555556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 622617.5805555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.5795661367841
+    },
+    {
+      "start_us": 78302295.775,
+      "end_us": 78925184.60555556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 622888.8305555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.63732584103549
+    },
+    {
+      "start_us": 79495110.9,
+      "end_us": 80117677.43055555,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 622566.5305555572,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.568695600739716
+    },
+    {
+      "start_us": 80695602.4,
+      "end_us": 81320709.53055556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 625107.1305555572,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.10968842883584
+    },
+    {
+      "start_us": 81902439.025,
+      "end_us": 82527606.53055556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 625167.5055555572,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.12254462107245
+    },
+    {
+      "start_us": 83095076.425,
+      "end_us": 83719797.20555556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 624720.7805555572,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.02741944547169
+    },
+    {
+      "start_us": 84286615.825,
+      "end_us": 84909870.18055555,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 623254.3555555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.71516036968614
+    },
+    {
+      "start_us": 85482374.925,
+      "end_us": 86104980.53055556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 622605.6055555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.57701619223696
+    },
+    {
+      "start_us": 86661353.375,
+      "end_us": 87286234.63055556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 624881.2555555572,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.06159083179332
+    },
+    {
+      "start_us": 87861385.875,
+      "end_us": 88486534.80555555,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 625148.9305555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.11858927911311
+    },
+    {
+      "start_us": 89045602.675,
+      "end_us": 89668729.53055556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 623126.8555555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.68801064695046
+    },
+    {
+      "start_us": 90227725.05,
+      "end_us": 90854623.05555555,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 626898.0055555572,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.491035563771156
+    },
+    {
+      "start_us": 91419254.25,
+      "end_us": 92044258.55555555,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 625004.3055555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.08779297597078
+    },
+    {
+      "start_us": 92603327.05,
+      "end_us": 93228110.33055556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 624783.2805555572,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.04072813308723
+    },
+    {
+      "start_us": 93785293.675,
+      "end_us": 94409899.00555556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 624605.3305555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.002835637708316
+    },
+    {
+      "start_us": 94983164.25,
+      "end_us": 95607684.30555555,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 624520.0555555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.98467726432568
+    },
+    {
+      "start_us": 96161460.675,
+      "end_us": 96786718.98055556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 625258.3055555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 33.141879482440295
+    },
+    {
+      "start_us": 97352537.375,
+      "end_us": 97974567.68055555,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 622030.3055555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.45451238447357
+    },
+    {
+      "start_us": 98528317.125,
+      "end_us": 99151108.48055556,
+      "records": 64,
+      "output_bytes": 5410,
+      "span_us": 622791.3555555573,
+      "wire_min_us": 469618.05555555556,
+      "extra_percent": 32.6165696118303
+    },
+    {
+      "start_us": 99703559.4,
+      "end_us": 100326577.33055556,
+      "records": 64,
+      "output_bytes": 5411,
+      "span_us": 623017.9305555573,
+      "wire_min_us": 469704.8611111111,
+      "extra_percent": 32.64029865089668
+    },
+    {
+      "start_us": 100903516.65,
+      "end_us": 101526284.08055556,
+      "records": 64,
+      "output_bytes": 5412,
+      "span_us": 622767.4305555573,
+      "wire_min_us": 469791.6666666667,
+      "extra_percent": 32.562468588322616
+    },
+    {
+      "start_us": 102095309.8,
+      "end_us": 102719075.43055555,
+      "records": 64,
+      "output_bytes": 5412,
+      "span_us": 623765.6305555572,
+      "wire_min_us": 469791.6666666667,
+      "extra_percent": 32.77494575018511
+    },
+    {
+      "start_us": 103285573.525,
+      "end_us": 103908526.25555556,
+      "records": 64,
+      "output_bytes": 5413,
+      "span_us": 622952.7305555573,
+      "wire_min_us": 469878.47222222225,
+      "extra_percent": 32.57741466839128
+    },
+    {
+      "start_us": 104483174.05,
+      "end_us": 105106597.80555555,
+      "records": 64,
+      "output_bytes": 5413,
+      "span_us": 623423.7555555572,
+      "wire_min_us": 469878.47222222225,
+      "extra_percent": 32.67765867356398
+    },
+    {
+      "start_us": 105654810.425,
+      "end_us": 106280078.95555556,
+      "records": 64,
+      "output_bytes": 5413,
+      "span_us": 625268.5305555572,
+      "wire_min_us": 469878.47222222225,
+      "extra_percent": 33.07026550896026
+    },
+    {
+      "start_us": 106853311.925,
+      "end_us": 107478570.88055556,
+      "records": 64,
+      "output_bytes": 5414,
+      "span_us": 625258.9555555573,
+      "wire_min_us": 469965.27777777775,
+      "extra_percent": 33.04364920576322
+    },
+    {
+      "start_us": 108043438.9,
+      "end_us": 108669185.55555555,
+      "records": 64,
+      "output_bytes": 5414,
+      "span_us": 625746.6555555572,
+      "wire_min_us": 469965.27777777775,
+      "extra_percent": 33.147422829701135
+    },
+    {
+      "start_us": 109227776.475,
+      "end_us": 109854057.58055556,
+      "records": 64,
+      "output_bytes": 5415,
+      "span_us": 626281.1055555573,
+      "wire_min_us": 470052.0833333333,
+      "extra_percent": 33.23653436749807
+    },
+    {
+      "start_us": 110419413.15,
+      "end_us": 111044752.83055556,
+      "records": 64,
+      "output_bytes": 5415,
+      "span_us": 625339.6805555573,
+      "wire_min_us": 470052.0833333333,
+      "extra_percent": 33.03625337026814
+    },
+    {
+      "start_us": 111603557.725,
+      "end_us": 112227297.95555556,
+      "records": 64,
+      "output_bytes": 5416,
+      "span_us": 623740.2305555573,
+      "wire_min_us": 470138.8888888889,
+      "extra_percent": 32.671481831610414
+    },
+    {
+      "start_us": 112786451.325,
+      "end_us": 113411964.73055556,
+      "records": 64,
+      "output_bytes": 5416,
+      "span_us": 625513.4055555572,
+      "wire_min_us": 470138.8888888889,
+      "extra_percent": 33.048641654357816
+    },
+    {
+      "start_us": 113983052.15,
+      "end_us": 114608382.33055556,
+      "records": 64,
+      "output_bytes": 5416,
+      "span_us": 625330.1805555573,
+      "wire_min_us": 470138.8888888889,
+      "extra_percent": 33.00966912850849
+    },
+    {
+      "start_us": 115169708.175,
+      "end_us": 115795786.10555556,
+      "records": 64,
+      "output_bytes": 5417,
+      "span_us": 626077.9305555573,
+      "wire_min_us": 470225.69444444444,
+      "extra_percent": 33.1441343917301
+    },
+    {
+      "start_us": 116361682.35,
+      "end_us": 116988251.50555556,
+      "records": 64,
+      "output_bytes": 5417,
+      "span_us": 626569.1555555572,
+      "wire_min_us": 470225.69444444444,
+      "extra_percent": 33.248600184604385
+    },
+    {
+      "start_us": 117553426.275,
+      "end_us": 118179735.70555556,
+      "records": 64,
+      "output_bytes": 5418,
+      "span_us": 626309.4305555573,
+      "wire_min_us": 470312.5,
+      "extra_percent": 33.1687825765969
+    },
+    {
+      "start_us": 118745422.925,
+      "end_us": 119371284.73055556,
+      "records": 64,
+      "output_bytes": 5418,
+      "span_us": 625861.8055555573,
+      "wire_min_us": 470312.5,
+      "extra_percent": 33.07360649686266
+    },
+    {
+      "start_us": 119935472.4,
+      "end_us": 120561762.33055556,
+      "records": 64,
+      "output_bytes": 5419,
+      "span_us": 626289.9305555573,
+      "wire_min_us": 470399.30555555556,
+      "extra_percent": 33.14006274220371
+    },
+    {
+      "start_us": 121128323.05,
+      "end_us": 121752449.75555556,
+      "records": 64,
+      "output_bytes": 5419,
+      "span_us": 624126.7055555573,
+      "wire_min_us": 470399.30555555556,
+      "extra_percent": 32.680192803100574
+    },
+    {
+      "start_us": 122327734.8,
+      "end_us": 122951782.93055555,
+      "records": 64,
+      "output_bytes": 5420,
+      "span_us": 624048.1305555572,
+      "wire_min_us": 470486.1111111111,
+      "extra_percent": 32.639012250922846
+    },
+    {
+      "start_us": 123511645.4,
+      "end_us": 124138099.30555555,
+      "records": 64,
+      "output_bytes": 5420,
+      "span_us": 626453.9055555572,
+      "wire_min_us": 470486.1111111111,
+      "extra_percent": 33.15035040590442
+    },
+    {
+      "start_us": 124702402.825,
+      "end_us": 125326082.55555555,
+      "records": 64,
+      "output_bytes": 5420,
+      "span_us": 623679.7305555573,
+      "wire_min_us": 470486.1111111111,
+      "extra_percent": 32.56071025830294
+    },
+    {
+      "start_us": 125895372.225,
+      "end_us": 126523191.35555556,
+      "records": 64,
+      "output_bytes": 5421,
+      "span_us": 627819.1305555572,
+      "wire_min_us": 470572.9166666667,
+      "extra_percent": 33.4159082088179
+    },
+    {
+      "start_us": 127069755.25,
+      "end_us": 127696185.68055555,
+      "records": 64,
+      "output_bytes": 5421,
+      "span_us": 626430.4305555573,
+      "wire_min_us": 470572.9166666667,
+      "extra_percent": 33.12079985242611
+    },
+    {
+      "start_us": 128253330.35,
+      "end_us": 128880294.25555556,
+      "records": 64,
+      "output_bytes": 5423,
+      "span_us": 626963.9055555572,
+      "wire_min_us": 470746.52777777775,
+      "extra_percent": 33.18503027844404
+    },
+    {
+      "start_us": 129445623.0,
+      "end_us": 130073885.88055556,
+      "records": 64,
+      "output_bytes": 5423,
+      "span_us": 628262.8805555572,
+      "wire_min_us": 470746.52777777775,
+      "extra_percent": 33.46096964779679
+    },
+    {
+      "start_us": 130627741.875,
+      "end_us": 131254560.30555555,
+      "records": 64,
+      "output_bytes": 5425,
+      "span_us": 626818.4305555573,
+      "wire_min_us": 470920.1388888889,
+      "extra_percent": 33.1050381566824
+    },
+    {
+      "start_us": 131811459.475,
+      "end_us": 132438437.33055556,
+      "records": 64,
+      "output_bytes": 5425,
+      "span_us": 626977.8555555573,
+      "wire_min_us": 470920.1388888889,
+      "extra_percent": 33.13889209216627
+    },
+    {
+      "start_us": 133010775.475,
+      "end_us": 133637983.88055556,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 627208.4055555572,
+      "wire_min_us": 471093.75,
+      "extra_percent": 33.13876602174348
+    },
+    {
+      "start_us": 134203344.15,
+      "end_us": 134830867.28055555,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 627523.1305555572,
+      "wire_min_us": 471093.75,
+      "extra_percent": 33.20557331859257
+    },
+    {
+      "start_us": 135395354.05,
+      "end_us": 136022224.28055555,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 626870.2305555573,
+      "wire_min_us": 471093.75,
+      "extra_percent": 33.06698094711664
+    },
+    {
+      "start_us": 136569387.325,
+      "end_us": 137196517.75555557,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 627130.4305555573,
+      "wire_min_us": 471093.75,
+      "extra_percent": 33.12221411461249
+    },
+    {
+      "start_us": 137761383.5,
+      "end_us": 138388658.15555555,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 627274.655555542,
+      "wire_min_us": 471093.75,
+      "extra_percent": 33.15282903998238
+    },
+    {
+      "start_us": 138945580.325,
+      "end_us": 139573077.48055553,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 627497.155555542,
+      "wire_min_us": 471093.75,
+      "extra_percent": 33.200059554078564
+    },
+    {
+      "start_us": 140136421.025,
+      "end_us": 140761443.73055553,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 625022.705555542,
+      "wire_min_us": 471093.75,
+      "extra_percent": 32.67480316933562
+    },
+    {
+      "start_us": 141320521.35,
+      "end_us": 141945496.88055554,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 624975.530555542,
+      "wire_min_us": 471093.75,
+      "extra_percent": 32.664789238987346
+    },
+    {
+      "start_us": 142511616.05,
+      "end_us": 143138197.95555553,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 626581.905555542,
+      "wire_min_us": 471093.75,
+      "extra_percent": 33.00577763036381
+    },
+    {
+      "start_us": 143702713.225,
+      "end_us": 144330088.88055554,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 627375.655555542,
+      "wire_min_us": 471093.75,
+      "extra_percent": 33.17426850930245
+    },
+    {
+      "start_us": 144895588.625,
+      "end_us": 145520260.83055553,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 624672.205555542,
+      "wire_min_us": 471093.75,
+      "extra_percent": 32.6004018426358
+    },
+    {
+      "start_us": 146078527.725,
+      "end_us": 146706288.75555554,
+      "records": 64,
+      "output_bytes": 5429,
+      "span_us": 627761.030555542,
+      "wire_min_us": 471267.3611111111,
+      "extra_percent": 33.2069823540218
+    },
+    {
+      "start_us": 147254848.975,
+      "end_us": 147879941.50555554,
+      "records": 64,
+      "output_bytes": 5429,
+      "span_us": 625092.530555542,
+      "wire_min_us": 471267.3611111111,
+      "extra_percent": 32.64074326763389
+    },
+    {
+      "start_us": 148445940.925,
+      "end_us": 149072878.08055553,
+      "records": 64,
+      "output_bytes": 5431,
+      "span_us": 626937.155555542,
+      "wire_min_us": 471440.97222222225,
+      "extra_percent": 32.98317127600521
+    },
+    {
+      "start_us": 149636440.1,
+      "end_us": 150262600.03055555,
+      "records": 64,
+      "output_bytes": 5431,
+      "span_us": 626159.930555542,
+      "wire_min_us": 471440.97222222225,
+      "extra_percent": 32.818309703550796
+    },
+    {
+      "start_us": 150819686.45,
+      "end_us": 151446080.63055554,
+      "records": 64,
+      "output_bytes": 5433,
+      "span_us": 626394.180555542,
+      "wire_min_us": 471614.5833333333,
+      "extra_percent": 32.8190863243115
+    },
+    {
+      "start_us": 152003375.05,
+      "end_us": 152631093.95555553,
+      "records": 64,
+      "output_bytes": 5433,
+      "span_us": 627718.905555542,
+      "wire_min_us": 471614.5833333333,
+      "extra_percent": 33.09997776550422
+    },
+    {
+      "start_us": 153210594.9,
+      "end_us": 153838506.53055555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 627911.630555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.091848831643844
+    },
+    {
+      "start_us": 154386692.9,
+      "end_us": 155012620.83055553,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 625927.930555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.671384728607975
+    },
+    {
+      "start_us": 155570510.975,
+      "end_us": 156196786.65555555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 626275.680555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.74509365225104
+    },
+    {
+      "start_us": 156761392.675,
+      "end_us": 157390146.58055553,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 628753.905555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.270377037715605
+    },
+    {
+      "start_us": 157952372.6,
+      "end_us": 158578246.18055555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 625873.580555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.65986472860798
+    },
+    {
+      "start_us": 159136617.175,
+      "end_us": 159762558.10555553,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 625940.930555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.67414020238903
+    },
+    {
+      "start_us": 160345426.5,
+      "end_us": 160970856.83055553,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 625430.330555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.56591367065032
+    },
+    {
+      "start_us": 161536507.425,
+      "end_us": 162162583.78055555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 626076.355555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.702844820604305
+    },
+    {
+      "start_us": 162736718.425,
+      "end_us": 163362022.13055554,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 625303.705555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.53907429622529
+    },
+    {
+      "start_us": 163911444.45,
+      "end_us": 164537614.38055554,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 626169.930555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.72267893283982
+    },
+    {
+      "start_us": 165111627.2,
+      "end_us": 165737299.63055554,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 625672.430555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.617229070834284
+    },
+    {
+      "start_us": 166303297.625,
+      "end_us": 166932158.48055553,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 628860.855555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.293046108552794
+    },
+    {
+      "start_us": 167486446.725,
+      "end_us": 168114955.33055553,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 628508.605555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.218383367062465
+    },
+    {
+      "start_us": 168669747.05,
+      "end_us": 169296898.23055553,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 627151.180555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.930664213428585
+    },
+    {
+      "start_us": 169853270.15,
+      "end_us": 170481564.28055555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 628294.130555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.172923348663176
+    },
+    {
+      "start_us": 171045628.575,
+      "end_us": 171674643.93055555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 629015.355555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.32579385464296
+    },
+    {
+      "start_us": 172236669.0,
+      "end_us": 172864619.15555555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 627950.155555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.100014572214235
+    },
+    {
+      "start_us": 173436333.525,
+      "end_us": 174064156.40555555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 627822.880555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.07303742410015
+    },
+    {
+      "start_us": 174636455.025,
+      "end_us": 175262312.35555553,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 625857.330555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.65642038638168
+    },
+    {
+      "start_us": 175820503.6,
+      "end_us": 176446901.18055555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 626397.580555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.77093151793642
+    },
+    {
+      "start_us": 177011714.525,
+      "end_us": 177639234.68055555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 627520.155555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.008871977918
+    },
+    {
+      "start_us": 178195549.6,
+      "end_us": 178821777.88055554,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 626228.280555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.73504677092629
+    },
+    {
+      "start_us": 179370528.125,
+      "end_us": 179996958.23055553,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 626430.105555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.77782550137709
+    },
+    {
+      "start_us": 180561246.575,
+      "end_us": 181190418.38055554,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 629171.805555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.358954921800255
+    },
+    {
+      "start_us": 181745273.4,
+      "end_us": 182373760.68055555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 628487.280555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.213863330263905
+    },
+    {
+      "start_us": 182936469.325,
+      "end_us": 183562277.53055555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 625808.205555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.646007874882145
+    },
+    {
+      "start_us": 184120542.9,
+      "end_us": 184746690.40555555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 626147.505555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.71792574056749
+    },
+    {
+      "start_us": 185303313.025,
+      "end_us": 185931566.18055555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 628253.155555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.164238307264824
+    },
+    {
+      "start_us": 186486672.125,
+      "end_us": 187116022.65555555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 629350.530555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.39683738730164
+    },
+    {
+      "start_us": 187678395.775,
+      "end_us": 188304419.83055553,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 626024.055555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.69175933762363
+    },
+    {
+      "start_us": 188861678.4,
+      "end_us": 189489472.78055555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 627794.380555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.06699657773402
+    },
+    {
+      "start_us": 190053305.05,
+      "end_us": 190681281.58055553,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 627976.530555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.10560500459694
+    },
+    {
+      "start_us": 191236580.025,
+      "end_us": 191865687.03055555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 629107.005555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.34521994479933
+    },
+    {
+      "start_us": 192428602.575,
+      "end_us": 193056137.48055553,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 627534.905555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 33.01199838086188
+    },
+    {
+      "start_us": 193619756.775,
+      "end_us": 194246146.18055555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 626389.405555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.76919874884716
+    },
+    {
+      "start_us": 194803610.85,
+      "end_us": 195427735.90555555,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 624125.055555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.28924820606889
+    },
+    {
+      "start_us": 195995446.525,
+      "end_us": 196622244.45555553,
+      "records": 64,
+      "output_bytes": 5435,
+      "span_us": 626797.930555542,
+      "wire_min_us": 471788.19444444444,
+      "extra_percent": 32.855789512416635
+    },
+    {
+      "start_us": 197186422.95,
+      "end_us": 197812645.98055553,
+      "records": 64,
+      "output_bytes": 5442,
+      "span_us": 626223.030555542,
+      "wire_min_us": 472395.8333333333,
+      "extra_percent": 32.563199411978026
+    },
+    {
+      "start_us": 198378627.125,
+      "end_us": 199007761.48055553,
+      "records": 64,
+      "output_bytes": 5442,
+      "span_us": 629134.355555542,
+      "wire_min_us": 472395.8333333333,
+      "extra_percent": 33.17948871738046
+    },
+    {
+      "start_us": 199561464.975,
+      "end_us": 200189000.63055554,
+      "records": 64,
+      "output_bytes": 5442,
+      "span_us": 627535.655555542,
+      "wire_min_us": 472395.8333333333,
+      "extra_percent": 32.841064902606476
+    },
+    {
+      "start_us": 200745638.3,
+      "end_us": 201370747.25555554,
+      "records": 64,
+      "output_bytes": 5442,
+      "span_us": 625108.955555542,
+      "wire_min_us": 472395.8333333333,
+      "extra_percent": 32.32736435133856
+    },
+    {
+      "start_us": 201928361.15,
+      "end_us": 202559198.98055553,
+      "records": 64,
+      "output_bytes": 5449,
+      "span_us": 630837.830555542,
+      "wire_min_us": 473003.47222222225,
+      "extra_percent": 33.36854116351338
+    },
+    {
+      "start_us": 203120568.825,
+      "end_us": 203748662.70555553,
+      "records": 64,
+      "output_bytes": 5449,
+      "span_us": 628093.880555542,
+      "wire_min_us": 473003.47222222225,
+      "extra_percent": 32.78842914295912
+    },
+    {
+      "start_us": 204303408.675,
+      "end_us": 204931346.85555553,
+      "records": 64,
+      "output_bytes": 5449,
+      "span_us": 627938.180555542,
+      "wire_min_us": 473003.47222222225,
+      "extra_percent": 32.75551183703145
+    },
+    {
+      "start_us": 205495576.35,
+      "end_us": 206122994.08055553,
+      "records": 64,
+      "output_bytes": 5449,
+      "span_us": 627417.730555542,
+      "wire_min_us": 473003.47222222225,
+      "extra_percent": 32.64548093227828
+    },
+    {
+      "start_us": 206695369.6,
+      "end_us": 207326393.85555553,
+      "records": 64,
+      "output_bytes": 5456,
+      "span_us": 631024.255555542,
+      "wire_min_us": 473611.1111111111,
+      "extra_percent": 33.23679296187396
+    },
+    {
+      "start_us": 207886466.775,
+      "end_us": 208514583.10555553,
+      "records": 64,
+      "output_bytes": 5456,
+      "span_us": 628116.330555542,
+      "wire_min_us": 473611.1111111111,
+      "extra_percent": 32.62280293254847
+    },
+    {
+      "start_us": 209078361.7,
+      "end_us": 209708886.65555555,
+      "records": 64,
+      "output_bytes": 5456,
+      "span_us": 630524.955555542,
+      "wire_min_us": 473611.1111111111,
+      "extra_percent": 33.13136891495314
+    },
+    {
+      "start_us": 210253387.975,
+      "end_us": 210884197.05555555,
+      "records": 64,
+      "output_bytes": 5456,
+      "span_us": 630809.080555542,
+      "wire_min_us": 473611.1111111111,
+      "extra_percent": 33.1913601172992
+    },
+    {
+      "start_us": 211445198.4,
+      "end_us": 212077524.43055555,
+      "records": 64,
+      "output_bytes": 5463,
+      "span_us": 632326.030555542,
+      "wire_min_us": 474218.75,
+      "extra_percent": 33.34057975471065
+    },
+    {
+      "start_us": 212628666.0,
+      "end_us": 213257844.45555553,
+      "records": 64,
+      "output_bytes": 5463,
+      "span_us": 629178.455555542,
+      "wire_min_us": 474218.75,
+      "extra_percent": 32.67684071022963
+    },
+    {
+      "start_us": 213820456.9,
+      "end_us": 214450029.58055553,
+      "records": 64,
+      "output_bytes": 5463,
+      "span_us": 629572.680555542,
+      "wire_min_us": 474218.75,
+      "extra_percent": 32.75997217645696
+    },
+    {
+      "start_us": 215011698.85,
+      "end_us": 215641604.23055553,
+      "records": 64,
+      "output_bytes": 5463,
+      "span_us": 629905.380555542,
+      "wire_min_us": 474218.75,
+      "extra_percent": 32.83012967233834
+    },
+    {
+      "start_us": 216203833.5,
+      "end_us": 216837266.28055555,
+      "records": 64,
+      "output_bytes": 5470,
+      "span_us": 633432.780555542,
+      "wire_min_us": 474826.3888888889,
+      "extra_percent": 33.403028007309764
+    },
+    {
+      "start_us": 217385667.525,
+      "end_us": 218015956.30555555,
+      "records": 64,
+      "output_bytes": 5470,
+      "span_us": 630288.780555542,
+      "wire_min_us": 474826.3888888889,
+      "extra_percent": 32.7408912614231
+    },
+    {
+      "start_us": 218578871.525,
+      "end_us": 219211216.05555555,
+      "records": 64,
+      "output_bytes": 5470,
+      "span_us": 632344.530555542,
+      "wire_min_us": 474826.3888888889,
+      "extra_percent": 33.17383897623114
+    },
+    {
+      "start_us": 219762471.625,
+      "end_us": 220392883.60555553,
+      "records": 64,
+      "output_bytes": 5470,
+      "span_us": 630411.980555542,
+      "wire_min_us": 474826.3888888889,
+      "extra_percent": 32.766837586834455
+    },
+    {
+      "start_us": 220953211.55,
+      "end_us": 221587357.05555555,
+      "records": 64,
+      "output_bytes": 5477,
+      "span_us": 634145.505555542,
+      "wire_min_us": 475434.02777777775,
+      "extra_percent": 33.382439729776216
+    },
+    {
+      "start_us": 222145645.7,
+      "end_us": 222778519.00555554,
+      "records": 64,
+      "output_bytes": 5477,
+      "span_us": 632873.305555542,
+      "wire_min_us": 475434.02777777775,
+      "extra_percent": 33.11485265656098
+    },
+    {
+      "start_us": 223345727.95,
+      "end_us": 223977662.93055555,
+      "records": 64,
+      "output_bytes": 5477,
+      "span_us": 631934.980555542,
+      "wire_min_us": 475434.02777777775,
+      "extra_percent": 32.91749088917007
+    },
+    {
+      "start_us": 224537469.65,
+      "end_us": 225170503.18055555,
+      "records": 64,
+      "output_bytes": 5477,
+      "span_us": 633033.530555542,
+      "wire_min_us": 475434.02777777775,
+      "extra_percent": 33.1485534416623
+    },
+    {
+      "start_us": 225728618.3,
+      "end_us": 226362797.45555553,
+      "records": 64,
+      "output_bytes": 5484,
+      "span_us": 634179.155555542,
+      "wire_min_us": 476041.6666666667,
+      "extra_percent": 33.219253683439874
+    },
+    {
+      "start_us": 226911470.925,
+      "end_us": 227545192.18055555,
+      "records": 64,
+      "output_bytes": 5484,
+      "span_us": 633721.255555542,
+      "wire_min_us": 476041.6666666667,
+      "extra_percent": 33.123064624358925
+    },
+    {
+      "start_us": 228103395.1,
+      "end_us": 228735712.03055555,
+      "records": 64,
+      "output_bytes": 5484,
+      "span_us": 632316.930555542,
+      "wire_min_us": 476041.6666666667,
+      "extra_percent": 32.82806418672217
+    },
+    {
+      "start_us": 229295392.275,
+      "end_us": 229929688.53055555,
+      "records": 64,
+      "output_bytes": 5484,
+      "span_us": 634296.255555542,
+      "wire_min_us": 476041.6666666667,
+      "extra_percent": 33.2438523705296
+    },
+    {
+      "start_us": 230482334.775,
+      "end_us": 231114662.35555553,
+      "records": 64,
+      "output_bytes": 5491,
+      "span_us": 632327.580555542,
+      "wire_min_us": 476649.30555555556,
+      "extra_percent": 32.660967546892074
+    },
+    {
+      "start_us": 231670363.275,
+      "end_us": 232301776.38055554,
+      "records": 64,
+      "output_bytes": 5491,
+      "span_us": 631413.105555542,
+      "wire_min_us": 476649.30555555556,
+      "extra_percent": 32.46911265707237
+    },
+    {
+      "start_us": 232861550.45,
+      "end_us": 233497771.90555555,
+      "records": 64,
+      "output_bytes": 5491,
+      "span_us": 636221.455555542,
+      "wire_min_us": 476649.30555555556,
+      "extra_percent": 33.47789415406746
+    },
+    {
+      "start_us": 234045835.275,
+      "end_us": 234678549.25555554,
+      "records": 64,
+      "output_bytes": 5491,
+      "span_us": 632713.980555542,
+      "wire_min_us": 476649.30555555556,
+      "extra_percent": 32.74203343652968
+    },
+    {
+      "start_us": 235228369.4,
+      "end_us": 235861145.18055555,
+      "records": 64,
+      "output_bytes": 5491,
+      "span_us": 632775.780555542,
+      "wire_min_us": 476649.30555555556,
+      "extra_percent": 32.754998943723244
+    },
+    {
+      "start_us": 236411626.5,
+      "end_us": 237046754.38055554,
+      "records": 64,
+      "output_bytes": 5491,
+      "span_us": 635127.880555542,
+      "wire_min_us": 476649.30555555556,
+      "extra_percent": 33.24846446912846
+    },
+    {
+      "start_us": 237603357.15,
+      "end_us": 238238206.93055555,
+      "records": 64,
+      "output_bytes": 5491,
+      "span_us": 634849.780555542,
+      "wire_min_us": 476649.30555555556,
+      "extra_percent": 33.19011968675729
+    },
+    {
+      "start_us": 238778682.175,
+      "end_us": 239411438.33055553,
+      "records": 64,
+      "output_bytes": 5491,
+      "span_us": 632756.155555542,
+      "wire_min_us": 476649.30555555556,
+      "extra_percent": 32.750881660896816
+    },
+    {
+      "start_us": 239961666.525,
+      "end_us": 240594238.33055553,
+      "records": 64,
+      "output_bytes": 5491,
+      "span_us": 632571.805555542,
+      "wire_min_us": 476649.30555555556,
+      "extra_percent": 32.712205427059615
+    },
+    {
+      "start_us": 241152700.975,
+      "end_us": 241786837.73055553,
+      "records": 64,
+      "output_bytes": 5491,
+      "span_us": 634136.755555542,
+      "wire_min_us": 476649.30555555556,
+      "extra_percent": 33.04052857402737
+    },
+    {
+      "start_us": 242335969.325,
+      "end_us": 242969318.18055555,
+      "records": 64,
+      "output_bytes": 5491,
+      "span_us": 633348.855555542,
+      "wire_min_us": 476649.30555555556,
+      "extra_percent": 32.87522884720169
+    },
+    {
+      "start_us": 243528406.225,
+      "end_us": 244161721.75555554,
+      "records": 64,
+      "output_bytes": 5498,
+      "span_us": 633315.530555542,
+      "wire_min_us": 477256.94444444444,
+      "extra_percent": 32.69907078937511
+    },
+    {
+      "start_us": 244711449.825,
+      "end_us": 245346372.05555555,
+      "records": 64,
+      "output_bytes": 5498,
+      "span_us": 634922.230555542,
+      "wire_min_us": 477256.94444444444,
+      "extra_percent": 33.0357238268433
+    },
+    {
+      "start_us": 245905193.45,
+      "end_us": 246536882.53055555,
+      "records": 64,
+      "output_bytes": 5498,
+      "span_us": 631689.080555542,
+      "wire_min_us": 477256.94444444444,
+      "extra_percent": 32.35827951982255
+    },
+    {
+      "start_us": 247087534.575,
+      "end_us": 247721863.33055553,
+      "records": 64,
+      "output_bytes": 5498,
+      "span_us": 634328.755555542,
+      "wire_min_us": 477256.94444444444,
+      "extra_percent": 32.91137257184147
+    },
+    {
+      "start_us": 248278368.025,
+      "end_us": 248913364.10555553,
+      "records": 64,
+      "output_bytes": 5505,
+      "span_us": 634996.080555542,
+      "wire_min_us": 477864.5833333333,
+      "extra_percent": 32.88201358764478
+    },
+    {
+      "start_us": 249484788.9,
+      "end_us": 250123017.30555555,
+      "records": 64,
+      "output_bytes": 5505,
+      "span_us": 638228.405555542,
+      "wire_min_us": 477864.5833333333,
+      "extra_percent": 33.55842383287637
+    },
+    {
+      "start_us": 250662205.35,
+      "end_us": 251299576.05555555,
+      "records": 64,
+      "output_bytes": 5505,
+      "span_us": 637370.705555542,
+      "wire_min_us": 477864.5833333333,
+      "extra_percent": 33.378937838325974
+    },
+    {
+      "start_us": 251845650.7,
+      "end_us": 252480606.18055555,
+      "records": 64,
+      "output_bytes": 5505,
+      "span_us": 634955.480555542,
+      "wire_min_us": 477864.5833333333,
+      "extra_percent": 32.873517456854586
+    },
+    {
+      "start_us": 253045692.7,
+      "end_us": 253680817.68055555,
+      "records": 64,
+      "output_bytes": 5512,
+      "span_us": 635124.980555542,
+      "wire_min_us": 478472.22222222225,
+      "extra_percent": 32.74019912916988
+    },
+    {
+      "start_us": 254237491.625,
+      "end_us": 254873189.20555553,
+      "records": 64,
+      "output_bytes": 5512,
+      "span_us": 635697.580555542,
+      "wire_min_us": 478472.22222222225,
+      "extra_percent": 32.859871698110375
+    },
+    {
+      "start_us": 255419298.75,
+      "end_us": 256054585.15555555,
+      "records": 64,
+      "output_bytes": 5512,
+      "span_us": 635286.405555542,
+      "wire_min_us": 478472.22222222225,
+      "extra_percent": 32.77393671988105
+    }
+  ],
+  "pir_during_journal": {
+    "summary": {
+      "n": 19,
+      "min_us": 19045.325,
+      "avg_us": 334935.07368421054,
+      "max_us": 609237.925,
+      "p99_us": 609237.925
+    },
+    "trials": [
+      {
+        "edge_us": 30012011.275,
+        "response_us": 30105588.525,
+        "latency_us": 93577.25,
+        "journal_index": 11
+      },
+      {
+        "edge_us": 37879212.275,
+        "response_us": 38446275.375,
+        "latency_us": 567063.1,
+        "journal_index": 18
+      },
+      {
+        "edge_us": 40379343.55,
+        "response_us": 40820483.65,
+        "latency_us": 441140.1,
+        "journal_index": 20
+      },
+      {
+        "edge_us": 42887675.625,
+        "response_us": 43197624.075,
+        "latency_us": 309948.45,
+        "journal_index": 22
+      },
+      {
+        "edge_us": 50970973.2,
+        "response_us": 51556163.225,
+        "latency_us": 585190.025,
+        "journal_index": 29
+      },
+      {
+        "edge_us": 53404402.75,
+        "response_us": 53937423.575,
+        "latency_us": 533020.825,
+        "journal_index": 31
+      },
+      {
+        "edge_us": 55878434.2,
+        "response_us": 56322480.6,
+        "latency_us": 444046.4,
+        "journal_index": 33
+      },
+      {
+        "edge_us": 64453541.725,
+        "response_us": 64609389.65,
+        "latency_us": 155847.925,
+        "journal_index": 40
+      },
+      {
+        "edge_us": 70471019.075,
+        "response_us": 70582737.0,
+        "latency_us": 111717.925,
+        "journal_index": 45
+      },
+      {
+        "edge_us": 88350242.65,
+        "response_us": 88486694.65,
+        "latency_us": 136452.0,
+        "journal_index": 60
+      },
+      {
+        "edge_us": 93125204.9,
+        "response_us": 93228299.8,
+        "latency_us": 103094.9,
+        "journal_index": 64
+      },
+      {
+        "edge_us": 95441932.675,
+        "response_us": 95607847.4,
+        "latency_us": 165914.725,
+        "journal_index": 66
+      },
+      {
+        "edge_us": 105966165.875,
+        "response_us": 106280271.55,
+        "latency_us": 314105.675,
+        "journal_index": 75
+      },
+      {
+        "edge_us": 108650301.575,
+        "response_us": 108669346.9,
+        "latency_us": 19045.325,
+        "journal_index": 77
+      },
+      {
+        "edge_us": 114392076.85,
+        "response_us": 114608548.425,
+        "latency_us": 216471.575,
+        "journal_index": 82
+      },
+      {
+        "edge_us": 124717007.725,
+        "response_us": 125326245.65,
+        "latency_us": 609237.925,
+        "journal_index": 91
+      },
+      {
+        "edge_us": 127125337.475,
+        "response_us": 127696350.275,
+        "latency_us": 571012.8,
+        "journal_index": 93
+      },
+      {
+        "edge_us": 129608770.625,
+        "response_us": 130074050.475,
+        "latency_us": 465279.85,
+        "journal_index": 95
+      },
+      {
+        "edge_us": 131917000.275,
+        "response_us": 132438599.9,
+        "latency_us": 521599.625,
+        "journal_index": 97
+      }
+    ],
+    "pairing_valid": true,
+    "note": "Conservative overlap: PIR front between first RECORD byte and DONE stop bit. Pairing requires zero drops and equal event/response counts."
+  },
+  "comparison": [
+    {
+      "name": "mechanical",
+      "firmware": {
+        "name": "mechanical",
+        "n": 11537,
+        "min_us": 1238,
+        "avg_us": 1269,
+        "max_us": 11648
+      },
+      "gpio": {
+        "n": 11537,
+        "min_us": 1094.15,
+        "avg_us": 1109.9840448123427,
+        "max_us": 11473.65,
+        "p99_us": 1107.575
+      },
+      "note": "Task span also includes dispatch/clock calls; GPIO excludes them. Light GPIO wraps ADC only, not detector."
+    },
+    {
+      "name": "light",
+      "firmware": {
+        "name": "light",
+        "n": 6009,
+        "min_us": 228,
+        "avg_us": 247,
+        "max_us": 303
+      },
+      "gpio": {
+        "n": 6009,
+        "min_us": 69.675,
+        "avg_us": 73.31150357796638,
+        "max_us": 92.05,
+        "p99_us": 75.675
+      },
+      "note": "Task span also includes dispatch/clock calls; GPIO excludes them. Light GPIO wraps ADC only, not detector."
+    },
+    {
+      "name": "pir_latency",
+      "firmware": {
+        "name": "pir_latency",
+        "n": 40,
+        "min_us": 556,
+        "avg_us": 160640,
+        "max_us": 609230
+      },
+      "gpio": {
+        "n": 40,
+        "min_us": 564.25,
+        "avg_us": 160648.765625,
+        "max_us": 609237.925,
+        "p99_us": 609237.925
+      },
+      "note": "Task span also includes dispatch/clock calls; GPIO excludes them. Light GPIO wraps ADC only, not detector."
+    }
+  ]
+}

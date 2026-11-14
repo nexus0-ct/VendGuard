@@ -1,0 +1,1149 @@
+{
+  "scenario": "S2",
+  "rehearsal": false,
+  "utc": "2026-11-13T16:40:09.699042+00:00",
+  "elf_sha256": "140512a6a13ad10f3e883d48d0d23f7ccc51bd055ec9bc6a9c2a6c187539d130",
+  "expected_id": "vg4-c9184553a36d215d",
+  "seconds": 3600.0,
+  "mode": "guard",
+  "collector_sha256": "48ba7cf3c893841762892b18300981e431b571008dbf6d79c796fc3c26504142",
+  "commands": [
+    {
+      "host_s": 2.952192125027068,
+      "text": "version"
+    },
+    {
+      "host_s": 3.060756167047657,
+      "text": "clock"
+    },
+    {
+      "host_s": 3.432372250012122,
+      "text": "clock"
+    },
+    {
+      "host_s": 3.8039494591066614,
+      "text": "status"
+    },
+    {
+      "host_s": 4.43557883403264,
+      "text": "status"
+    },
+    {
+      "host_s": 5.063367584021762,
+      "text": "status"
+    },
+    {
+      "host_s": 5.699125042068772,
+      "text": "status"
+    },
+    {
+      "host_s": 6.32740020903293,
+      "text": "status"
+    },
+    {
+      "host_s": 6.972850334015675,
+      "text": "status"
+    },
+    {
+      "host_s": 7.615057459101081,
+      "text": "status"
+    },
+    {
+      "host_s": 8.249112542020157,
+      "text": "status"
+    },
+    {
+      "host_s": 8.877287334064022,
+      "text": "status"
+    },
+    {
+      "host_s": 9.518947667093016,
+      "text": "status"
+    },
+    {
+      "host_s": 10.160169917042367,
+      "text": "status"
+    },
+    {
+      "host_s": 10.798431750037707,
+      "text": "status"
+    },
+    {
+      "host_s": 11.428191625047475,
+      "text": "status"
+    },
+    {
+      "host_s": 12.062936084112152,
+      "text": "status"
+    },
+    {
+      "host_s": 12.166156709077768,
+      "text": "telemetry 1"
+    },
+    {
+      "host_s": 12.27410691708792,
+      "text": "guard"
+    },
+    {
+      "host_s": 12.37778837501537,
+      "text": "os heap"
+    },
+    {
+      "host_s": 12.485346959088929,
+      "text": "measure on"
+    },
+    {
+      "host_s": 12.697225417010486,
+      "text": "status"
+    },
+    {
+      "host_s": 12.802827459061518,
+      "text": "service"
+    },
+    {
+      "host_s": 28.034235084080137,
+      "text": "status"
+    },
+    {
+      "host_s": 43.09633241710253,
+      "text": "guard"
+    },
+    {
+      "host_s": 58.05339462507982,
+      "text": "probe"
+    },
+    {
+      "host_s": 73.11987512500491,
+      "text": "service"
+    },
+    {
+      "host_s": 88.06316412508022,
+      "text": "status"
+    },
+    {
+      "host_s": 103.02129762503318,
+      "text": "guard"
+    },
+    {
+      "host_s": 118.0314180420246,
+      "text": "probe"
+    },
+    {
+      "host_s": 133.0276445420459,
+      "text": "service"
+    },
+    {
+      "host_s": 148.113424167037,
+      "text": "status"
+    },
+    {
+      "host_s": 163.08532958407886,
+      "text": "guard"
+    },
+    {
+      "host_s": 178.03662354208063,
+      "text": "probe"
+    },
+    {
+      "host_s": 193.0797980420757,
+      "text": "service"
+    },
+    {
+      "host_s": 208.03564608399756,
+      "text": "status"
+    },
+    {
+      "host_s": 223.11343391705304,
+      "text": "guard"
+    },
+    {
+      "host_s": 238.05923016706947,
+      "text": "probe"
+    },
+    {
+      "host_s": 253.0940314590698,
+      "text": "service"
+    },
+    {
+      "host_s": 268.03912758408114,
+      "text": "status"
+    },
+    {
+      "host_s": 284.16695262503345,
+      "text": "guard"
+    },
+    {
+      "host_s": 299.1131162920501,
+      "text": "probe"
+    },
+    {
+      "host_s": 314.1703206670936,
+      "text": "service"
+    },
+    {
+      "host_s": 329.0860175000271,
+      "text": "status"
+    },
+    {
+      "host_s": 344.10796900000423,
+      "text": "guard"
+    },
+    {
+      "host_s": 359.1620732090669,
+      "text": "probe"
+    },
+    {
+      "host_s": 374.13410141703207,
+      "text": "service"
+    },
+    {
+      "host_s": 389.1567772090202,
+      "text": "status"
+    },
+    {
+      "host_s": 404.09346804209054,
+      "text": "guard"
+    },
+    {
+      "host_s": 419.151926334016,
+      "text": "probe"
+    },
+    {
+      "host_s": 434.08355058403686,
+      "text": "service"
+    },
+    {
+      "host_s": 449.12591350008734,
+      "text": "status"
+    },
+    {
+      "host_s": 464.10758370906115,
+      "text": "guard"
+    },
+    {
+      "host_s": 479.15513033408206,
+      "text": "probe"
+    },
+    {
+      "host_s": 494.1921324171126,
+      "text": "service"
+    },
+    {
+      "host_s": 509.1296728750458,
+      "text": "status"
+    },
+    {
+      "host_s": 524.117505250033,
+      "text": "guard"
+    },
+    {
+      "host_s": 539.185410792008,
+      "text": "probe"
+    },
+    {
+      "host_s": 554.1117212090176,
+      "text": "service"
+    },
+    {
+      "host_s": 569.1640374590643,
+      "text": "status"
+    },
+    {
+      "host_s": 584.0958277920727,
+      "text": "guard"
+    },
+    {
+      "host_s": 599.167022125097,
+      "text": "probe"
+    },
+    {
+      "host_s": 614.1457269591046,
+      "text": "service"
+    },
+    {
+      "host_s": 629.1492515420541,
+      "text": "status"
+    },
+    {
+      "host_s": 644.0841487920843,
+      "text": "guard"
+    },
+    {
+      "host_s": 659.0927908340236,
+      "text": "probe"
+    },
+    {
+      "host_s": 674.1022220000159,
+      "text": "service"
+    },
+    {
+      "host_s": 689.1102679590695,
+      "text": "status"
+    },
+    {
+      "host_s": 704.1457146250177,
+      "text": "guard"
+    },
+    {
+      "host_s": 719.1325162500143,
+      "text": "probe"
+    },
+    {
+      "host_s": 734.0889168340946,
+      "text": "service"
+    },
+    {
+      "host_s": 749.1602520419983,
+      "text": "status"
+    },
+    {
+      "host_s": 764.1602667090483,
+      "text": "guard"
+    },
+    {
+      "host_s": 779.156955792103,
+      "text": "probe"
+    },
+    {
+      "host_s": 794.1609360000584,
+      "text": "service"
+    },
+    {
+      "host_s": 809.1091591670411,
+      "text": "status"
+    },
+    {
+      "host_s": 824.1528519170824,
+      "text": "guard"
+    },
+    {
+      "host_s": 839.1038510421058,
+      "text": "probe"
+    },
+    {
+      "host_s": 854.1416125420947,
+      "text": "service"
+    },
+    {
+      "host_s": 869.1709976670099,
+      "text": "status"
+    },
+    {
+      "host_s": 884.1350472090999,
+      "text": "guard"
+    },
+    {
+      "host_s": 899.0768839170923,
+      "text": "probe"
+    },
+    {
+      "host_s": 914.1517084590159,
+      "text": "service"
+    },
+    {
+      "host_s": 914.2525967500405,
+      "text": "memory"
+    },
+    {
+      "host_s": 914.3566742090043,
+      "text": "os heap"
+    },
+    {
+      "host_s": 929.1134319170378,
+      "text": "status"
+    },
+    {
+      "host_s": 944.1716155000031,
+      "text": "guard"
+    },
+    {
+      "host_s": 959.1041560420999,
+      "text": "probe"
+    },
+    {
+      "host_s": 974.1311493751127,
+      "text": "service"
+    },
+    {
+      "host_s": 989.0975217090454,
+      "text": "status"
+    },
+    {
+      "host_s": 1004.0943820840912,
+      "text": "guard"
+    },
+    {
+      "host_s": 1019.132063709083,
+      "text": "probe"
+    },
+    {
+      "host_s": 1034.0827738750959,
+      "text": "service"
+    },
+    {
+      "host_s": 1049.1507585000945,
+      "text": "status"
+    },
+    {
+      "host_s": 1064.1103860840667,
+      "text": "guard"
+    },
+    {
+      "host_s": 1079.1718473340152,
+      "text": "probe"
+    },
+    {
+      "host_s": 1094.1104785840726,
+      "text": "service"
+    },
+    {
+      "host_s": 1109.1815741250757,
+      "text": "status"
+    },
+    {
+      "host_s": 1124.1498098340817,
+      "text": "guard"
+    },
+    {
+      "host_s": 1139.094080042094,
+      "text": "probe"
+    },
+    {
+      "host_s": 1154.172498500091,
+      "text": "service"
+    },
+    {
+      "host_s": 1169.182368750102,
+      "text": "status"
+    },
+    {
+      "host_s": 1184.150165875093,
+      "text": "guard"
+    },
+    {
+      "host_s": 1199.1117831250886,
+      "text": "probe"
+    },
+    {
+      "host_s": 1214.1476185000502,
+      "text": "service"
+    },
+    {
+      "host_s": 1229.1200646250509,
+      "text": "status"
+    },
+    {
+      "host_s": 1244.1137221670942,
+      "text": "guard"
+    },
+    {
+      "host_s": 1259.090108125005,
+      "text": "probe"
+    },
+    {
+      "host_s": 1274.1423969590105,
+      "text": "service"
+    },
+    {
+      "host_s": 1289.1580936250975,
+      "text": "status"
+    },
+    {
+      "host_s": 1304.1180886250222,
+      "text": "guard"
+    },
+    {
+      "host_s": 1319.1572472091066,
+      "text": "probe"
+    },
+    {
+      "host_s": 1334.1144445000682,
+      "text": "service"
+    },
+    {
+      "host_s": 1349.0823397920467,
+      "text": "status"
+    },
+    {
+      "host_s": 1364.0717208751012,
+      "text": "guard"
+    },
+    {
+      "host_s": 1379.1480539171025,
+      "text": "probe"
+    },
+    {
+      "host_s": 1394.0895370841026,
+      "text": "service"
+    },
+    {
+      "host_s": 1409.1370025420329,
+      "text": "status"
+    },
+    {
+      "host_s": 1424.116712750052,
+      "text": "guard"
+    },
+    {
+      "host_s": 1439.1673442090396,
+      "text": "probe"
+    },
+    {
+      "host_s": 1454.1807430840563,
+      "text": "service"
+    },
+    {
+      "host_s": 1469.1170572920237,
+      "text": "status"
+    },
+    {
+      "host_s": 1484.165911875083,
+      "text": "guard"
+    },
+    {
+      "host_s": 1499.1308109590318,
+      "text": "probe"
+    },
+    {
+      "host_s": 1514.16447454202,
+      "text": "service"
+    },
+    {
+      "host_s": 1529.0788270840421,
+      "text": "status"
+    },
+    {
+      "host_s": 1544.129283959046,
+      "text": "guard"
+    },
+    {
+      "host_s": 1559.171361500048,
+      "text": "probe"
+    },
+    {
+      "host_s": 1574.11310645903,
+      "text": "service"
+    },
+    {
+      "host_s": 1589.1050479999976,
+      "text": "status"
+    },
+    {
+      "host_s": 1604.1714754590066,
+      "text": "guard"
+    },
+    {
+      "host_s": 1619.1281310000923,
+      "text": "probe"
+    },
+    {
+      "host_s": 1634.1273860420333,
+      "text": "service"
+    },
+    {
+      "host_s": 1649.1109995840816,
+      "text": "status"
+    },
+    {
+      "host_s": 1664.1182903751032,
+      "text": "guard"
+    },
+    {
+      "host_s": 1679.1084310420556,
+      "text": "probe"
+    },
+    {
+      "host_s": 1694.0925681251101,
+      "text": "service"
+    },
+    {
+      "host_s": 1709.0912539170822,
+      "text": "status"
+    },
+    {
+      "host_s": 1724.1131867500953,
+      "text": "guard"
+    },
+    {
+      "host_s": 1739.10918579204,
+      "text": "probe"
+    },
+    {
+      "host_s": 1754.1040189170744,
+      "text": "service"
+    },
+    {
+      "host_s": 1769.1138499170775,
+      "text": "status"
+    },
+    {
+      "host_s": 1784.12186475005,
+      "text": "guard"
+    },
+    {
+      "host_s": 1799.090655334061,
+      "text": "probe"
+    },
+    {
+      "host_s": 1814.0788708750624,
+      "text": "service"
+    },
+    {
+      "host_s": 1814.1850288340356,
+      "text": "memory"
+    },
+    {
+      "host_s": 1814.2905689170584,
+      "text": "os heap"
+    },
+    {
+      "host_s": 1829.075767334085,
+      "text": "status"
+    },
+    {
+      "host_s": 1844.1726635420928,
+      "text": "guard"
+    },
+    {
+      "host_s": 1859.070606000023,
+      "text": "probe"
+    },
+    {
+      "host_s": 1874.0660031250445,
+      "text": "service"
+    },
+    {
+      "host_s": 1889.0786283341004,
+      "text": "status"
+    },
+    {
+      "host_s": 1904.0702888750238,
+      "text": "guard"
+    },
+    {
+      "host_s": 1919.1254675000673,
+      "text": "probe"
+    },
+    {
+      "host_s": 1934.0929611671017,
+      "text": "service"
+    },
+    {
+      "host_s": 1949.0774505840382,
+      "text": "status"
+    },
+    {
+      "host_s": 1964.0922765420983,
+      "text": "guard"
+    },
+    {
+      "host_s": 1979.0686164170038,
+      "text": "probe"
+    },
+    {
+      "host_s": 1994.1382215840276,
+      "text": "service"
+    },
+    {
+      "host_s": 2009.161893542041,
+      "text": "status"
+    },
+    {
+      "host_s": 2024.096163042006,
+      "text": "guard"
+    },
+    {
+      "host_s": 2039.0775168751134,
+      "text": "probe"
+    },
+    {
+      "host_s": 2054.1099394171033,
+      "text": "service"
+    },
+    {
+      "host_s": 2069.0938176671043,
+      "text": "status"
+    },
+    {
+      "host_s": 2084.141529250075,
+      "text": "guard"
+    },
+    {
+      "host_s": 2099.1348134170985,
+      "text": "probe"
+    },
+    {
+      "host_s": 2114.1215420000954,
+      "text": "service"
+    },
+    {
+      "host_s": 2129.109369667014,
+      "text": "status"
+    },
+    {
+      "host_s": 2144.0663785000797,
+      "text": "guard"
+    },
+    {
+      "host_s": 2159.1267292920966,
+      "text": "probe"
+    },
+    {
+      "host_s": 2174.0932931670686,
+      "text": "service"
+    },
+    {
+      "host_s": 2189.0726418340346,
+      "text": "status"
+    },
+    {
+      "host_s": 2204.1237261670176,
+      "text": "guard"
+    },
+    {
+      "host_s": 2219.0843489590334,
+      "text": "probe"
+    },
+    {
+      "host_s": 2234.1012297091074,
+      "text": "service"
+    },
+    {
+      "host_s": 2249.074706042069,
+      "text": "status"
+    },
+    {
+      "host_s": 2264.087955709081,
+      "text": "guard"
+    },
+    {
+      "host_s": 2279.103845542064,
+      "text": "probe"
+    },
+    {
+      "host_s": 2294.164936959045,
+      "text": "service"
+    },
+    {
+      "host_s": 2309.1329767920543,
+      "text": "status"
+    },
+    {
+      "host_s": 2324.115906084073,
+      "text": "guard"
+    },
+    {
+      "host_s": 2339.103794499999,
+      "text": "probe"
+    },
+    {
+      "host_s": 2354.138083917089,
+      "text": "service"
+    },
+    {
+      "host_s": 2369.0958281250205,
+      "text": "status"
+    },
+    {
+      "host_s": 2384.0828812500695,
+      "text": "guard"
+    },
+    {
+      "host_s": 2399.083702000091,
+      "text": "probe"
+    },
+    {
+      "host_s": 2414.1310691250255,
+      "text": "service"
+    },
+    {
+      "host_s": 2429.1576033340534,
+      "text": "status"
+    },
+    {
+      "host_s": 2444.115508750081,
+      "text": "guard"
+    },
+    {
+      "host_s": 2459.1275962500367,
+      "text": "probe"
+    },
+    {
+      "host_s": 2474.113901750068,
+      "text": "service"
+    },
+    {
+      "host_s": 2489.07993366709,
+      "text": "status"
+    },
+    {
+      "host_s": 2504.0907801249996,
+      "text": "guard"
+    },
+    {
+      "host_s": 2519.146353084012,
+      "text": "probe"
+    },
+    {
+      "host_s": 2534.0971310420427,
+      "text": "service"
+    },
+    {
+      "host_s": 2549.1414300840115,
+      "text": "status"
+    },
+    {
+      "host_s": 2564.124459959101,
+      "text": "guard"
+    },
+    {
+      "host_s": 2579.146823209012,
+      "text": "probe"
+    },
+    {
+      "host_s": 2594.085770750069,
+      "text": "service"
+    },
+    {
+      "host_s": 2609.071877792012,
+      "text": "status"
+    },
+    {
+      "host_s": 2624.0626781670144,
+      "text": "guard"
+    },
+    {
+      "host_s": 2639.1359132090583,
+      "text": "probe"
+    },
+    {
+      "host_s": 2654.1109782090643,
+      "text": "service"
+    },
+    {
+      "host_s": 2669.1488463340793,
+      "text": "status"
+    },
+    {
+      "host_s": 2684.08935420902,
+      "text": "guard"
+    },
+    {
+      "host_s": 2699.0915988750057,
+      "text": "probe"
+    },
+    {
+      "host_s": 2714.0706050000153,
+      "text": "service"
+    },
+    {
+      "host_s": 2714.176431,
+      "text": "memory"
+    },
+    {
+      "host_s": 2714.2833113750676,
+      "text": "os heap"
+    },
+    {
+      "host_s": 2729.136235459009,
+      "text": "status"
+    },
+    {
+      "host_s": 2744.1168437090237,
+      "text": "guard"
+    },
+    {
+      "host_s": 2759.09966645902,
+      "text": "probe"
+    },
+    {
+      "host_s": 2774.070493000094,
+      "text": "service"
+    },
+    {
+      "host_s": 2789.0908219590783,
+      "text": "status"
+    },
+    {
+      "host_s": 2804.107971834019,
+      "text": "guard"
+    },
+    {
+      "host_s": 2819.1170485420153,
+      "text": "probe"
+    },
+    {
+      "host_s": 2834.1251476251055,
+      "text": "service"
+    },
+    {
+      "host_s": 2849.0922143340576,
+      "text": "status"
+    },
+    {
+      "host_s": 2864.1476422500564,
+      "text": "guard"
+    },
+    {
+      "host_s": 2879.1478862090735,
+      "text": "probe"
+    },
+    {
+      "host_s": 2894.082229334046,
+      "text": "service"
+    },
+    {
+      "host_s": 2909.127338292077,
+      "text": "status"
+    },
+    {
+      "host_s": 2924.15268341708,
+      "text": "guard"
+    },
+    {
+      "host_s": 2939.1081253750017,
+      "text": "probe"
+    },
+    {
+      "host_s": 2954.0757834170945,
+      "text": "service"
+    },
+    {
+      "host_s": 2969.136261542095,
+      "text": "status"
+    },
+    {
+      "host_s": 2984.1374513340415,
+      "text": "guard"
+    },
+    {
+      "host_s": 2999.147155459039,
+      "text": "probe"
+    },
+    {
+      "host_s": 3014.088037250098,
+      "text": "service"
+    },
+    {
+      "host_s": 3029.0966294590617,
+      "text": "status"
+    },
+    {
+      "host_s": 3044.0696335000684,
+      "text": "guard"
+    },
+    {
+      "host_s": 3059.112743542064,
+      "text": "probe"
+    },
+    {
+      "host_s": 3074.114541125018,
+      "text": "service"
+    },
+    {
+      "host_s": 3089.1348182091024,
+      "text": "status"
+    },
+    {
+      "host_s": 3104.087568084011,
+      "text": "guard"
+    },
+    {
+      "host_s": 3119.0659210000886,
+      "text": "probe"
+    },
+    {
+      "host_s": 3134.1107010840205,
+      "text": "service"
+    },
+    {
+      "host_s": 3149.1247154590674,
+      "text": "status"
+    },
+    {
+      "host_s": 3164.100709750084,
+      "text": "guard"
+    },
+    {
+      "host_s": 3179.0948377921013,
+      "text": "probe"
+    },
+    {
+      "host_s": 3194.1094415840926,
+      "text": "service"
+    },
+    {
+      "host_s": 3209.070247084019,
+      "text": "status"
+    },
+    {
+      "host_s": 3224.1338680000044,
+      "text": "guard"
+    },
+    {
+      "host_s": 3239.15797566704,
+      "text": "probe"
+    },
+    {
+      "host_s": 3254.0960724590113,
+      "text": "service"
+    },
+    {
+      "host_s": 3269.1085912920535,
+      "text": "status"
+    },
+    {
+      "host_s": 3284.118221667013,
+      "text": "guard"
+    },
+    {
+      "host_s": 3299.0546212500194,
+      "text": "probe"
+    },
+    {
+      "host_s": 3314.0972569590667,
+      "text": "service"
+    },
+    {
+      "host_s": 3329.133406292065,
+      "text": "status"
+    },
+    {
+      "host_s": 3344.0653139170026,
+      "text": "guard"
+    },
+    {
+      "host_s": 3359.051967250067,
+      "text": "probe"
+    },
+    {
+      "host_s": 3374.0725114170928,
+      "text": "service"
+    },
+    {
+      "host_s": 3389.1117605420295,
+      "text": "status"
+    },
+    {
+      "host_s": 3404.093090209062,
+      "text": "guard"
+    },
+    {
+      "host_s": 3419.1582113340264,
+      "text": "probe"
+    },
+    {
+      "host_s": 3434.1299682090757,
+      "text": "service"
+    },
+    {
+      "host_s": 3449.0583038340556,
+      "text": "status"
+    },
+    {
+      "host_s": 3464.0867141250055,
+      "text": "guard"
+    },
+    {
+      "host_s": 3479.113417125074,
+      "text": "probe"
+    },
+    {
+      "host_s": 3494.0641075840686,
+      "text": "service"
+    },
+    {
+      "host_s": 3509.0641097920015,
+      "text": "status"
+    },
+    {
+      "host_s": 3524.075743542053,
+      "text": "guard"
+    },
+    {
+      "host_s": 3539.1012852920685,
+      "text": "probe"
+    },
+    {
+      "host_s": 3554.125036667101,
+      "text": "service"
+    },
+    {
+      "host_s": 3569.115673042019,
+      "text": "status"
+    },
+    {
+      "host_s": 3584.124418750056,
+      "text": "guard"
+    },
+    {
+      "host_s": 3599.1211080000503,
+      "text": "probe"
+    },
+    {
+      "host_s": 3614.0985202090815,
+      "text": "service"
+    },
+    {
+      "host_s": 3614.2042023340473,
+      "text": "memory"
+    },
+    {
+      "host_s": 3614.307610667078,
+      "text": "os heap"
+    },
+    {
+      "host_s": 3616.109452209086,
+      "text": ""
+    },
+    {
+      "host_s": 3616.3268078340916,
+      "text": "stats"
+    },
+    {
+      "host_s": 3617.8607913340675,
+      "text": "memory"
+    }
+  ],
+  "completed": true,
+  "continuous": true,
+  "valid": true,
+  "receive_progress_path": "/Users/pliffdax/Projects/university/Study/People/Шостак Богдан/2026-Fall/SP/Lab04/Work/rtos-v9-20261113-S2/S2.receive-progress.jsonl",
+  "clock_probe": [
+    {
+      "hal_ms": 2090,
+      "mcu_ms": 2090,
+      "os_ticks": 2002
+    },
+    {
+      "hal_ms": 2446,
+      "mcu_ms": 2446,
+      "os_ticks": 2357
+    }
+  ],
+  "start_mcu_ms": 11713,
+  "window_byte_offset": 4664,
+  "wall_s": 3623.2664017920615,
+  "uart_sha256": "fb4f6f506533aebb294d0faeee4a15dff46e678d9c08fd383b21f14294951e85",
+  "uart_bytes": 1096527,
+  "metrics_complete": true,
+  "mcu_elapsed_us": 3602797602,
+  "window_wall_s": 3603.52398037503,
+  "window_wall_is_lower_bound": true,
+  "status_samples": 7266,
+  "max_status_gap_ms": 545,
+  "collector_protocol_completed": false,
+  "post_window_diagnostic_failed": true,
+  "post_window_error": "no complete DONE for memory",
+  "original_collector_result": "S2.failed-collector.result.json",
+  "revalidated_from": "S2.window-validation.json",
+  "validation_method": "Existing ONE stats-frozen interval. Full independent VCD UART equals raw line stream; >1h monotonic MCU/VCD STATUS span, noBOOT/FATAL, complete14STAT/8SCHED/8JITTER/COUNTERS/MEM/TASK. No joined windows or additional MCU commands. Subsequent memory DONE failure is a separate failed diagnostic, not converted to pass.",
+  "memory_rows": [
+    "MEM stack_used=392 stack_reserve=1024 heap_arena=0 heap_used=0 heap_free=0",
+    "MEM stack_used=408 stack_reserve=1024 heap_arena=0 heap_used=0 heap_free=0",
+    "MEM stack_used=408 stack_reserve=1024 heap_arena=0 heap_used=0 heap_free=0",
+    "MEM stack_used=408 stack_reserve=1024 heap_arena=0 heap_used=0 heap_free=0",
+    "MEM stack_used=408 stack_reserve=1024 heap_arena=0 heap_used=0 heap_free=0",
+    "MEM stack_used=408 stack_reserve=1024 heap_arena=0 heap_used=0 heap_free=0"
+  ]
+}

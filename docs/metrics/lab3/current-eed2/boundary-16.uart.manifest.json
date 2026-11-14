@@ -1,0 +1,141 @@
+{
+  "scenario": "boundary",
+  "requested_wall_seconds": 15.0,
+  "build_expected": "vg3-eed2dae477f4fd8f",
+  "runner_sha256": "85513ba499fad3910f9d8dc793a992f05c46e16086b322c00dee78a4e0bf0c87",
+  "uart_parser_sha256": "72d78d293a15e3a04fd5c50a5b080f64cdca34b89152539bffb3c2b535e15471",
+  "started_utc": "2026-10-29T11:06:23.196508+00:00",
+  "source_head": "669317fb67c27c9d1480b4d1b8199a55e35657ca",
+  "port": 4136,
+  "seed": 36,
+  "commands": [
+    {
+      "host_elapsed_s": 0.394269292,
+      "ascii": "version"
+    },
+    {
+      "host_elapsed_s": 1.404110792,
+      "ascii": "status"
+    },
+    {
+      "host_elapsed_s": 2.421797417,
+      "ascii": "telemetry 1"
+    },
+    {
+      "host_elapsed_s": 2.6270708750000002,
+      "ascii": "measure on"
+    },
+    {
+      "host_elapsed_s": 2.8428865,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 3.900668375,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 4.8609575000000005,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 5.934571875,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 6.89244875,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 7.860146,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 8.916638292,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 9.867386125,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 10.934580292,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 11.894461458,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 12.85802075,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 13.927082958,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 14.890591,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 15.845202625,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 16.910007125,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 20.895801542,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 21.433916167,
+      "ascii": "stats"
+    },
+    {
+      "host_elapsed_s": 25.464068417,
+      "ascii": "memory"
+    },
+    {
+      "host_elapsed_s": 25.783711292,
+      "ascii": "verify"
+    },
+    {
+      "host_elapsed_s": 26.800540917,
+      "ascii": "durable"
+    }
+  ],
+  "development_short": false,
+  "s3_mean_burst_interval_s": null,
+  "s3_status_count": null,
+  "s3_handshake": null,
+  "s3_mode": null,
+  "s3_export_attempts": [],
+  "boundary_fixed_burst": 16,
+  "fault_nack_seconds": null,
+  "note": "Host time schedules stimuli only. Timing results must use MCU timestamps/VCD.",
+  "measurement_windows_us": [
+    18804478
+  ],
+  "endurance_adequate": true,
+  "completed": true,
+  "elapsed_wall_seconds": 31.154982333,
+  "log_sha256": "417a7d2363a7265638ee3c58ba4b7312596c38bf43b49a5c65987a1154085223",
+  "finished_utc": "2026-10-29T11:06:53.971134+00:00"
+}

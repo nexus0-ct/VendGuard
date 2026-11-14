@@ -1,0 +1,117 @@
+VG VERSION build=vg3-eed2dae477f4fd8f
+VG DONE op=version t_us=1561519
+VG STATUS ms=2556 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG DONE op=status t_us=2573546
+VG DONE op=telemetry 1 t_us=3580601
+VG MEASURE start
+VG STATUS ms=4003 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG DONE op=status t_us=4022809
+VG STATUS ms=4295 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=4793 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG STATUS ms=5294 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=5795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG STATUS ms=6293 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=6793 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG STATUS ms=7295 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=7795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG STATUS ms=8293 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=8794 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG STATUS ms=9293 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=9793 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG STATUS ms=10295 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=10795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG STATUS ms=11294 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=11795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG STATUS ms=12293 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=12793 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG STATUS ms=13293 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=13793 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG STATUS ms=14295 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=14793 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG STATUS ms=15295 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=15795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG STATUS ms=16294 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=16795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG STATUS ms=17293 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=17795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG STATUS ms=18293 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=18794 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=19295 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=19795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=20294 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=20795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=21295 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=21795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG STATUS ms=22295 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG METRICS build=vg3-eed2dae477f4fd8f elapsed_us=18785321 task_load_permille=177 busy_spin=1 clock=TIM3_1MHz
+STAT name=console n=16566 min_us=142 avg_us=167 max_us=23441
+SCHED name=console skipped=2218 deadline_miss=538 jitter_min_us=-669 jitter_max_us=24454 release_late_max_us=24480
+JITTER name=console n=16566 avg_us=133 abs_le10=3405 abs_le100=6451 abs_le1000=5682 abs_gt1000=1028
+STAT name=customer n=3642 min_us=133 avg_us=147 max_us=200
+SCHED name=customer skipped=114 deadline_miss=1 jitter_min_us=-3090 jitter_max_us=23035 release_late_max_us=23495
+JITTER name=customer n=3641 avg_us=156 abs_le10=244 abs_le100=929 abs_le1000=2013 abs_gt1000=455
+STAT name=mechanical n=1862 min_us=1231 avg_us=1248 max_us=1327
+SCHED name=mechanical skipped=16 deadline_miss=22 jitter_min_us=-8100 jitter_max_us=23663 release_late_max_us=23669
+JITTER name=mechanical n=1861 avg_us=85 abs_le10=174 abs_le100=386 abs_le1000=1197 abs_gt1000=104
+STAT name=light n=939 min_us=221 avg_us=236 max_us=247
+SCHED name=light skipped=0 deadline_miss=0 jitter_min_us=-18425 jitter_max_us=18631 release_late_max_us=18638
+JITTER name=light n=938 avg_us=0 abs_le10=79 abs_le100=187 abs_le1000=424 abs_gt1000=248
+STAT name=recovery n=18 min_us=132 avg_us=144 max_us=149
+SCHED name=recovery skipped=0 deadline_miss=0 jitter_min_us=-18698 jitter_max_us=16985 release_late_max_us=18699
+JITTER name=recovery n=17 avg_us=112 abs_le10=1 abs_le100=2 abs_le1000=6 abs_gt1000=8
+STAT name=audit n=16365 min_us=131 avg_us=146 max_us=182
+SCHED name=audit skipped=2419 deadline_miss=709 jitter_min_us=-526 jitter_max_us=25188 release_late_max_us=25228
+JITTER name=audit n=16364 avg_us=147 abs_le10=2269 abs_le100=5366 abs_le1000=7246 abs_gt1000=1483
+STAT name=telemetry n=37 min_us=16267 avg_us=16352 max_us=16404
+SCHED name=telemetry skipped=0 deadline_miss=0 jitter_min_us=-2060 jitter_max_us=2069 release_late_max_us=2269
+JITTER name=telemetry n=36 avg_us=0 abs_le10=1 abs_le100=5 abs_le1000=14 abs_gt1000=16
+STAT name=heartbeat n=18 min_us=130 avg_us=144 max_us=150
+SCHED name=heartbeat skipped=0 deadline_miss=0 jitter_min_us=-2059 jitter_max_us=1902 release_late_max_us=18696
+JITTER name=heartbeat n=17 avg_us=121 abs_le10=2 abs_le100=1 abs_le1000=7 abs_gt1000=7
+STAT name=loop n=55105 min_us=151 avg_us=323 max_us=25436
+STAT name=loop_interval n=55105 min_us=168 avg_us=340 max_us=25454
+STAT name=pir_latency n=0 min_us=0 avg_us=0 max_us=0
+STAT name=command_latency n=1 min_us=540 avg_us=540 max_us=540
+STAT name=command_complete_latency n=1 min_us=23637 avg_us=23637 max_us=23637
+STAT name=clock_read n=256 min_us=9 avg_us=10 max_us=12
+COUNTERS rx_dropped=105 rx_overrun=0 pir_dropped=0 audit_dropped=0 audit_failed=1 audit_queued=2 tx_timeouts=28 tx_errors=0
+MEM stack_used=968 stack_reserve=2048 heap_arena=1032 heap_used=1032 heap_free=0
+VG STATUS ms=22903 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=23295 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=23795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=24293 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=24795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=25293 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=25795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=26295 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+MEM stack_used=968 stack_reserve=2048 heap_arena=1032 heap_used=1032 heap_free=0
+VG DONE op=memory t_us=26617352
+VG STATUS ms=26795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG VERIFY readable=1 valid=0 damaged=128 latest=0
+VG DONE op=verify t_us=26930764
+VG STATUS ms=27295 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=27795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG DONE op=durable t_us=27933360
+VG STATUS ms=28295 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=28795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=29293 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=29793 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=30293 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=30795 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=31293 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG STATUS ms=31793 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0

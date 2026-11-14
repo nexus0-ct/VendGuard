@@ -1,0 +1,905 @@
+{
+  "scenario": "S3",
+  "requested_wall_seconds": 40.0,
+  "build_expected": "vg3-eed2dae477f4fd8f",
+  "runner_sha256": "85513ba499fad3910f9d8dc793a992f05c46e16086b322c00dee78a4e0bf0c87",
+  "uart_parser_sha256": "72d78d293a15e3a04fd5c50a5b080f64cdca34b89152539bffb3c2b535e15471",
+  "started_utc": "2026-10-29T11:12:27.411667+00:00",
+  "source_head": "669317fb67c27c9d1480b4d1b8199a55e35657ca",
+  "port": 4136,
+  "seed": 36,
+  "commands": [
+    {
+      "host_elapsed_s": 0.42208533400000003,
+      "ascii": "version"
+    },
+    {
+      "host_elapsed_s": 1.4374351250000001,
+      "ascii": "status"
+    },
+    {
+      "host_elapsed_s": 2.460555375,
+      "ascii": "telemetry 1"
+    },
+    {
+      "host_elapsed_s": 2.6761997920000002,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 2.784187542,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 2.893558375,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 3.0008855420000002,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 3.110325917,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 3.218340917,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 3.326606209,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 3.434103417,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 3.541520125,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 3.651811,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 3.756008542,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 3.863398167,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 3.972223792,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 4.0773498749999995,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 4.184253875,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 4.291300625,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 4.396725333999999,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 4.502676834,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 4.609205167,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 4.7164646249999995,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 4.821510709,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 4.930028792,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 5.034213625,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 5.143362583999999,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 5.248854292,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 5.356114916999999,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 5.462058459,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 5.567535167,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 5.674318167,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 5.7801082919999995,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 5.88416875,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 5.993450917,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 6.102027209,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 6.202954291999999,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 6.309863375,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 6.4142625419999995,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 6.517780209,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 6.625868667,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 6.734061458999999,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 6.843378542,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 6.947782542,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 7.055010834,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 7.163288542,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 7.270082625,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 7.375932417,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 7.482451084,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 7.588370167,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 7.6941556669999995,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 7.801213625,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 7.909460666999999,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 8.017507084,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 8.127334834,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 8.235491084,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 8.342121624999999,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 8.451403334,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 8.559235667,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 8.667541125,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 8.773238917,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 8.880099958999999,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 8.988382249999999,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 9.0966965,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 9.201661667,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 9.309267209,
+      "ascii": "service"
+    },
+    {
+      "host_elapsed_s": 9.415300959,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 9.521734334,
+      "ascii": "guard"
+    },
+    {
+      "host_elapsed_s": 9.684239209,
+      "ascii": "measure on"
+    },
+    {
+      "host_elapsed_s": 9.896980417,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 10.113441625,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 10.164289209,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 11.088335834,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 11.300614125,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 11.35098075,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 12.274277709,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 12.485376542,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 12.535519584,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 13.459162334,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 13.672006333999999,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 13.722921459,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 14.654609875,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 14.86336775,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 14.914187167,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 15.838228917,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 16.054926167,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 16.10576375,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 17.029956375,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 17.246395250000003,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 17.297151834,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 18.228839375,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 18.434105084000002,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 18.484939750000002,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 19.406950834,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 19.621638792000002,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 19.672468125,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 20.600905875000002,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 20.820432292000003,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 20.870988750000002,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 21.801751875,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 22.009985625000002,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 22.060740959,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 22.984128000000002,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 23.195631584,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 23.246158417,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 24.172008625,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 24.376085834,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 24.427009459,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 25.350735792000002,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 25.567385042,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 25.618371,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 26.543548667000003,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 26.7591335,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 26.811108417,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 27.733173667000003,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 27.946524542000002,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 27.997453625000002,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 28.925733209,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 29.140789167,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 29.191312500000002,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 30.117446667000003,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 30.325630959,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 30.376453209,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 31.300738917,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 31.517381042,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 31.568314209,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 32.494392209,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 32.706037375,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 32.756234084,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 33.679775,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 33.890651833999996,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 33.941010542,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 34.871446709,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 35.084851334,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 35.135859083999996,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 36.058947083999996,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 36.271799834,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 36.322701625,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 37.251526917,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 37.465498458999996,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 37.51577275,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 38.438579167,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 38.651465167,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 38.702407541999996,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 39.629095416999995,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 39.842785875,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 39.893700917,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 40.82011525,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 41.033882334,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 41.084859042,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 42.012700584,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 42.226279749999996,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 42.277307541999996,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 43.205348209,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 43.417550958999996,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 43.468455875,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 44.392386875,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 44.604664666999994,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 44.655611125,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 45.580499292,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 45.792224624999996,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 45.843293208999995,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 46.766459375,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 46.983838459,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 47.034611292,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 47.959158042,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 48.176361459,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 48.226965041999996,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 49.146936167,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 49.365195375,
+      "ascii": "journal"
+    },
+    {
+      "host_elapsed_s": 49.415588834,
+      "ascii": "status\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\nstatus\n"
+    },
+    {
+      "host_elapsed_s": 53.387534792,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 53.922203124999996,
+      "ascii": "stats"
+    },
+    {
+      "host_elapsed_s": 57.958380749999996,
+      "ascii": "memory"
+    },
+    {
+      "host_elapsed_s": 58.275462583999996,
+      "ascii": "verify"
+    },
+    {
+      "host_elapsed_s": 59.296241042,
+      "ascii": "durable"
+    }
+  ],
+  "development_short": false,
+  "s3_mean_burst_interval_s": 0.75,
+  "s3_status_count": 20,
+  "s3_handshake": true,
+  "s3_mode": "guard",
+  "s3_export_attempts": [
+    {
+      "host_started_s": 10.113439958999999,
+      "done_observed": true,
+      "host_wait_finished_s": 10.770377333999999
+    },
+    {
+      "host_started_s": 11.300609709,
+      "done_observed": true,
+      "host_wait_finished_s": 11.956954167
+    },
+    {
+      "host_started_s": 12.485375334,
+      "done_observed": true,
+      "host_wait_finished_s": 13.139575209
+    },
+    {
+      "host_started_s": 13.672004459,
+      "done_observed": true,
+      "host_wait_finished_s": 14.330259709
+    },
+    {
+      "host_started_s": 14.863365959,
+      "done_observed": true,
+      "host_wait_finished_s": 15.520126709
+    },
+    {
+      "host_started_s": 16.054924917,
+      "done_observed": true,
+      "host_wait_finished_s": 16.710778417
+    },
+    {
+      "host_started_s": 17.246392792,
+      "done_observed": true,
+      "host_wait_finished_s": 17.904988417000002
+    },
+    {
+      "host_started_s": 18.434103125,
+      "done_observed": true,
+      "host_wait_finished_s": 19.090349584000002
+    },
+    {
+      "host_started_s": 19.621637167000003,
+      "done_observed": true,
+      "host_wait_finished_s": 20.278545917000002
+    },
+    {
+      "host_started_s": 20.820431209000002,
+      "done_observed": true,
+      "host_wait_finished_s": 21.477133667
+    },
+    {
+      "host_started_s": 22.009983917000003,
+      "done_observed": true,
+      "host_wait_finished_s": 22.664161667000002
+    },
+    {
+      "host_started_s": 23.195630459,
+      "done_observed": true,
+      "host_wait_finished_s": 23.852750167
+    },
+    {
+      "host_started_s": 24.376083709000003,
+      "done_observed": true,
+      "host_wait_finished_s": 25.031727792
+    },
+    {
+      "host_started_s": 25.567383250000002,
+      "done_observed": true,
+      "host_wait_finished_s": 26.223650125000002
+    },
+    {
+      "host_started_s": 26.759131417000003,
+      "done_observed": true,
+      "host_wait_finished_s": 27.415057042
+    },
+    {
+      "host_started_s": 27.946521750000002,
+      "done_observed": true,
+      "host_wait_finished_s": 28.602834209
+    },
+    {
+      "host_started_s": 29.140787875,
+      "done_observed": true,
+      "host_wait_finished_s": 29.798085
+    },
+    {
+      "host_started_s": 30.325628667,
+      "done_observed": true,
+      "host_wait_finished_s": 30.98225725
+    },
+    {
+      "host_started_s": 31.517378125,
+      "done_observed": true,
+      "host_wait_finished_s": 32.174175667
+    },
+    {
+      "host_started_s": 32.706036,
+      "done_observed": true,
+      "host_wait_finished_s": 33.361004084
+    },
+    {
+      "host_started_s": 33.890650541999996,
+      "done_observed": true,
+      "host_wait_finished_s": 34.546542292
+    },
+    {
+      "host_started_s": 35.0848495,
+      "done_observed": true,
+      "host_wait_finished_s": 35.740740083999995
+    },
+    {
+      "host_started_s": 36.27179725,
+      "done_observed": true,
+      "host_wait_finished_s": 36.928431124999996
+    },
+    {
+      "host_started_s": 37.465496083999994,
+      "done_observed": true,
+      "host_wait_finished_s": 38.120762375
+    },
+    {
+      "host_started_s": 38.651463584,
+      "done_observed": true,
+      "host_wait_finished_s": 39.307373375
+    },
+    {
+      "host_started_s": 39.842784417,
+      "done_observed": true,
+      "host_wait_finished_s": 40.497838375
+    },
+    {
+      "host_started_s": 41.033865084,
+      "done_observed": true,
+      "host_wait_finished_s": 41.690864833999996
+    },
+    {
+      "host_started_s": 42.226277667,
+      "done_observed": true,
+      "host_wait_finished_s": 42.882530083999995
+    },
+    {
+      "host_started_s": 43.417549541999996,
+      "done_observed": true,
+      "host_wait_finished_s": 44.074476583999996
+    },
+    {
+      "host_started_s": 44.604662499999996,
+      "done_observed": true,
+      "host_wait_finished_s": 45.260344042
+    },
+    {
+      "host_started_s": 45.792217709,
+      "done_observed": true,
+      "host_wait_finished_s": 46.448716292
+    },
+    {
+      "host_started_s": 46.983836417,
+      "done_observed": true,
+      "host_wait_finished_s": 47.63961575
+    },
+    {
+      "host_started_s": 48.176358916999995,
+      "done_observed": true,
+      "host_wait_finished_s": 48.8325335
+    },
+    {
+      "host_started_s": 49.365193459,
+      "done_observed": true,
+      "host_wait_finished_s": 50.02168125
+    }
+  ],
+  "boundary_fixed_burst": null,
+  "fault_nack_seconds": null,
+  "note": "Host time schedules stimuli only. Timing results must use MCU timestamps/VCD.",
+  "measurement_windows_us": [
+    44216694
+  ],
+  "endurance_adequate": true,
+  "completed": true,
+  "elapsed_wall_seconds": 63.649888,
+  "log_sha256": "fba054a65edd11287a7c22bcbe5699dc2ca43f7ef49abbca7c171198ec15b25b",
+  "finished_utc": "2026-10-29T11:13:30.662658+00:00"
+}

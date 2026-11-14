@@ -1,0 +1,33 @@
+mkdir -p build/Darwin-arm64
+cc -std=c11 -O0 -g -Wall -Wextra -Werror -I../firmware/Logic -I../firmware/Sensors -I../firmware/Board -Dprintf=vg_test_printf test_runtime.c ../firmware/Board/runtime.c ../firmware/Logic/audit.c ../firmware/Logic/cadence.c ../firmware/Logic/controller.c ../firmware/Logic/event_log.c ../firmware/Logic/impact.c ../firmware/Sensors/mpu6050.c -o build/Darwin-arm64/runtime
+./build/Darwin-arm64/test
+PASS: test_driver
+PASS: test_raw_units
+PASS: test_calibration
+PASS: test_rest_noise
+PASS: test_impact_boundaries
+PASS: test_step_threshold
+PASS: test_pir
+PASS: test_light_guard
+PASS: test_light_exact_timing
+PASS: test_modes
+PASS: test_simultaneous
+PASS: test_fault_recovery
+PASS: test_adc_fault
+PASS: test_wrap
+PASS: test_journal
+PASS: 15 groups cover FR-02 through FR-09, driver units and bus failures
+./build/Darwin-arm64/lab3
+PASS audit: all 33 byte cut positions reject torn append and resume
+PASS audit: all 2049 partial erase positions preserve latest committed page
+PASS audit: 256 single-bit corruptions, read failure and CRC-32 reference
+PASS audit: readback uncertainty is explicit, retries may duplicate; invalid typed records rejected
+PASS cadence: wrap, phase retention, skipped releases, completion deadline
+PASS VendGuard logical hour: imu=360000 customers=120 service_access=60 alarms=0
+HOST ONLY: no MCU timing, physical power loss or Wokwi run claimed
+./build/Darwin-arm64/runtime
+PASS HOST runtime: measure-on boundary does not create a false deadline miss
+PASS HOST runtime: software overflow and ORE discard suffix commands and resume at a delimiter
+PASS HOST runtime: storage failure does not stop customer events or MPU fault/recovery
+Assertion failed: (tx_pending+(unsigned)n<=511), function vg_test_printf, file test_runtime.c, line 25.
+make: *** [test] Abort trap: 6

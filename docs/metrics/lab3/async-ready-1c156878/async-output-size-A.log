@@ -1,0 +1,27 @@
+firmware/build/firmware.elf  :
+section               size        addr
+.isr_vector            192   134217728
+.text                25160   134217920
+.rodata               3024   134243080
+.ARM                     8   134246104
+.init_array              4   134246112
+.fini_array              4   134246116
+.data                  160   536870912
+.bss                  5384   536871072
+._user_heap_stack     2560   536876456
+.ARM.attributes         40           0
+.comment                38           0
+.debug_info         205582           0
+.debug_abbrev        38956           0
+.debug_loc           73470           0
+.debug_aranges        5584           0
+.debug_ranges         6920           0
+.debug_line         106203           0
+.debug_str           27056           0
+.debug_frame         13104           0
+.debug_loclists      15627           0
+.debug_rnglists        647           0
+.debug_line_str        312           0
+Total               530035
+
+

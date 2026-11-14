@@ -1,0 +1,141 @@
+{
+  "scenario": "boundary",
+  "requested_wall_seconds": 15.0,
+  "build_expected": "vg3-eed2dae477f4fd8f",
+  "runner_sha256": "85513ba499fad3910f9d8dc793a992f05c46e16086b322c00dee78a4e0bf0c87",
+  "uart_parser_sha256": "72d78d293a15e3a04fd5c50a5b080f64cdca34b89152539bffb3c2b535e15471",
+  "started_utc": "2026-10-29T11:09:49.153908+00:00",
+  "source_head": "669317fb67c27c9d1480b4d1b8199a55e35657ca",
+  "port": 4136,
+  "seed": 36,
+  "commands": [
+    {
+      "host_elapsed_s": 0.41002975,
+      "ascii": "version"
+    },
+    {
+      "host_elapsed_s": 1.422900542,
+      "ascii": "status"
+    },
+    {
+      "host_elapsed_s": 2.435699375,
+      "ascii": "telemetry 1"
+    },
+    {
+      "host_elapsed_s": 2.649324,
+      "ascii": "measure on"
+    },
+    {
+      "host_elapsed_s": 2.8647883750000003,
+      "ascii": "status\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 3.931258167,
+      "ascii": "status\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 4.885953459,
+      "ascii": "status\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 5.951355834,
+      "ascii": "status\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 6.913993959,
+      "ascii": "status\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 7.876986584,
+      "ascii": "status\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 8.953884375,
+      "ascii": "status\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 9.918598959,
+      "ascii": "status\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 10.872823875,
+      "ascii": "status\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 11.939724875,
+      "ascii": "status\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 12.906091459,
+      "ascii": "status\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 13.972754084,
+      "ascii": "status\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 14.92280475,
+      "ascii": "status\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 15.888909084,
+      "ascii": "status\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 16.964423167,
+      "ascii": "status\nstatus\nstatus\n",
+      "boundary_level": 0
+    },
+    {
+      "host_elapsed_s": 20.935220917,
+      "ascii": ""
+    },
+    {
+      "host_elapsed_s": 21.476876625,
+      "ascii": "stats"
+    },
+    {
+      "host_elapsed_s": 25.482636791999997,
+      "ascii": "memory"
+    },
+    {
+      "host_elapsed_s": 25.805572709,
+      "ascii": "verify"
+    },
+    {
+      "host_elapsed_s": 26.8182695,
+      "ascii": "durable"
+    }
+  ],
+  "development_short": false,
+  "s3_mean_burst_interval_s": null,
+  "s3_status_count": null,
+  "s3_handshake": null,
+  "s3_mode": null,
+  "s3_export_attempts": [],
+  "boundary_fixed_burst": 3,
+  "fault_nack_seconds": null,
+  "note": "Host time schedules stimuli only. Timing results must use MCU timestamps/VCD.",
+  "measurement_windows_us": [
+    18827372
+  ],
+  "endurance_adequate": true,
+  "completed": true,
+  "elapsed_wall_seconds": 31.126758167,
+  "log_sha256": "f356a74c0600211d7efc8d035999a693764c32b2edb85080b629fa59e38ab679",
+  "finished_utc": "2026-10-29T11:10:19.888006+00:00"
+}

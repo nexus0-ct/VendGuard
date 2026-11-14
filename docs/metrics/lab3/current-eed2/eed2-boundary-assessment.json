@@ -1,0 +1,240 @@
+{
+  "build": "vg3-eed2dae477f4fd8f",
+  "fresh_reset_each_level": true,
+  "wall_seconds_per_level": 15,
+  "profile": "Back-to-back status lines once per host second, telemetry500ms. Burst shape is not a uniform rate.",
+  "rows": [
+    {
+      "burst_status_count": 1,
+      "commands_scheduled": 15,
+      "accepted_measured_commands": 15,
+      "latency_min_avg_max_us": [
+        136,
+        515,
+        1268
+      ],
+      "counters": {
+        "rx_dropped": 0,
+        "rx_overrun": 0,
+        "pir_dropped": 0,
+        "audit_dropped": 0,
+        "audit_failed": 1,
+        "audit_queued": 2,
+        "tx_timeouts": 0,
+        "tx_errors": 0
+      },
+      "raw_sha256": "92c8cd9ec595e5e892d137ce8bc4d37b263d415d9b32874cb9c52f96f332cb63"
+    },
+    {
+      "burst_status_count": 2,
+      "commands_scheduled": 30,
+      "accepted_measured_commands": 30,
+      "latency_min_avg_max_us": [
+        70,
+        11304,
+        23885
+      ],
+      "counters": {
+        "rx_dropped": 0,
+        "rx_overrun": 0,
+        "pir_dropped": 0,
+        "audit_dropped": 0,
+        "audit_failed": 1,
+        "audit_queued": 2,
+        "tx_timeouts": 0,
+        "tx_errors": 0
+      },
+      "raw_sha256": "ef67268389944f375801d3ed0b949c2babd1a61f015088bad07425e86991412b"
+    },
+    {
+      "burst_status_count": 3,
+      "commands_scheduled": 45,
+      "accepted_measured_commands": 45,
+      "latency_min_avg_max_us": [
+        122,
+        22365,
+        44956
+      ],
+      "counters": {
+        "rx_dropped": 0,
+        "rx_overrun": 0,
+        "pir_dropped": 0,
+        "audit_dropped": 0,
+        "audit_failed": 1,
+        "audit_queued": 2,
+        "tx_timeouts": 0,
+        "tx_errors": 0
+      },
+      "raw_sha256": "f356a74c0600211d7efc8d035999a693764c32b2edb85080b629fa59e38ab679"
+    },
+    {
+      "burst_status_count": 4,
+      "commands_scheduled": 60,
+      "accepted_measured_commands": 60,
+      "latency_min_avg_max_us": [
+        101,
+        33458,
+        66867
+      ],
+      "counters": {
+        "rx_dropped": 0,
+        "rx_overrun": 0,
+        "pir_dropped": 0,
+        "audit_dropped": 0,
+        "audit_failed": 1,
+        "audit_queued": 2,
+        "tx_timeouts": 1,
+        "tx_errors": 0
+      },
+      "raw_sha256": "da09b1e40de8e493a4fa09b0174e968e78efb86222516333ff74183caf795b5e"
+    },
+    {
+      "burst_status_count": 5,
+      "commands_scheduled": 75,
+      "accepted_measured_commands": 75,
+      "latency_min_avg_max_us": [
+        101,
+        44430,
+        89190
+      ],
+      "counters": {
+        "rx_dropped": 0,
+        "rx_overrun": 0,
+        "pir_dropped": 0,
+        "audit_dropped": 0,
+        "audit_failed": 1,
+        "audit_queued": 2,
+        "tx_timeouts": 2,
+        "tx_errors": 0
+      },
+      "raw_sha256": "f30cc2b8de32fbac726d6a38d402a74abc23df11ee704e7002369120952e8e0e"
+    },
+    {
+      "burst_status_count": 8,
+      "commands_scheduled": 120,
+      "accepted_measured_commands": 120,
+      "latency_min_avg_max_us": [
+        144,
+        77234,
+        154827
+      ],
+      "counters": {
+        "rx_dropped": 0,
+        "rx_overrun": 0,
+        "pir_dropped": 0,
+        "audit_dropped": 0,
+        "audit_failed": 1,
+        "audit_queued": 2,
+        "tx_timeouts": 4,
+        "tx_errors": 0
+      },
+      "raw_sha256": "43f94e9ec2cf1dca4b6651a38035000b9a706855f5209a4161ce6437451b2d7d"
+    },
+    {
+      "burst_status_count": 10,
+      "commands_scheduled": 150,
+      "accepted_measured_commands": 150,
+      "latency_min_avg_max_us": [
+        64,
+        100487,
+        215891
+      ],
+      "counters": {
+        "rx_dropped": 0,
+        "rx_overrun": 0,
+        "pir_dropped": 0,
+        "audit_dropped": 0,
+        "audit_failed": 1,
+        "audit_queued": 2,
+        "tx_timeouts": 16,
+        "tx_errors": 0
+      },
+      "raw_sha256": "3892e1ae8870910cf14a25c1f12f9d1f2538d6be97c97f7c93f2ab5822b9fc8e"
+    },
+    {
+      "burst_status_count": 11,
+      "commands_scheduled": 165,
+      "accepted_measured_commands": 1,
+      "latency_min_avg_max_us": [
+        540,
+        540,
+        540
+      ],
+      "counters": {
+        "rx_dropped": 105,
+        "rx_overrun": 0,
+        "pir_dropped": 0,
+        "audit_dropped": 0,
+        "audit_failed": 1,
+        "audit_queued": 2,
+        "tx_timeouts": 28,
+        "tx_errors": 0
+      },
+      "raw_sha256": "e9211d9ac8f6315ab5cbdf27a7ccd866edb84f7eb4d1026609295c9189204591"
+    },
+    {
+      "burst_status_count": 16,
+      "commands_scheduled": 240,
+      "accepted_measured_commands": 10,
+      "latency_min_avg_max_us": [
+        329,
+        24936,
+        73523
+      ],
+      "counters": {
+        "rx_dropped": 574,
+        "rx_overrun": 0,
+        "pir_dropped": 0,
+        "audit_dropped": 0,
+        "audit_failed": 1,
+        "audit_queued": 2,
+        "tx_timeouts": 36,
+        "tx_errors": 0
+      },
+      "raw_sha256": "417a7d2363a7265638ee3c58ba4b7312596c38bf43b49a5c65987a1154085223"
+    },
+    {
+      "burst_status_count": 64,
+      "commands_scheduled": 960,
+      "accepted_measured_commands": 16,
+      "latency_min_avg_max_us": [
+        312,
+        38648,
+        140678
+      ],
+      "counters": {
+        "rx_dropped": 4357,
+        "rx_overrun": 0,
+        "pir_dropped": 0,
+        "audit_dropped": 0,
+        "audit_failed": 1,
+        "audit_queued": 2,
+        "tx_timeouts": 133,
+        "tx_errors": 0
+      },
+      "raw_sha256": "19a3b8e186168c2d8362b6cf89f11f9264525405d46439b601dc4d14d1b6b5c0"
+    },
+    {
+      "burst_status_count": 128,
+      "commands_scheduled": 1920,
+      "accepted_measured_commands": 47,
+      "latency_min_avg_max_us": [
+        110,
+        59904,
+        183464
+      ],
+      "counters": {
+        "rx_dropped": 9717,
+        "rx_overrun": 0,
+        "pir_dropped": 0,
+        "audit_dropped": 0,
+        "audit_failed": 1,
+        "audit_queued": 2,
+        "tx_timeouts": 276,
+        "tx_errors": 0
+      },
+      "raw_sha256": "614be12303aae8fc7ede75ef71a51fbe44b5b4898b6b8398580cdcfa0baf6a0f"
+    }
+  ],
+  "limits": "Latency covers accepted commands only. First overall FR failure already occurs in S1 mechanical jitter. UART start-delay and RX-loss boundaries are separate."
+}

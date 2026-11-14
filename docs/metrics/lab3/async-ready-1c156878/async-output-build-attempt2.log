@@ -1,0 +1,49 @@
+docker build -t vendguard-build:lab3 docker
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 492B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55
+#4 resolve docker.io/library/ubuntu:24.04@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55 done
+#4 DONE 0.0s
+
+#5 [2/3] RUN apt-get update && apt-get install -y --no-install-recommends     make     gcc-arm-none-eabi=15:13.2.rel1-2     binutils-arm-none-eabi=2.42-1ubuntu1+23     libnewlib-arm-none-eabi=4.4.0.20231231-2     gcc     libc6-dev     python3     ca-certificates     && rm -rf /var/lib/apt/lists/*
+#5 CACHED
+
+#6 [3/3] WORKDIR /workspace
+#6 CACHED
+
+#7 exporting to image
+#7 exporting layers done
+#7 exporting manifest sha256:0fcf48bd5d743394fc272fbc49f74c91ce560a074fe444dc712153a958f35a1a done
+#7 exporting config sha256:96869a3f894eba13d461bf7a1567bbbc45d8e2d1207a0883c4929978bffbb0e7 done
+#7 exporting attestation manifest sha256:927e4fb5b00bfcfac1a4dcb6dcd2f1a7094647933d03b685a66501214d377ea2 done
+#7 exporting manifest list sha256:fb51c8e72dbbb60616339608e079fdfdf7c86941d0708843b7723ba158eaa642 done
+#7 naming to docker.io/library/vendguard-build:lab3 done
+#7 unpacking to docker.io/library/vendguard-build:lab3 done
+#7 DONE 0.0s
+docker run --rm -v "/Users/pliffdax/Projects/university/Study/People/Шостак Богдан/2026-Fall/SP/Lab01/Work/VendGuard:/workspace" -w /workspace \
+		--user "501:20" vendguard-build:lab3 \
+		make -C firmware all
+make: Entering directory '/workspace/firmware'
+arm-none-eabi-gcc -c -mcpu=cortex-m0plus -mthumb   -DUSE_HAL_DRIVER -DSTM32C031xx -DVG_BUILD_ID=\"vg3-1c156878f9b8f9ca\" -IBoard -ISensors -ILogic -ICore/Inc -IDrivers/STM32C0xx_HAL_Driver/Inc -IDrivers/STM32C0xx_HAL_Driver/Inc/Legacy -IDrivers/CMSIS/Device/ST/STM32C0xx/Include -IDrivers/CMSIS/Include -Os -Wall -fdata-sections -ffunction-sections -fstack-usage -Wstack-usage=512 -g -gdwarf-2 -MMD -MP -MF"build/runtime.d" -Wextra -Werror -Wa,-a,-ad,-alms=build/runtime.lst Board/runtime.c -o build/runtime.o
+arm-none-eabi-gcc build/audit.o build/cadence.o build/instrument.o build/controller.o build/event_log.o build/impact.o build/mpu6050.o build/board.o build/console_tx.o build/runtime.o build/stm32c0xx_hal_adc.o build/stm32c0xx_hal_adc_ex.o build/main.o build/stm32c0xx_it.o build/stm32c0xx_hal_msp.o build/syscalls.o build/sysmem.o build/stm32c0xx_hal.o build/stm32c0xx_hal_cortex.o build/stm32c0xx_hal_rcc.o build/stm32c0xx_hal_rcc_ex.o build/stm32c0xx_hal_flash.o build/stm32c0xx_hal_flash_ex.o build/stm32c0xx_hal_gpio.o build/stm32c0xx_hal_dma.o build/stm32c0xx_hal_dma_ex.o build/stm32c0xx_hal_pwr.o build/stm32c0xx_hal_pwr_ex.o build/stm32c0xx_hal_exti.o build/stm32c0xx_hal_i2c.o build/stm32c0xx_hal_i2c_ex.o build/stm32c0xx_hal_uart.o build/stm32c0xx_hal_uart_ex.o build/system_stm32c0xx.o build/startup_stm32c031xx.o -mcpu=cortex-m0plus -mthumb   -specs=nano.specs -TSTM32C031C6Tx_FLASH.ld  -lc -lm -lnosys  -Wl,-Map=build/firmware.map,--cref -Wl,--gc-sections,--print-memory-usage -o build/firmware.elf
+Memory region         Used Size  Region Size  %age Used
+             RAM:        8104 B        12 KB     65.95%
+           FLASH:       28552 B        28 KB     99.58%
+           AUDIT:           0 B         4 KB      0.00%
+arm-none-eabi-size build/firmware.elf
+   text	   data	    bss	    dec	    hex	filename
+  28544	      8	   7944	  36496	   8e90	build/firmware.elf
+arm-none-eabi-objcopy -O ihex build/firmware.elf build/firmware.hex
+arm-none-eabi-objcopy -O binary -S build/firmware.elf build/firmware.bin	
+make: Leaving directory '/workspace/firmware'

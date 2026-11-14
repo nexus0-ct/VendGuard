@@ -1,0 +1,462 @@
+{
+  "log": "/Users/pliffdax/Projects/university/Study/People/Шостак Богдан/2026-Fall/SP/Lab03/Work/captures/eed2-boundary-2-20261029.uart.log",
+  "log_sha256": "ef67268389944f375801d3ed0b949c2babd1a61f015088bad07425e86991412b",
+  "analyzer_sha256": "65e434b21afb22302ac2e53be306326e7e905803e15b65f08d4ee1c553aac1df",
+  "stats": [
+    {
+      "name": "console",
+      "n": 16172,
+      "min_us": 143,
+      "avg_us": 194,
+      "max_us": 40921
+    },
+    {
+      "name": "customer",
+      "n": 3575,
+      "min_us": 131,
+      "avg_us": 147,
+      "max_us": 183
+    },
+    {
+      "name": "mechanical",
+      "n": 1830,
+      "min_us": 1231,
+      "avg_us": 1248,
+      "max_us": 1297
+    },
+    {
+      "name": "light",
+      "n": 936,
+      "min_us": 220,
+      "avg_us": 236,
+      "max_us": 277
+    },
+    {
+      "name": "recovery",
+      "n": 18,
+      "min_us": 132,
+      "avg_us": 146,
+      "max_us": 153
+    },
+    {
+      "name": "audit",
+      "n": 16053,
+      "min_us": 132,
+      "avg_us": 146,
+      "max_us": 186
+    },
+    {
+      "name": "telemetry",
+      "n": 37,
+      "min_us": 16260,
+      "avg_us": 16353,
+      "max_us": 16427
+    },
+    {
+      "name": "heartbeat",
+      "n": 18,
+      "min_us": 131,
+      "avg_us": 145,
+      "max_us": 152
+    },
+    {
+      "name": "loop",
+      "n": 53972,
+      "min_us": 151,
+      "avg_us": 332,
+      "max_us": 42922
+    },
+    {
+      "name": "loop_interval",
+      "n": 53972,
+      "min_us": 168,
+      "avg_us": 349,
+      "max_us": 42940
+    },
+    {
+      "name": "pir_latency",
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0
+    },
+    {
+      "name": "command_latency",
+      "n": 30,
+      "min_us": 70,
+      "avg_us": 11304,
+      "max_us": 23885
+    },
+    {
+      "name": "command_complete_latency",
+      "n": 30,
+      "min_us": 20385,
+      "avg_us": 31438,
+      "max_us": 44082
+    },
+    {
+      "name": "clock_read",
+      "n": 256,
+      "min_us": 9,
+      "avg_us": 10,
+      "max_us": 12
+    }
+  ],
+  "scheduler": [
+    {
+      "name": "console",
+      "skipped": 2682,
+      "deadline_miss": 501,
+      "jitter_min_us": -670,
+      "jitter_max_us": 41941,
+      "release_late_max_us": 42019
+    },
+    {
+      "name": "customer",
+      "skipped": 195,
+      "deadline_miss": 0,
+      "jitter_min_us": -3099,
+      "jitter_max_us": 40798,
+      "release_late_max_us": 41019
+    },
+    {
+      "name": "mechanical",
+      "skipped": 55,
+      "deadline_miss": 26,
+      "jitter_min_us": -8103,
+      "jitter_max_us": 41189,
+      "release_late_max_us": 41195
+    },
+    {
+      "name": "light",
+      "skipped": 6,
+      "deadline_miss": 0,
+      "jitter_min_us": -18256,
+      "jitter_max_us": 37726,
+      "release_late_max_us": 39370
+    },
+    {
+      "name": "recovery",
+      "skipped": 0,
+      "deadline_miss": 0,
+      "jitter_min_us": -18522,
+      "jitter_max_us": 18155,
+      "release_late_max_us": 18738
+    },
+    {
+      "name": "audit",
+      "skipped": 2802,
+      "deadline_miss": 708,
+      "jitter_min_us": -525,
+      "jitter_max_us": 42737,
+      "release_late_max_us": 42763
+    },
+    {
+      "name": "telemetry",
+      "skipped": 0,
+      "deadline_miss": 0,
+      "jitter_min_us": -2274,
+      "jitter_max_us": 2103,
+      "release_late_max_us": 2478
+    },
+    {
+      "name": "heartbeat",
+      "skipped": 0,
+      "deadline_miss": 0,
+      "jitter_min_us": -18332,
+      "jitter_max_us": 16897,
+      "release_late_max_us": 18705
+    }
+  ],
+  "jitter": [
+    {
+      "name": "console",
+      "n": 16172,
+      "avg_us": 165,
+      "abs_le10": 3369,
+      "abs_le100": 6309,
+      "abs_le1000": 5437,
+      "abs_gt1000": 1057
+    },
+    {
+      "name": "customer",
+      "n": 3574,
+      "avg_us": 273,
+      "abs_le10": 261,
+      "abs_le100": 881,
+      "abs_le1000": 1946,
+      "abs_gt1000": 486
+    },
+    {
+      "name": "mechanical",
+      "n": 1829,
+      "avg_us": 300,
+      "abs_le10": 151,
+      "abs_le100": 380,
+      "abs_le1000": 1180,
+      "abs_gt1000": 118
+    },
+    {
+      "name": "light",
+      "n": 935,
+      "avg_us": 127,
+      "abs_le10": 94,
+      "abs_le100": 177,
+      "abs_le1000": 430,
+      "abs_gt1000": 234
+    },
+    {
+      "name": "recovery",
+      "n": 17,
+      "avg_us": 2,
+      "abs_le10": 1,
+      "abs_le100": 1,
+      "abs_le1000": 3,
+      "abs_gt1000": 12
+    },
+    {
+      "name": "audit",
+      "n": 16052,
+      "avg_us": 174,
+      "abs_le10": 2236,
+      "abs_le100": 5220,
+      "abs_le1000": 7142,
+      "abs_gt1000": 1454
+    },
+    {
+      "name": "telemetry",
+      "n": 36,
+      "avg_us": -51,
+      "abs_le10": 1,
+      "abs_le100": 3,
+      "abs_le1000": 13,
+      "abs_gt1000": 19
+    },
+    {
+      "name": "heartbeat",
+      "n": 17,
+      "avg_us": 10,
+      "abs_le10": 0,
+      "abs_le100": 2,
+      "abs_le1000": 4,
+      "abs_gt1000": 11
+    }
+  ],
+  "memory": [
+    {
+      "stack_used": 968,
+      "stack_reserve": 2048,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "heap_free": 0
+    },
+    {
+      "stack_used": 968,
+      "stack_reserve": 2048,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "heap_free": 0
+    }
+  ],
+  "counters": [
+    {
+      "rx_dropped": 0,
+      "rx_overrun": 0,
+      "pir_dropped": 0,
+      "audit_dropped": 0,
+      "audit_failed": 1,
+      "audit_queued": 2,
+      "tx_timeouts": 0,
+      "tx_errors": 0
+    }
+  ],
+  "measurement": [
+    {
+      "build": "vg3-eed2dae477f4fd8f",
+      "elapsed_us": 18855714,
+      "task_load_permille": 197,
+      "busy_spin": 1,
+      "clock": "TIM3_1MHz"
+    }
+  ],
+  "vcd_sha256": "db9a87490ea24a389eb2c5330d8c59c44783bdc870798d21fe4ec4d9cd5aabcc",
+  "vcd_window_source": {
+    "decoded_uart": "/Users/pliffdax/Projects/university/Study/People/Шостак Богдан/2026-Fall/SP/Lab03/Work/captures/eed2-boundary-2-20261029-decoded.json",
+    "window_index": 0,
+    "trim_us": 1000,
+    "note": "Interior window excludes ACK tail and stats dispatch/printing. Boundary quantization may omit a task."
+  },
+  "gpio": {
+    "last_transition_us": 32838459.95,
+    "channels": [
+      "UART_TX",
+      "UART_RX",
+      "PIR",
+      "ADC_SAMPLE",
+      "MPU_TASK",
+      "AUDIT_TASK",
+      "CUSTOMER_RESPONSE",
+      "LDR_DO"
+    ],
+    "method": "VCD transition timestamps",
+    "window_start_us": 3792399.755555555,
+    "window_end_us": 22647595.5,
+    "window_note": "Only complete pulses and periods within the specified VCD window. None means entire capture, including startup and stats output.",
+    "initial_observations": {
+      "PIR": {
+        "time_us": 0.0,
+        "value": 0
+      },
+      "ADC_SAMPLE": {
+        "time_us": 0.0,
+        "value": 0
+      },
+      "MPU_TASK": {
+        "time_us": 0.0,
+        "value": 0
+      },
+      "AUDIT_TASK": {
+        "time_us": 0.0,
+        "value": 0
+      },
+      "CUSTOMER_RESPONSE": {
+        "time_us": 0.0,
+        "value": 0
+      },
+      "LDR_DO": {
+        "time_us": 0.0,
+        "value": 1
+      }
+    },
+    "initial_level_note": "A first observed high without a prior low is not counted as a proven rising edge. Some Wokwi captures omit initial levels.",
+    "MPU_TASK": {
+      "width": {
+        "n": 1830,
+        "min_us": 1095.575,
+        "avg_us": 1099.8050956284153,
+        "max_us": 1132.775,
+        "p99_us": 1107.55
+      },
+      "period": {
+        "n": 1829,
+        "min_us": 1896.8,
+        "avg_us": 10300.518316019683,
+        "max_us": 51190.45,
+        "p99_us": 26651.525
+      }
+    },
+    "ADC_SAMPLE": {
+      "width": {
+        "n": 936,
+        "min_us": 71.075,
+        "avg_us": 73.32059294871794,
+        "max_us": 88.125,
+        "p99_us": 75.675
+      },
+      "period": {
+        "n": 935,
+        "min_us": 1742.4,
+        "avg_us": 20127.93438502674,
+        "max_us": 57727.875,
+        "p99_us": 36958.975
+      }
+    },
+    "AUDIT_TASK": {
+      "width": {
+        "n": 0
+      },
+      "period": {
+        "n": 0
+      }
+    },
+    "CUSTOMER_RESPONSE": {
+      "width": {
+        "n": 0
+      },
+      "period": {
+        "n": 0
+      }
+    },
+    "pir_to_response": {
+      "n": 0
+    },
+    "pir_edges": 0,
+    "pir_trials": [],
+    "unmatched_pir": 0,
+    "unmatched_response": 0,
+    "latency_pairing_note": "FIFO pairing is valid only with equal event/response counts and zero dropped edges; otherwise latency association is uncertain.",
+    "light_trials": [],
+    "light_notification_latency": {
+      "n": 0
+    },
+    "light_pairing_note": "Controlled 1-lux/bright steps cross LDR_DO. Mode-change-triggered LDR events are excluded. Last ADC completion before a direct EVENT is a lower endpoint; first UART EVENT byte is an upper endpoint. Missing notification does not prove missing RAM event when TX errors occur.",
+    "pir_pairing_valid": true,
+    "pir_pairing_basis": {
+      "cumulative_pir_dropped": [
+        0
+      ],
+      "note": "Missing counters, unequal counts, or any dropped edges make inferred FIFO latencies provisional."
+    }
+  },
+  "journal_exports": [],
+  "pir_during_journal": {
+    "summary": {
+      "n": 0
+    },
+    "trials": [],
+    "pairing_valid": true,
+    "note": "Conservative overlap: PIR front between first RECORD byte and DONE stop bit. Pairing requires zero drops and equal event/response counts."
+  },
+  "comparison": [
+    {
+      "name": "mechanical",
+      "firmware": {
+        "name": "mechanical",
+        "n": 1830,
+        "min_us": 1231,
+        "avg_us": 1248,
+        "max_us": 1297
+      },
+      "gpio": {
+        "n": 1830,
+        "min_us": 1095.575,
+        "avg_us": 1099.8050956284153,
+        "max_us": 1132.775,
+        "p99_us": 1107.55
+      },
+      "note": "Task span also includes dispatch/clock calls; GPIO excludes them. Light GPIO wraps ADC only, not detector."
+    },
+    {
+      "name": "light",
+      "firmware": {
+        "name": "light",
+        "n": 936,
+        "min_us": 220,
+        "avg_us": 236,
+        "max_us": 277
+      },
+      "gpio": {
+        "n": 936,
+        "min_us": 71.075,
+        "avg_us": 73.32059294871794,
+        "max_us": 88.125,
+        "p99_us": 75.675
+      },
+      "note": "Task span also includes dispatch/clock calls; GPIO excludes them. Light GPIO wraps ADC only, not detector."
+    },
+    {
+      "name": "pir_latency",
+      "firmware": {
+        "name": "pir_latency",
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "gpio": {
+        "n": 0
+      },
+      "note": "Task span also includes dispatch/clock calls; GPIO excludes them. Light GPIO wraps ADC only, not detector."
+    }
+  ]
+}

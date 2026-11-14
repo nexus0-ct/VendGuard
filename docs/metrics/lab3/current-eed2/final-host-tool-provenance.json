@@ -1,0 +1,55 @@
+{
+  "date_utc": "2026-10-29T13:00:43.077676+00:00",
+  "firmware_build": "vg3-eed2dae477f4fd8f",
+  "elf_sha256": "b6681b1a211dcd06cc175925fb4d651db004903671e63df4c761d41684c46ca0",
+  "scope": "The original build manifest is unchanged. These are host tools, not firmware identity. Raw captures and analyses retain their own recorded runner/analyzer hashes. Different host tool hashes do not alter the ELF.",
+  "host_tools": {
+    "tools/analyze_lab3.py": {
+      "build_manifest_sha256": "474a78c60ce5c7eb4322b18e41834e14aa02a5cab7f8f28cedd8d32be9344e89",
+      "current_sha256": "65e434b21afb22302ac2e53be306326e7e905803e15b65f08d4ee1c553aac1df"
+    },
+    "tools/plot_lab3_vcd.py": {
+      "build_manifest_sha256": "c724ecc54c9f94628c31e6f5464b42c5a9bd352d58468e8e3b1d3b9bb29c8df9",
+      "current_sha256": "70ed755add58f260f365dee42d69110c4deff6cb93b5f6d29a8248ac0464a703"
+    },
+    "tools/run_lab3.py": {
+      "build_manifest_sha256": "c652cc9471e0ee9806a11974353d6acbdb27845edf0d7f53d756215db56ad6ec",
+      "current_sha256": "85513ba499fad3910f9d8dc793a992f05c46e16086b322c00dee78a4e0bf0c87"
+    }
+  },
+  "raw_and_analysis_links": {
+    "S1": {
+      "uart_sha256": "72a269070667944e3346afd5657395fd80bebeb1d59f5015a5f19b1e33a0e6d4",
+      "vcd_sha256": "cc21c0b6563260877811c325d29bf402e1fe2234384bcc893989e493a8b5c3f9",
+      "analyzer_sha256": "65e434b21afb22302ac2e53be306326e7e905803e15b65f08d4ee1c553aac1df"
+    },
+    "S2": {
+      "uart_sha256": "f10fe6bcf5ee84bc83b13445731af533f5eb53f17ff2ec538e8de35b3f6fcd0e",
+      "vcd_sha256": "0ea11d5be2f7c76eb51ad029d27286c992f412a054b18cb739efe8f8ca93ca27",
+      "analyzer_sha256": "65e434b21afb22302ac2e53be306326e7e905803e15b65f08d4ee1c553aac1df"
+    },
+    "S3-A": {
+      "uart_sha256": "4f87789944f4496b1b54c73f9cda1fea3fa1c73a5c556ad642e764b3037d6cf7",
+      "vcd_sha256": "c655fead5b81d489735bbdc5eea451279651d60881f4e31843d697a2d5b8c113",
+      "analyzer_sha256": "65e434b21afb22302ac2e53be306326e7e905803e15b65f08d4ee1c553aac1df"
+    },
+    "S3-B": {
+      "uart_sha256": "914c762c502fadeddfabd3ae6a49ef7688de473d270ae7931fda2419d296c6e5",
+      "vcd_sha256": "78b790b02d13a7b5021394d326cd42db48c78de88da171a9d9d5f30b1e83b80d",
+      "analyzer_sha256": "65e434b21afb22302ac2e53be306326e7e905803e15b65f08d4ee1c553aac1df"
+    },
+    "S3-LDR": {
+      "uart_sha256": "65c27a9d1c2b728c40411cd6ac6ecb74833f14aea26b8c46a3e1251678b3eba6",
+      "vcd_sha256": "667ad58ec2afe788b44a7520d0c09be0a041a0bd132fbec4f1d85ed86efa5b02",
+      "analyzer_sha256": "65e434b21afb22302ac2e53be306326e7e905803e15b65f08d4ee1c553aac1df"
+    }
+  },
+  "runner_snapshots": {
+    "previous_runner": "/Users/pliffdax/Projects/university/Study/People/Шостак Богдан/2026-Fall/SP/Lab03/Work/captures/harness/run_lab3-eed2-S1-S2-pilot.py",
+    "previous_sha256": "c652cc9471e0ee9806a11974353d6acbdb27845edf0d7f53d756215db56ad6ec",
+    "verified_against": "eed2-S1-20261029.uart.manifest.json and final-build manifest",
+    "new_runner_sha256": "f1a321c00b687f5cb9d3d8f620ddc57ba5c1971a9f79709da119e11803838faf",
+    "reason": "Pilot yielded one journal export only, then RX resync discarded subsequent journal commands. Optional s3-handshake adds an empty delimiter, 200ms pump, journal/status burst, waits up to 2s for actual DONE then pumps 200ms. Actual intervals and timeouts are retained. Firmware ELF unchanged. Running S2 uses original loaded code.",
+    "s3_modes": "A guard, B service; explicitly sent after the same64-event prefill, then measurements start. All mode commands retained in manifests."
+  }
+}

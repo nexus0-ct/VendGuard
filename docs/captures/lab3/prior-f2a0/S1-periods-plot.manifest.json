@@ -1,0 +1,24 @@
+{
+  "source_name": "S1-final.vcd",
+  "source_sha256": "2c0fde5555cf73f632e2bd79741a1056ad549416d11fb082e57496170ace42f2",
+  "plotter_sha256": "c724ecc54c9f94628c31e6f5464b42c5a9bd352d58468e8e3b1d3b9bb29c8df9",
+  "start_us": 50000000.0,
+  "end_us": 50050000.0,
+  "channels": [
+    "MPU_TASK",
+    "ADC_SAMPLE"
+  ],
+  "known_levels_before_window": {
+    "ADC_SAMPLE": 0,
+    "MPU_TASK": 0
+  },
+  "transitions_in_window": {
+    "MPU_TASK": 10,
+    "ADC_SAMPLE": 4
+  },
+  "outputs_sha256": {
+    "S1-periods-plot.png": "267a6aea448c2d2874108eeb2c290395c615021e266b8559158ab53310c0a3b1",
+    "S1-periods-plot.svg": "67f58b88ac5d76da9706a3369619b2214e0be7e83e6ebea71cf4094bd0c3a7cc"
+  },
+  "note": "Derived scientific plot of real VCD. Unknown initial levels are NaN; time axis is relative to the labelled original window."
+}

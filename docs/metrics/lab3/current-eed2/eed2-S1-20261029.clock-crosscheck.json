@@ -1,0 +1,21 @@
+{
+  "build": "vg3-eed2dae477f4fd8f",
+  "vcd_sha256": "cc21c0b6563260877811c325d29bf402e1fe2234384bcc893989e493a8b5c3f9",
+  "decoded_sha256": "289fab3ad7370ca5c79d051efca1a7e65b584a188e712ab30d1a7687e5a1b7ef",
+  "first": {
+    "start_ns": 2116277250,
+    "end_ns": 2119441605.5555556,
+    "text": "VG DONE op=version t_us=2113336"
+  },
+  "last": {
+    "start_ns": 80153344550,
+    "end_ns": 80156508905.55556,
+    "text": "VG DONE op=memory t_us=80150339"
+  },
+  "mcu_delta_us": 78037003,
+  "vcd_delta_us": 78037067.3,
+  "mcu_minus_vcd_us": -64.29999999701977,
+  "relative_ppm": -0.8239674070506718,
+  "endpoint": "first start bit of each complete VG DONE line; MCU value evaluated before printf",
+  "limit": "Cross-check of two simulated time representations and output offsets. Does not calibrate a physical oscillator."
+}

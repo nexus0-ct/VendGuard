@@ -49,3 +49,11 @@ Stop зберігає docs/captures/lab3/vendguard-current.vcd. Перед на�
 - [Текст pull request](docs/lab_2/pull-request.md).
 
 Сигнали записано із запущеної прошивки Wokwi. Фізичні струми, електричні фронти та реальні удари потребують окремого стенда. RAM-журнал доповнено постійним CRC-аудитом. Підтвердження flash/ECC і power-cut ще потрібне; календарного часу й автентифікації UART немає.
+
+
+## Звіти та виміряна прошивка
+
+- [ЛР3: фінальний звіт](docs/reports/lab3-vendguard.pdf)
+- [ЛР4: фінальний звіт](docs/reports/lab4-vendguard.pdf)
+
+- Основна збірка FreeRTOS `vg4-c9184553a36d215d` для [Wokwi](wokwi.toml) — [ELF](docs/firmware/lab4/firmware.elf) і [HEX](docs/firmware/lab4/firmware.hex).

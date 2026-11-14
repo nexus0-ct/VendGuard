@@ -1,0 +1,769 @@
+{
+  "log": "/Users/pliffdax/Projects/university/Study/People/Шостак Богдан/2026-Fall/SP/Lab03/Work/captures/eed2-S3-MPU-extra-20261029.uart.log",
+  "log_sha256": "fba054a65edd11287a7c22bcbe5699dc2ca43f7ef49abbca7c171198ec15b25b",
+  "analyzer_sha256": "65e434b21afb22302ac2e53be306326e7e905803e15b65f08d4ee1c553aac1df",
+  "stats": [
+    {
+      "name": "console",
+      "n": 19473,
+      "min_us": 148,
+      "avg_us": 1267,
+      "max_us": 631016
+    },
+    {
+      "name": "customer",
+      "n": 4381,
+      "min_us": 139,
+      "avg_us": 153,
+      "max_us": 199
+    },
+    {
+      "name": "mechanical",
+      "n": 2267,
+      "min_us": 1238,
+      "avg_us": 1270,
+      "max_us": 11386
+    },
+    {
+      "name": "light",
+      "n": 1171,
+      "min_us": 229,
+      "avg_us": 242,
+      "max_us": 285
+    },
+    {
+      "name": "recovery",
+      "n": 44,
+      "min_us": 138,
+      "avg_us": 151,
+      "max_us": 156
+    },
+    {
+      "name": "audit",
+      "n": 19297,
+      "min_us": 140,
+      "avg_us": 152,
+      "max_us": 210
+    },
+    {
+      "name": "telemetry",
+      "n": 78,
+      "min_us": 16499,
+      "avg_us": 16522,
+      "max_us": 16547
+    },
+    {
+      "name": "heartbeat",
+      "n": 44,
+      "min_us": 136,
+      "avg_us": 150,
+      "max_us": 156
+    },
+    {
+      "name": "loop",
+      "n": 63569,
+      "min_us": 151,
+      "avg_us": 678,
+      "max_us": 654887
+    },
+    {
+      "name": "loop_interval",
+      "n": 63569,
+      "min_us": 168,
+      "avg_us": 695,
+      "max_us": 654905
+    },
+    {
+      "name": "pir_latency",
+      "n": 0,
+      "min_us": 0,
+      "avg_us": 0,
+      "max_us": 0
+    },
+    {
+      "name": "command_latency",
+      "n": 34,
+      "min_us": 53,
+      "avg_us": 519,
+      "max_us": 1712
+    },
+    {
+      "name": "command_complete_latency",
+      "n": 34,
+      "min_us": 622991,
+      "avg_us": 627020,
+      "max_us": 631827
+    },
+    {
+      "name": "clock_read",
+      "n": 256,
+      "min_us": 9,
+      "avg_us": 10,
+      "max_us": 12
+    }
+  ],
+  "scheduler": [
+    {
+      "name": "console",
+      "skipped": 24742,
+      "deadline_miss": 577,
+      "jitter_min_us": -662,
+      "jitter_max_us": 653905,
+      "release_late_max_us": 654167
+    },
+    {
+      "name": "customer",
+      "skipped": 4462,
+      "deadline_miss": 4,
+      "jitter_min_us": -4336,
+      "jitter_max_us": 630113,
+      "release_late_max_us": 630308
+    },
+    {
+      "name": "mechanical",
+      "skipped": 2154,
+      "deadline_miss": 37,
+      "jitter_min_us": -7835,
+      "jitter_max_us": 627935,
+      "release_late_max_us": 629681
+    },
+    {
+      "name": "light",
+      "skipped": 1039,
+      "deadline_miss": 0,
+      "jitter_min_us": -17126,
+      "jitter_max_us": 628051,
+      "release_late_max_us": 630972
+    },
+    {
+      "name": "recovery",
+      "skipped": 0,
+      "deadline_miss": 0,
+      "jitter_min_us": -610974,
+      "jitter_max_us": 199014,
+      "release_late_max_us": 629681
+    },
+    {
+      "name": "audit",
+      "skipped": 24919,
+      "deadline_miss": 788,
+      "jitter_min_us": -512,
+      "jitter_max_us": 637640,
+      "release_late_max_us": 637693
+    },
+    {
+      "name": "telemetry",
+      "skipped": 10,
+      "deadline_miss": 1,
+      "jitter_min_us": -481106,
+      "jitter_max_us": 628142,
+      "release_late_max_us": 630056
+    },
+    {
+      "name": "heartbeat",
+      "skipped": 0,
+      "deadline_miss": 0,
+      "jitter_min_us": -630068,
+      "jitter_max_us": 199035,
+      "release_late_max_us": 646622
+    }
+  ],
+  "jitter": [
+    {
+      "name": "console",
+      "n": 19473,
+      "avg_us": 1270,
+      "abs_le10": 492,
+      "abs_le100": 9453,
+      "abs_le1000": 8211,
+      "abs_gt1000": 1317
+    },
+    {
+      "name": "customer",
+      "n": 4380,
+      "avg_us": 5093,
+      "abs_le10": 344,
+      "abs_le100": 1315,
+      "abs_le1000": 2099,
+      "abs_gt1000": 622
+    },
+    {
+      "name": "mechanical",
+      "n": 2266,
+      "avg_us": 9505,
+      "abs_le10": 199,
+      "abs_le100": 534,
+      "abs_le1000": 1303,
+      "abs_gt1000": 230
+    },
+    {
+      "name": "light",
+      "n": 1170,
+      "avg_us": 17760,
+      "abs_le10": 92,
+      "abs_le100": 252,
+      "abs_le1000": 494,
+      "abs_gt1000": 332
+    },
+    {
+      "name": "recovery",
+      "n": 43,
+      "avg_us": -748,
+      "abs_le10": 1,
+      "abs_le100": 3,
+      "abs_le1000": 7,
+      "abs_gt1000": 32
+    },
+    {
+      "name": "audit",
+      "n": 19296,
+      "avg_us": 1291,
+      "abs_le10": 220,
+      "abs_le100": 7655,
+      "abs_le1000": 9583,
+      "abs_gt1000": 1838
+    },
+    {
+      "name": "telemetry",
+      "n": 77,
+      "avg_us": 58023,
+      "abs_le10": 0,
+      "abs_le100": 0,
+      "abs_le1000": 3,
+      "abs_gt1000": 74
+    },
+    {
+      "name": "heartbeat",
+      "n": 43,
+      "avg_us": -747,
+      "abs_le10": 1,
+      "abs_le100": 3,
+      "abs_le1000": 5,
+      "abs_gt1000": 34
+    }
+  ],
+  "memory": [
+    {
+      "stack_used": 968,
+      "stack_reserve": 2048,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "heap_free": 0
+    },
+    {
+      "stack_used": 968,
+      "stack_reserve": 2048,
+      "heap_arena": 1032,
+      "heap_used": 1032,
+      "heap_free": 0
+    }
+  ],
+  "counters": [
+    {
+      "rx_dropped": 2618,
+      "rx_overrun": 0,
+      "pir_dropped": 0,
+      "audit_dropped": 62,
+      "audit_failed": 1,
+      "audit_queued": 8,
+      "tx_timeouts": 128,
+      "tx_errors": 0
+    }
+  ],
+  "measurement": [
+    {
+      "build": "vg3-eed2dae477f4fd8f",
+      "elapsed_us": 44216694,
+      "task_load_permille": 587,
+      "busy_spin": 1,
+      "clock": "TIM3_1MHz"
+    }
+  ],
+  "vcd_sha256": "f6ccef40a8cde65bf2759682fbc41e2f515531ebdbece7b3a9e774de2fe1c10a",
+  "vcd_window_source": {
+    "decoded_uart": "/Users/pliffdax/Projects/university/Study/People/Шостак Богдан/2026-Fall/SP/Lab03/Work/captures/eed2-S3-MPU-extra-20261029-decoded.json",
+    "window_index": 0,
+    "trim_us": 1000,
+    "note": "Interior window excludes ACK tail and stats dispatch/printing. Boundary quantization may omit a task."
+  },
+  "gpio": {
+    "last_transition_us": 210476891.8,
+    "channels": [
+      "UART_TX",
+      "UART_RX",
+      "PIR",
+      "ADC_SAMPLE",
+      "MPU_TASK",
+      "AUDIT_TASK",
+      "CUSTOMER_RESPONSE",
+      "LDR_DO"
+    ],
+    "method": "VCD transition timestamps",
+    "window_start_us": 18603478.855555557,
+    "window_end_us": 62819677.3,
+    "window_note": "Only complete pulses and periods within the specified VCD window. None means entire capture, including startup and stats output.",
+    "initial_observations": {
+      "PIR": {
+        "time_us": 0.0,
+        "value": 0
+      },
+      "ADC_SAMPLE": {
+        "time_us": 0.0,
+        "value": 0
+      },
+      "MPU_TASK": {
+        "time_us": 0.0,
+        "value": 0
+      },
+      "AUDIT_TASK": {
+        "time_us": 0.0,
+        "value": 0
+      },
+      "CUSTOMER_RESPONSE": {
+        "time_us": 0.0,
+        "value": 0
+      },
+      "LDR_DO": {
+        "time_us": 0.0,
+        "value": 1
+      }
+    },
+    "initial_level_note": "A first observed high without a prior low is not counted as a proven rising edge. Some Wokwi captures omit initial levels.",
+    "MPU_TASK": {
+      "width": {
+        "n": 2267,
+        "min_us": 1094.0,
+        "avg_us": 1117.1624614027348,
+        "max_us": 11235.425,
+        "p99_us": 1106.45
+      },
+      "period": {
+        "n": 2266,
+        "min_us": 2164.45,
+        "avg_us": 19505.83280008826,
+        "max_us": 637952.45,
+        "p99_us": 631622.575
+      }
+    },
+    "ADC_SAMPLE": {
+      "width": {
+        "n": 1171,
+        "min_us": 69.675,
+        "avg_us": 73.3202391118702,
+        "max_us": 88.125,
+        "p99_us": 75.675
+      },
+      "period": {
+        "n": 1170,
+        "min_us": 2876.125,
+        "avg_us": 37760.7282051282,
+        "max_us": 648063.0,
+        "p99_us": 643594.65
+      }
+    },
+    "AUDIT_TASK": {
+      "width": {
+        "n": 0
+      },
+      "period": {
+        "n": 0
+      }
+    },
+    "CUSTOMER_RESPONSE": {
+      "width": {
+        "n": 0
+      },
+      "period": {
+        "n": 0
+      }
+    },
+    "pir_to_response": {
+      "n": 0
+    },
+    "pir_edges": 0,
+    "pir_trials": [],
+    "unmatched_pir": 0,
+    "unmatched_response": 0,
+    "latency_pairing_note": "FIFO pairing is valid only with equal event/response counts and zero dropped edges; otherwise latency association is uncertain.",
+    "light_trials": [],
+    "light_notification_latency": {
+      "n": 0
+    },
+    "light_pairing_note": "Controlled 1-lux/bright steps cross LDR_DO. Mode-change-triggered LDR events are excluded. Last ADC completion before a direct EVENT is a lower endpoint; first UART EVENT byte is an upper endpoint. Missing notification does not prove missing RAM event when TX errors occur.",
+    "pir_pairing_valid": true,
+    "pir_pairing_basis": {
+      "cumulative_pir_dropped": [
+        0
+      ],
+      "note": "Missing counters, unequal counts, or any dropped edges make inferred FIFO latencies provisional."
+    }
+  },
+  "journal_exports": [
+    {
+      "start_us": 19011737.525,
+      "end_us": 19634825.280555557,
+      "records": 64,
+      "output_bytes": 5403,
+      "span_us": 623087.7555555572,
+      "wire_min_us": 469010.4166666667,
+      "extra_percent": 32.85158141773123
+    },
+    {
+      "start_us": 20199651.275,
+      "end_us": 20823354.08055556,
+      "records": 64,
+      "output_bytes": 5403,
+      "span_us": 623702.8055555573,
+      "wire_min_us": 469010.4166666667,
+      "extra_percent": 32.98271923005773
+    },
+    {
+      "start_us": 21382456.375,
+      "end_us": 22003391.00555556,
+      "records": 64,
+      "output_bytes": 5403,
+      "span_us": 620934.6305555572,
+      "wire_min_us": 469010.4166666667,
+      "extra_percent": 32.392503127892255
+    },
+    {
+      "start_us": 22569835.625,
+      "end_us": 23194441.280555557,
+      "records": 64,
+      "output_bytes": 5403,
+      "span_us": 624605.6555555572,
+      "wire_min_us": 469010.4166666667,
+      "extra_percent": 33.175220285027194
+    },
+    {
+      "start_us": 23761526.3,
+      "end_us": 24385780.88055556,
+      "records": 64,
+      "output_bytes": 5403,
+      "span_us": 624254.5805555573,
+      "wire_min_us": 469010.4166666667,
+      "extra_percent": 33.100365870812865
+    },
+    {
+      "start_us": 24953717.45,
+      "end_us": 25577686.58055556,
+      "records": 64,
+      "output_bytes": 5403,
+      "span_us": 623969.1305555572,
+      "wire_min_us": 469010.4166666667,
+      "extra_percent": 33.03950368313935
+    },
+    {
+      "start_us": 26145097.9,
+      "end_us": 26767173.75555556,
+      "records": 64,
+      "output_bytes": 5403,
+      "span_us": 622075.8555555573,
+      "wire_min_us": 469010.4166666667,
+      "extra_percent": 32.635829280029974
+    },
+    {
+      "start_us": 27332566.425,
+      "end_us": 27956060.230555557,
+      "records": 64,
+      "output_bytes": 5403,
+      "span_us": 623493.8055555573,
+      "wire_min_us": 469010.4166666667,
+      "extra_percent": 32.938157320007754
+    },
+    {
+      "start_us": 28520449.425,
+      "end_us": 29144435.230555557,
+      "records": 64,
+      "output_bytes": 5409,
+      "span_us": 623985.8055555573,
+      "wire_min_us": 469531.25,
+      "extra_percent": 32.895479386208535
+    },
+    {
+      "start_us": 29716219.5,
+      "end_us": 30340301.055555556,
+      "records": 64,
+      "output_bytes": 5409,
+      "span_us": 624081.5555555573,
+      "wire_min_us": 469531.25,
+      "extra_percent": 32.91587206507709
+    },
+    {
+      "start_us": 30907564.675,
+      "end_us": 31531942.230555557,
+      "records": 64,
+      "output_bytes": 5409,
+      "span_us": 624377.5555555573,
+      "wire_min_us": 469531.25,
+      "extra_percent": 32.978913662414854
+    },
+    {
+      "start_us": 32091667.0,
+      "end_us": 32718475.38055556,
+      "records": 64,
+      "output_bytes": 5409,
+      "span_us": 626808.3805555572,
+      "wire_min_us": 469531.25,
+      "extra_percent": 33.49662680717358
+    },
+    {
+      "start_us": 33274557.85,
+      "end_us": 33898568.48055556,
+      "records": 64,
+      "output_bytes": 5409,
+      "span_us": 624010.6305555572,
+      "wire_min_us": 469531.25,
+      "extra_percent": 32.90076657422849
+    },
+    {
+      "start_us": 34466528.275,
+      "end_us": 35091443.33055556,
+      "records": 64,
+      "output_bytes": 5415,
+      "span_us": 624915.0555555573,
+      "wire_min_us": 470052.0833333333,
+      "extra_percent": 32.94591763619612
+    },
+    {
+      "start_us": 35658536.425,
+      "end_us": 36287707.530555554,
+      "records": 64,
+      "output_bytes": 5415,
+      "span_us": 629171.1055555573,
+      "wire_min_us": 470052.0833333333,
+      "extra_percent": 33.85135985226262
+    },
+    {
+      "start_us": 36846739.675,
+      "end_us": 37470300.780555554,
+      "records": 64,
+      "output_bytes": 5415,
+      "span_us": 623561.1055555573,
+      "wire_min_us": 470052.0833333333,
+      "extra_percent": 32.65787508771967
+    },
+    {
+      "start_us": 38037301.15,
+      "end_us": 38660347.33055556,
+      "records": 64,
+      "output_bytes": 5415,
+      "span_us": 623046.1805555573,
+      "wire_min_us": 470052.0833333333,
+      "extra_percent": 32.54832871652853
+    },
+    {
+      "start_us": 39224501.9,
+      "end_us": 39850181.93055556,
+      "records": 64,
+      "output_bytes": 5421,
+      "span_us": 625680.0305555572,
+      "wire_min_us": 470572.9166666667,
+      "extra_percent": 32.96133466150193
+    },
+    {
+      "start_us": 40416332.825,
+      "end_us": 41042301.45555556,
+      "records": 64,
+      "output_bytes": 5421,
+      "span_us": 625968.6305555572,
+      "wire_min_us": 470572.9166666667,
+      "extra_percent": 33.02266415790478
+    },
+    {
+      "start_us": 41603795.325,
+      "end_us": 42230341.73055556,
+      "records": 64,
+      "output_bytes": 5421,
+      "span_us": 626546.4055555572,
+      "wire_min_us": 470572.9166666667,
+      "extra_percent": 33.145445342188125
+    },
+    {
+      "start_us": 42787433.15,
+      "end_us": 43413403.880555555,
+      "records": 64,
+      "output_bytes": 5421,
+      "span_us": 625970.7305555573,
+      "wire_min_us": 470572.9166666667,
+      "extra_percent": 33.02311042243164
+    },
+    {
+      "start_us": 43983630.75,
+      "end_us": 44609505.60555556,
+      "records": 64,
+      "output_bytes": 5421,
+      "span_us": 625874.8555555573,
+      "wire_min_us": 470572.9166666667,
+      "extra_percent": 33.00273632171222
+    },
+    {
+      "start_us": 45170521.275,
+      "end_us": 45795275.45555556,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 624754.1805555573,
+      "wire_min_us": 471093.75,
+      "extra_percent": 32.61780283766389
+    },
+    {
+      "start_us": 46362356.925,
+      "end_us": 46989095.20555556,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 626738.2805555572,
+      "wire_min_us": 471093.75,
+      "extra_percent": 33.03897166021778
+    },
+    {
+      "start_us": 47549540.95,
+      "end_us": 48176016.95555556,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 626476.0055555572,
+      "wire_min_us": 471093.75,
+      "extra_percent": 32.983298028376986
+    },
+    {
+      "start_us": 48741784.375,
+      "end_us": 49367262.155555554,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 625477.7805555572,
+      "wire_min_us": 471093.75,
+      "extra_percent": 32.771402837663885
+    },
+    {
+      "start_us": 49933428.025,
+      "end_us": 50557584.35555556,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 624156.3305555573,
+      "wire_min_us": 471093.75,
+      "extra_percent": 32.49089603832724
+    },
+    {
+      "start_us": 51124788.225,
+      "end_us": 51751920.755555555,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 627132.5305555572,
+      "wire_min_us": 471093.75,
+      "extra_percent": 33.122659885756754
+    },
+    {
+      "start_us": 52316484.65,
+      "end_us": 52941919.405555554,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 625434.7555555572,
+      "wire_min_us": 471093.75,
+      "extra_percent": 32.76226983600552
+    },
+    {
+      "start_us": 53503788.15,
+      "end_us": 54130677.155555554,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 626889.0055555572,
+      "wire_min_us": 471093.75,
+      "extra_percent": 33.07096635341844
+    },
+    {
+      "start_us": 54691538.4,
+      "end_us": 55315477.10555556,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 623938.7055555573,
+      "wire_min_us": 471093.75,
+      "extra_percent": 32.44470035010172
+    },
+    {
+      "start_us": 55883682.325,
+      "end_us": 56510415.58055556,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 626733.2555555572,
+      "wire_min_us": 471093.75,
+      "extra_percent": 33.0379049935511
+    },
+    {
+      "start_us": 57079454.15,
+      "end_us": 57703275.755555555,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 623821.6055555573,
+      "wire_min_us": 471093.75,
+      "extra_percent": 32.41984330200884
+    },
+    {
+      "start_us": 58262575.275,
+      "end_us": 58887360.55555556,
+      "records": 64,
+      "output_bytes": 5427,
+      "span_us": 624785.2805555572,
+      "wire_min_us": 471093.75,
+      "extra_percent": 32.62440449603867
+    }
+  ],
+  "pir_during_journal": {
+    "summary": {
+      "n": 0
+    },
+    "trials": [],
+    "pairing_valid": true,
+    "note": "Conservative overlap: PIR front between first RECORD byte and DONE stop bit. Pairing requires zero drops and equal event/response counts."
+  },
+  "comparison": [
+    {
+      "name": "mechanical",
+      "firmware": {
+        "name": "mechanical",
+        "n": 2267,
+        "min_us": 1238,
+        "avg_us": 1270,
+        "max_us": 11386
+      },
+      "gpio": {
+        "n": 2267,
+        "min_us": 1094.0,
+        "avg_us": 1117.1624614027348,
+        "max_us": 11235.425,
+        "p99_us": 1106.45
+      },
+      "note": "Task span also includes dispatch/clock calls; GPIO excludes them. Light GPIO wraps ADC only, not detector."
+    },
+    {
+      "name": "light",
+      "firmware": {
+        "name": "light",
+        "n": 1171,
+        "min_us": 229,
+        "avg_us": 242,
+        "max_us": 285
+      },
+      "gpio": {
+        "n": 1171,
+        "min_us": 69.675,
+        "avg_us": 73.3202391118702,
+        "max_us": 88.125,
+        "p99_us": 75.675
+      },
+      "note": "Task span also includes dispatch/clock calls; GPIO excludes them. Light GPIO wraps ADC only, not detector."
+    },
+    {
+      "name": "pir_latency",
+      "firmware": {
+        "name": "pir_latency",
+        "n": 0,
+        "min_us": 0,
+        "avg_us": 0,
+        "max_us": 0
+      },
+      "gpio": {
+        "n": 0
+      },
+      "note": "Task span also includes dispatch/clock calls; GPIO excludes them. Light GPIO wraps ADC only, not detector."
+    }
+  ]
+}

@@ -1,0 +1,3947 @@
+{
+  "build": "vg3-eed2dae477f4fd8f",
+  "elf_embedded_ids": [
+    "vg3-eed2dae477f4fd8f"
+  ],
+  "elf_sha256": "b6681b1a211dcd06cc175925fb4d651db004903671e63df4c761d41684c46ca0",
+  "base_head": "669317fb67c27c9d1480b4d1b8199a55e35657ca",
+  "linked_modules": {
+    "Core": {
+      "flash_linked": 1624,
+      "ram_static": 356
+    },
+    "newlib": {
+      "flash_linked": 6948,
+      "ram_static": 460
+    },
+    "compiler support": {
+      "flash_linked": 2060,
+      "ram_static": 0
+    },
+    "Logic": {
+      "flash_linked": 2472,
+      "ram_static": 0
+    },
+    "Board": {
+      "flash_linked": 5050,
+      "ram_static": 2893
+    },
+    "Sensors": {
+      "flash_linked": 288,
+      "ram_static": 0
+    },
+    "Drivers": {
+      "flash_linked": 6404,
+      "ram_static": 92
+    },
+    "shared read-only constants": {
+      "flash_linked": 2904,
+      "ram_static": 0
+    }
+  },
+  "map_contributions": [
+    {
+      "section": ".isr_vector",
+      "address": "0x8000000",
+      "bytes": 192,
+      "object": "build/startup_stm32c031xx.o"
+    },
+    {
+      "section": ".text",
+      "address": "0x80000c0",
+      "bytes": 152,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/crtbegin.o"
+    },
+    {
+      "section": ".text",
+      "address": "0x8000158",
+      "bytes": 72,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-init.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x80001a0",
+      "bytes": 168,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-puts.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8000248",
+      "bytes": 600,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-findfp.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x80004a0",
+      "bytes": 168,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memset.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8000548",
+      "bytes": 424,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-fflush.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x80006f0",
+      "bytes": 12,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-errno.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x80006fc",
+      "bytes": 120,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mstats.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8000774",
+      "bytes": 344,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mallocr.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x80008cc",
+      "bytes": 184,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-freer.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8000984",
+      "bytes": 68,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-fwalk.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x80009c8",
+      "bytes": 204,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-wsetup.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8000a94",
+      "bytes": 60,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-fprintf.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8000ad0",
+      "bytes": 8,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mlock.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8000ad8",
+      "bytes": 272,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-makebuf.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8000be8",
+      "bytes": 136,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-strcmp.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8000c70",
+      "bytes": 140,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memcpy-stub.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8000cfc",
+      "bytes": 116,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mallinfor.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8000d70",
+      "bytes": 72,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memcmp.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8000db8",
+      "bytes": 64,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-printf.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8000df8",
+      "bytes": 36,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-isattyr.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8000e1c",
+      "bytes": 776,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-vfprintf.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001124",
+      "bytes": 180,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-wbuf.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x80011d8",
+      "bytes": 36,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-sbrkr.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x80011fc",
+      "bytes": 168,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-stdio.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x80012a4",
+      "bytes": 4,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-malloptr.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x80012a8",
+      "bytes": 76,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mallstatsr.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x80012f4",
+      "bytes": 784,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-fvwrite.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001604",
+      "bytes": 36,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-closer.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001628",
+      "bytes": 176,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memmove.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x80016d8",
+      "bytes": 40,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-readr.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001700",
+      "bytes": 120,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-reallocr.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001778",
+      "bytes": 936,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-nano-vfprintf_i.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001b20",
+      "bytes": 40,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-fstatr.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001b48",
+      "bytes": 40,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-lseekr.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001b70",
+      "bytes": 116,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-memchr-stub.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001be4",
+      "bytes": 40,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-writer.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001c0c",
+      "bytes": 20,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-msizer.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001c20",
+      "bytes": 20,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001c34",
+      "bytes": 20,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uhi.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001c48",
+      "bytes": 276,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001d5c",
+      "bytes": 468,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_divsi3.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001f30",
+      "bytes": 4,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001f34",
+      "bytes": 72,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_aeabi_ldivmod.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001f7c",
+      "bytes": 64,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_aeabi_uldivmod.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8001fbc",
+      "bytes": 92,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_muldi3.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8002018",
+      "bytes": 408,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivmoddi4.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x80021b0",
+      "bytes": 60,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(bpabi.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x80021ec",
+      "bytes": 24,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_clzdi2.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x8002204",
+      "bytes": 484,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_divdi3.o)"
+    },
+    {
+      "section": ".text",
+      "address": "0x80023e8",
+      "bytes": 60,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_clzsi2.o)"
+    },
+    {
+      "section": ".text.word",
+      "address": "0x8002424",
+      "bytes": 22,
+      "object": "build/audit.o"
+    },
+    {
+      "section": ".text.put",
+      "address": "0x800243a",
+      "bytes": 16,
+      "object": "build/audit.o"
+    },
+    {
+      "section": ".text.vg_crc32",
+      "address": "0x800244c",
+      "bytes": 52,
+      "object": "build/audit.o"
+    },
+    {
+      "section": ".text.vg_audit_decode",
+      "address": "0x8002480",
+      "bytes": 176,
+      "object": "build/audit.o"
+    },
+    {
+      "section": ".text.vg_audit_open",
+      "address": "0x8002530",
+      "bytes": 214,
+      "object": "build/audit.o"
+    },
+    {
+      "section": ".text.vg_audit_append",
+      "address": "0x8002608",
+      "bytes": 240,
+      "object": "build/audit.o"
+    },
+    {
+      "section": ".text.vg_span_add",
+      "address": "0x80026f8",
+      "bytes": 46,
+      "object": "build/cadence.o"
+    },
+    {
+      "section": ".text.vg_cadence_init",
+      "address": "0x8002726",
+      "bytes": 30,
+      "object": "build/cadence.o"
+    },
+    {
+      "section": ".text.vg_cadence_due",
+      "address": "0x8002744",
+      "bytes": 164,
+      "object": "build/cadence.o"
+    },
+    {
+      "section": ".text.vg_cadence_finish",
+      "address": "0x80027e8",
+      "bytes": 32,
+      "object": "build/cadence.o"
+    },
+    {
+      "section": ".text.clock_snapshot",
+      "address": "0x8002808",
+      "bytes": 104,
+      "object": "build/instrument.o"
+    },
+    {
+      "section": ".text.flash_read",
+      "address": "0x8002870",
+      "bytes": 40,
+      "object": "build/instrument.o"
+    },
+    {
+      "section": ".text.flash_program",
+      "address": "0x8002898",
+      "bytes": 108,
+      "object": "build/instrument.o"
+    },
+    {
+      "section": ".text.flash_erase",
+      "address": "0x8002904",
+      "bytes": 100,
+      "object": "build/instrument.o"
+    },
+    {
+      "section": ".text.vg_clock_init",
+      "address": "0x8002968",
+      "bytes": 160,
+      "object": "build/instrument.o"
+    },
+    {
+      "section": ".text.TIM3_IRQHandler",
+      "address": "0x8002a08",
+      "bytes": 44,
+      "object": "build/instrument.o"
+    },
+    {
+      "section": ".text.vg_now",
+      "address": "0x8002a34",
+      "bytes": 8,
+      "object": "build/instrument.o"
+    },
+    {
+      "section": ".text.vg_millis",
+      "address": "0x8002a3c",
+      "bytes": 18,
+      "object": "build/instrument.o"
+    },
+    {
+      "section": ".text.vg_probe",
+      "address": "0x8002a4e",
+      "bytes": 18,
+      "object": "build/instrument.o"
+    },
+    {
+      "section": ".text.vg_stack_paint",
+      "address": "0x8002a60",
+      "bytes": 36,
+      "object": "build/instrument.o"
+    },
+    {
+      "section": ".text.vg_stack_used",
+      "address": "0x8002a84",
+      "bytes": 40,
+      "object": "build/instrument.o"
+    },
+    {
+      "section": ".text.vg_internal_flash",
+      "address": "0x8002aac",
+      "bytes": 20,
+      "object": "build/instrument.o"
+    },
+    {
+      "section": ".text.vg_heap_read",
+      "address": "0x8002ac0",
+      "bytes": 30,
+      "object": "build/instrument.o"
+    },
+    {
+      "section": ".text.access_event",
+      "address": "0x8002ae0",
+      "bytes": 48,
+      "object": "build/controller.o"
+    },
+    {
+      "section": ".text.controller_init",
+      "address": "0x8002b10",
+      "bytes": 38,
+      "object": "build/controller.o"
+    },
+    {
+      "section": ".text.controller_mode",
+      "address": "0x8002b38",
+      "bytes": 64,
+      "object": "build/controller.o"
+    },
+    {
+      "section": ".text.controller_pir",
+      "address": "0x8002b78",
+      "bytes": 32,
+      "object": "build/controller.o"
+    },
+    {
+      "section": ".text.controller_acceleration",
+      "address": "0x8002b98",
+      "bytes": 96,
+      "object": "build/controller.o"
+    },
+    {
+      "section": ".text.controller_light",
+      "address": "0x8002bf8",
+      "bytes": 336,
+      "object": "build/controller.o"
+    },
+    {
+      "section": ".text.log_init",
+      "address": "0x8002d48",
+      "bytes": 36,
+      "object": "build/event_log.o"
+    },
+    {
+      "section": ".text.log_event",
+      "address": "0x8002d6c",
+      "bytes": 156,
+      "object": "build/event_log.o"
+    },
+    {
+      "section": ".text.log_at",
+      "address": "0x8002e08",
+      "bytes": 36,
+      "object": "build/event_log.o"
+    },
+    {
+      "section": ".text.event_name",
+      "address": "0x8002e2c",
+      "bytes": 12,
+      "object": "build/event_log.o"
+    },
+    {
+      "section": ".text.category_name",
+      "address": "0x8002e38",
+      "bytes": 12,
+      "object": "build/event_log.o"
+    },
+    {
+      "section": ".text.source_name",
+      "address": "0x8002e44",
+      "bytes": 12,
+      "object": "build/event_log.o"
+    },
+    {
+      "section": ".text.distance_squared",
+      "address": "0x8002e50",
+      "bytes": 70,
+      "object": "build/impact.o"
+    },
+    {
+      "section": ".text.impact_reset",
+      "address": "0x8002e96",
+      "bytes": 12,
+      "object": "build/impact.o"
+    },
+    {
+      "section": ".text.impact_sample",
+      "address": "0x8002ea4",
+      "bytes": 520,
+      "object": "build/impact.o"
+    },
+    {
+      "section": ".text.mpu_begin",
+      "address": "0x80030ac",
+      "bytes": 128,
+      "object": "build/mpu6050.o"
+    },
+    {
+      "section": ".text.mpu_read",
+      "address": "0x800312c",
+      "bytes": 136,
+      "object": "build/mpu6050.o"
+    },
+    {
+      "section": ".text.mpu_result_name",
+      "address": "0x80031b4",
+      "bytes": 24,
+      "object": "build/mpu6050.o"
+    },
+    {
+      "section": ".text.await_flag",
+      "address": "0x80031cc",
+      "bytes": 60,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.transfer.part.0",
+      "address": "0x8003208",
+      "bytes": 200,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.write_register",
+      "address": "0x80032d0",
+      "bytes": 44,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.read_register",
+      "address": "0x80032fc",
+      "bytes": 50,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.board_bus",
+      "address": "0x8003330",
+      "bytes": 16,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.board_light",
+      "address": "0x8003340",
+      "bytes": 80,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.board_customer",
+      "address": "0x8003390",
+      "bytes": 24,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.board_console_start",
+      "address": "0x80033a8",
+      "bytes": 36,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.board_console_putchar",
+      "address": "0x80033cc",
+      "bytes": 72,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.board_tx_stats",
+      "address": "0x8003414",
+      "bytes": 24,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.board_console_irq",
+      "address": "0x800342c",
+      "bytes": 112,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.board_console_timed",
+      "address": "0x800349c",
+      "bytes": 68,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.HAL_GPIO_EXTI_Rising_Callback",
+      "address": "0x80034e0",
+      "bytes": 72,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.board_customer_event",
+      "address": "0x8003528",
+      "bytes": 56,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.board_rx_stats",
+      "address": "0x8003560",
+      "bytes": 32,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.board_console_discard",
+      "address": "0x8003580",
+      "bytes": 32,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.board_heartbeat",
+      "address": "0x80035a0",
+      "bytes": 14,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".text.span_print",
+      "address": "0x80035b0",
+      "bytes": 52,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".text.print_event",
+      "address": "0x80035e4",
+      "bytes": 72,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".text.event_sink",
+      "address": "0x800362c",
+      "bytes": 92,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".text.status",
+      "address": "0x8003688",
+      "bytes": 164,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".text.memory_report",
+      "address": "0x800372c",
+      "bytes": 40,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".text.measure_start",
+      "address": "0x8003754",
+      "bytes": 176,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".text.rx_gap",
+      "address": "0x8003804",
+      "bytes": 76,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".text.stats",
+      "address": "0x8003850",
+      "bytes": 372,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".text.identify",
+      "address": "0x80039c4",
+      "bytes": 108,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".text.vendguard_start",
+      "address": "0x8003a30",
+      "bytes": 296,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".text.vendguard_poll",
+      "address": "0x8003b58",
+      "bytes": 1884,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".text.LL_ADC_REG_IsConversionOngoing",
+      "address": "0x80042b4",
+      "bytes": 8,
+      "object": "build/stm32c0xx_hal_adc.o"
+    },
+    {
+      "section": ".text.HAL_ADC_Init",
+      "address": "0x80042bc",
+      "bytes": 588,
+      "object": "build/stm32c0xx_hal_adc.o"
+    },
+    {
+      "section": ".text.HAL_ADC_PollForConversion",
+      "address": "0x8004508",
+      "bytes": 192,
+      "object": "build/stm32c0xx_hal_adc.o"
+    },
+    {
+      "section": ".text.HAL_ADC_GetValue",
+      "address": "0x80045c8",
+      "bytes": 6,
+      "object": "build/stm32c0xx_hal_adc.o"
+    },
+    {
+      "section": ".text.HAL_ADC_ConfigChannel",
+      "address": "0x80045d0",
+      "bytes": 584,
+      "object": "build/stm32c0xx_hal_adc.o"
+    },
+    {
+      "section": ".text.ADC_ConversionStop",
+      "address": "0x8004818",
+      "bytes": 88,
+      "object": "build/stm32c0xx_hal_adc.o"
+    },
+    {
+      "section": ".text.ADC_Enable",
+      "address": "0x8004870",
+      "bytes": 176,
+      "object": "build/stm32c0xx_hal_adc.o"
+    },
+    {
+      "section": ".text.HAL_ADC_Start",
+      "address": "0x8004920",
+      "bytes": 92,
+      "object": "build/stm32c0xx_hal_adc.o"
+    },
+    {
+      "section": ".text.ADC_Disable",
+      "address": "0x800497c",
+      "bytes": 112,
+      "object": "build/stm32c0xx_hal_adc.o"
+    },
+    {
+      "section": ".text.HAL_ADC_Stop",
+      "address": "0x80049ec",
+      "bytes": 60,
+      "object": "build/stm32c0xx_hal_adc.o"
+    },
+    {
+      "section": ".text.HAL_ADCEx_Calibration_Start",
+      "address": "0x8004a28",
+      "bytes": 284,
+      "object": "build/stm32c0xx_hal_adc_ex.o"
+    },
+    {
+      "section": ".text.__io_putchar",
+      "address": "0x8004b44",
+      "bytes": 8,
+      "object": "build/main.o"
+    },
+    {
+      "section": ".text.SystemClock_Config",
+      "address": "0x8004b4c",
+      "bytes": 82,
+      "object": "build/main.o"
+    },
+    {
+      "section": ".text.startup.main",
+      "address": "0x8004ba0",
+      "bytes": 508,
+      "object": "build/main.o"
+    },
+    {
+      "section": ".text.Error_Handler",
+      "address": "0x8004d9c",
+      "bytes": 4,
+      "object": "build/main.o"
+    },
+    {
+      "section": ".text.NMI_Handler",
+      "address": "0x8004da0",
+      "bytes": 2,
+      "object": "build/stm32c0xx_it.o"
+    },
+    {
+      "section": ".text.HardFault_Handler",
+      "address": "0x8004da2",
+      "bytes": 2,
+      "object": "build/stm32c0xx_it.o"
+    },
+    {
+      "section": ".text.SVC_Handler",
+      "address": "0x8004da4",
+      "bytes": 2,
+      "object": "build/stm32c0xx_it.o"
+    },
+    {
+      "section": ".text.PendSV_Handler",
+      "address": "0x8004da6",
+      "bytes": 2,
+      "object": "build/stm32c0xx_it.o"
+    },
+    {
+      "section": ".text.SysTick_Handler",
+      "address": "0x8004da8",
+      "bytes": 8,
+      "object": "build/stm32c0xx_it.o"
+    },
+    {
+      "section": ".text.EXTI4_15_IRQHandler",
+      "address": "0x8004db0",
+      "bytes": 20,
+      "object": "build/stm32c0xx_it.o"
+    },
+    {
+      "section": ".text.USART2_IRQHandler",
+      "address": "0x8004dc4",
+      "bytes": 8,
+      "object": "build/stm32c0xx_it.o"
+    },
+    {
+      "section": ".text.HAL_MspInit",
+      "address": "0x8004dcc",
+      "bytes": 48,
+      "object": "build/stm32c0xx_hal_msp.o"
+    },
+    {
+      "section": ".text.HAL_I2C_MspInit",
+      "address": "0x8004dfc",
+      "bytes": 132,
+      "object": "build/stm32c0xx_hal_msp.o"
+    },
+    {
+      "section": ".text.HAL_UART_MspInit",
+      "address": "0x8004e80",
+      "bytes": 92,
+      "object": "build/stm32c0xx_hal_msp.o"
+    },
+    {
+      "section": ".text.HAL_ADC_MspInit",
+      "address": "0x8004edc",
+      "bytes": 88,
+      "object": "build/stm32c0xx_hal_msp.o"
+    },
+    {
+      "section": ".text._read",
+      "address": "0x8004f34",
+      "bytes": 26,
+      "object": "build/syscalls.o"
+    },
+    {
+      "section": ".text._write",
+      "address": "0x8004f4e",
+      "bytes": 26,
+      "object": "build/syscalls.o"
+    },
+    {
+      "section": ".text._close",
+      "address": "0x8004f68",
+      "bytes": 6,
+      "object": "build/syscalls.o"
+    },
+    {
+      "section": ".text._fstat",
+      "address": "0x8004f6e",
+      "bytes": 10,
+      "object": "build/syscalls.o"
+    },
+    {
+      "section": ".text._isatty",
+      "address": "0x8004f78",
+      "bytes": 4,
+      "object": "build/syscalls.o"
+    },
+    {
+      "section": ".text._lseek",
+      "address": "0x8004f7c",
+      "bytes": 4,
+      "object": "build/syscalls.o"
+    },
+    {
+      "section": ".text._sbrk",
+      "address": "0x8004f80",
+      "bytes": 64,
+      "object": "build/sysmem.o"
+    },
+    {
+      "section": ".text.HAL_InitTick",
+      "address": "0x8004fc0",
+      "bytes": 80,
+      "object": "build/stm32c0xx_hal.o"
+    },
+    {
+      "section": ".text.HAL_Init",
+      "address": "0x8005010",
+      "bytes": 24,
+      "object": "build/stm32c0xx_hal.o"
+    },
+    {
+      "section": ".text.HAL_IncTick",
+      "address": "0x8005028",
+      "bytes": 24,
+      "object": "build/stm32c0xx_hal.o"
+    },
+    {
+      "section": ".text.HAL_GetTick",
+      "address": "0x8005040",
+      "bytes": 12,
+      "object": "build/stm32c0xx_hal.o"
+    },
+    {
+      "section": ".text.HAL_NVIC_SetPriority",
+      "address": "0x800504c",
+      "bytes": 84,
+      "object": "build/stm32c0xx_hal_cortex.o"
+    },
+    {
+      "section": ".text.HAL_NVIC_EnableIRQ",
+      "address": "0x80050a0",
+      "bytes": 24,
+      "object": "build/stm32c0xx_hal_cortex.o"
+    },
+    {
+      "section": ".text.HAL_SYSTICK_Config",
+      "address": "0x80050b8",
+      "bytes": 52,
+      "object": "build/stm32c0xx_hal_cortex.o"
+    },
+    {
+      "section": ".text.HAL_RCC_OscConfig",
+      "address": "0x80050ec",
+      "bytes": 660,
+      "object": "build/stm32c0xx_hal_rcc.o"
+    },
+    {
+      "section": ".text.HAL_RCC_GetSysClockFreq",
+      "address": "0x8005380",
+      "bytes": 72,
+      "object": "build/stm32c0xx_hal_rcc.o"
+    },
+    {
+      "section": ".text.HAL_RCC_ClockConfig",
+      "address": "0x80053c8",
+      "bytes": 356,
+      "object": "build/stm32c0xx_hal_rcc.o"
+    },
+    {
+      "section": ".text.HAL_RCC_GetPCLK1Freq",
+      "address": "0x800552c",
+      "bytes": 40,
+      "object": "build/stm32c0xx_hal_rcc.o"
+    },
+    {
+      "section": ".text.HAL_RCCEx_PeriphCLKConfig",
+      "address": "0x8005554",
+      "bytes": 276,
+      "object": "build/stm32c0xx_hal_rcc_ex.o"
+    },
+    {
+      "section": ".text.HAL_FLASH_Unlock",
+      "address": "0x8005668",
+      "bytes": 36,
+      "object": "build/stm32c0xx_hal_flash.o"
+    },
+    {
+      "section": ".text.HAL_FLASH_Lock",
+      "address": "0x800568c",
+      "bytes": 24,
+      "object": "build/stm32c0xx_hal_flash.o"
+    },
+    {
+      "section": ".text.FLASH_WaitForLastOperation",
+      "address": "0x80056a4",
+      "bytes": 96,
+      "object": "build/stm32c0xx_hal_flash.o"
+    },
+    {
+      "section": ".text.HAL_FLASH_Program",
+      "address": "0x8005704",
+      "bytes": 104,
+      "object": "build/stm32c0xx_hal_flash.o"
+    },
+    {
+      "section": ".text.FLASH_PageErase",
+      "address": "0x800576c",
+      "bytes": 28,
+      "object": "build/stm32c0xx_hal_flash_ex.o"
+    },
+    {
+      "section": ".text.HAL_FLASHEx_Erase",
+      "address": "0x8005788",
+      "bytes": 144,
+      "object": "build/stm32c0xx_hal_flash_ex.o"
+    },
+    {
+      "section": ".text.HAL_GPIO_Init",
+      "address": "0x8005818",
+      "bytes": 372,
+      "object": "build/stm32c0xx_hal_gpio.o"
+    },
+    {
+      "section": ".text.HAL_GPIO_ReadPin",
+      "address": "0x800598c",
+      "bytes": 12,
+      "object": "build/stm32c0xx_hal_gpio.o"
+    },
+    {
+      "section": ".text.HAL_GPIO_WritePin",
+      "address": "0x8005998",
+      "bytes": 12,
+      "object": "build/stm32c0xx_hal_gpio.o"
+    },
+    {
+      "section": ".text.HAL_GPIO_TogglePin",
+      "address": "0x80059a4",
+      "bytes": 16,
+      "object": "build/stm32c0xx_hal_gpio.o"
+    },
+    {
+      "section": ".text.HAL_GPIO_EXTI_Falling_Callback",
+      "address": "0x80059b4",
+      "bytes": 2,
+      "object": "build/stm32c0xx_hal_gpio.o"
+    },
+    {
+      "section": ".text.HAL_GPIO_EXTI_IRQHandler",
+      "address": "0x80059b8",
+      "bytes": 40,
+      "object": "build/stm32c0xx_hal_gpio.o"
+    },
+    {
+      "section": ".text.HAL_I2C_Init",
+      "address": "0x80059e0",
+      "bytes": 172,
+      "object": "build/stm32c0xx_hal_i2c.o"
+    },
+    {
+      "section": ".text.HAL_I2CEx_ConfigAnalogFilter",
+      "address": "0x8005a8c",
+      "bytes": 76,
+      "object": "build/stm32c0xx_hal_i2c_ex.o"
+    },
+    {
+      "section": ".text.HAL_I2CEx_ConfigDigitalFilter",
+      "address": "0x8005ad8",
+      "bytes": 72,
+      "object": "build/stm32c0xx_hal_i2c_ex.o"
+    },
+    {
+      "section": ".text.UART_SetConfig",
+      "address": "0x8005b20",
+      "bytes": 388,
+      "object": "build/stm32c0xx_hal_uart.o"
+    },
+    {
+      "section": ".text.UART_AdvFeatureConfig",
+      "address": "0x8005ca4",
+      "bytes": 208,
+      "object": "build/stm32c0xx_hal_uart.o"
+    },
+    {
+      "section": ".text.UART_WaitOnFlagUntilTimeout",
+      "address": "0x8005d74",
+      "bytes": 204,
+      "object": "build/stm32c0xx_hal_uart.o"
+    },
+    {
+      "section": ".text.HAL_UART_Transmit",
+      "address": "0x8005e40",
+      "bytes": 228,
+      "object": "build/stm32c0xx_hal_uart.o"
+    },
+    {
+      "section": ".text.UART_CheckIdleState",
+      "address": "0x8005f24",
+      "bytes": 108,
+      "object": "build/stm32c0xx_hal_uart.o"
+    },
+    {
+      "section": ".text.HAL_UART_Init",
+      "address": "0x8005f90",
+      "bytes": 104,
+      "object": "build/stm32c0xx_hal_uart.o"
+    },
+    {
+      "section": ".text.SystemInit",
+      "address": "0x8005ff8",
+      "bytes": 16,
+      "object": "build/system_stm32c0xx.o"
+    },
+    {
+      "section": ".text.Reset_Handler",
+      "address": "0x8006008",
+      "bytes": 80,
+      "object": "build/startup_stm32c031xx.o"
+    },
+    {
+      "section": ".text.Default_Handler",
+      "address": "0x8006058",
+      "bytes": 2,
+      "object": "build/startup_stm32c031xx.o"
+    },
+    {
+      "section": ".init",
+      "address": "0x800605c",
+      "bytes": 4,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/crti.o"
+    },
+    {
+      "section": ".init",
+      "address": "0x8006060",
+      "bytes": 8,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/crtn.o"
+    },
+    {
+      "section": ".fini",
+      "address": "0x8006068",
+      "bytes": 4,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/crti.o"
+    },
+    {
+      "section": ".fini",
+      "address": "0x800606c",
+      "bytes": 8,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/crtn.o"
+    },
+    {
+      "section": ".ARM.exidx",
+      "address": "0x8006be0",
+      "bytes": 8,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivmoddi4.o)"
+    },
+    {
+      "section": ".init_array",
+      "address": "0x8006be8",
+      "bytes": 4,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/crtbegin.o"
+    },
+    {
+      "section": ".fini_array",
+      "address": "0x8006bec",
+      "bytes": 4,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/crtbegin.o"
+    },
+    {
+      "section": ".data",
+      "address": "0x20000000",
+      "bytes": 12,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-findfp.o)"
+    },
+    {
+      "section": ".data",
+      "address": "0x2000000c",
+      "bytes": 80,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-impure.o)"
+    },
+    {
+      "section": ".data.uwTickFreq",
+      "address": "0x2000005c",
+      "bytes": 4,
+      "object": "build/stm32c0xx_hal.o"
+    },
+    {
+      "section": ".data.uwTickPrio",
+      "address": "0x20000060",
+      "bytes": 4,
+      "object": "build/stm32c0xx_hal.o"
+    },
+    {
+      "section": ".data.SystemCoreClock",
+      "address": "0x20000064",
+      "bytes": 4,
+      "object": "build/system_stm32c0xx.o"
+    },
+    {
+      "section": ".RamFunc",
+      "address": "0x20000068",
+      "bytes": 56,
+      "object": "build/stm32c0xx_hal_flash.o"
+    },
+    {
+      "section": ".bss",
+      "address": "0x200000a0",
+      "bytes": 28,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/crtbegin.o"
+    },
+    {
+      "section": ".bss",
+      "address": "0x200000bc",
+      "bytes": 316,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-findfp.o)"
+    },
+    {
+      "section": ".bss",
+      "address": "0x200001f8",
+      "bytes": 8,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mallocr.o)"
+    },
+    {
+      "section": ".bss",
+      "address": "0x20000200",
+      "bytes": 40,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-mallinfor.o)"
+    },
+    {
+      "section": ".bss",
+      "address": "0x20000228",
+      "bytes": 4,
+      "object": "/usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v6-m/nofp/libc_nano.a(libc_a-reent.o)"
+    },
+    {
+      "section": ".bss.previous_clock",
+      "address": "0x20000230",
+      "bytes": 8,
+      "object": "build/instrument.o"
+    },
+    {
+      "section": ".bss.timer_epoch",
+      "address": "0x20000238",
+      "bytes": 8,
+      "object": "build/instrument.o"
+    },
+    {
+      "section": ".bss.pir_out",
+      "address": "0x20000240",
+      "bytes": 1,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".bss.pir_in",
+      "address": "0x20000241",
+      "bytes": 1,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".bss.pir_edges",
+      "address": "0x20000244",
+      "bytes": 64,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".bss.tx_errors",
+      "address": "0x20000284",
+      "bytes": 4,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".bss.tx_timeouts",
+      "address": "0x20000288",
+      "bytes": 4,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".bss.pir_dropped",
+      "address": "0x2000028c",
+      "bytes": 4,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".bss.rx_overrun",
+      "address": "0x20000290",
+      "bytes": 4,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".bss.rx_dropped",
+      "address": "0x20000294",
+      "bytes": 4,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".bss.console_stamp",
+      "address": "0x20000298",
+      "bytes": 256,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".bss.console_rx",
+      "address": "0x20000398",
+      "bytes": 64,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".bss.console_tail",
+      "address": "0x200003d8",
+      "bytes": 1,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".bss.console_head",
+      "address": "0x200003d9",
+      "bytes": 1,
+      "object": "build/board.o"
+    },
+    {
+      "section": ".bss.previous_overrun.0",
+      "address": "0x200003dc",
+      "bytes": 4,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.previously_lost.1",
+      "address": "0x200003e0",
+      "bytes": 4,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.command_overflow",
+      "address": "0x200003e4",
+      "bytes": 1,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.command_length",
+      "address": "0x200003e8",
+      "bytes": 4,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.command",
+      "address": "0x200003ec",
+      "bytes": 48,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.audit_failed",
+      "address": "0x2000041c",
+      "bytes": 4,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.audit_dropped",
+      "address": "0x20000420",
+      "bytes": 4,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.qwrite",
+      "address": "0x20000424",
+      "bytes": 4,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.qread",
+      "address": "0x20000428",
+      "bytes": 4,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.queued",
+      "address": "0x2000042c",
+      "bytes": 4,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.pending",
+      "address": "0x20000430",
+      "bytes": 128,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.audit",
+      "address": "0x200004b0",
+      "bytes": 44,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.first_mechanical",
+      "address": "0x200004dc",
+      "bytes": 1,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.telemetry",
+      "address": "0x200004dd",
+      "bytes": 1,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.measuring",
+      "address": "0x200004de",
+      "bytes": 1,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.occupied",
+      "address": "0x200004e0",
+      "bytes": 8,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.measure_generation",
+      "address": "0x200004e8",
+      "bytes": 4,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.previous_loop",
+      "address": "0x200004ec",
+      "bytes": 4,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.measured_since",
+      "address": "0x200004f0",
+      "bytes": 4,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.command_complete_latency",
+      "address": "0x200004f8",
+      "bytes": 24,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.clock_cost",
+      "address": "0x20000510",
+      "bytes": 24,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.command_latency",
+      "address": "0x20000528",
+      "bytes": 24,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.pir_latency",
+      "address": "0x20000540",
+      "bytes": 24,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.loop_interval",
+      "address": "0x20000558",
+      "bytes": 24,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.loop_execution",
+      "address": "0x20000570",
+      "bytes": 24,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.tasks",
+      "address": "0x20000588",
+      "bytes": 832,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.adc_valid",
+      "address": "0x200008c8",
+      "bytes": 1,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.mpu_ready",
+      "address": "0x200008c9",
+      "bytes": 1,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.adc_counts",
+      "address": "0x200008ca",
+      "bytes": 2,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.imu_status",
+      "address": "0x200008cc",
+      "bytes": 1,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.acceleration",
+      "address": "0x200008d0",
+      "bytes": 20,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.mpu",
+      "address": "0x200008e4",
+      "bytes": 16,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.controller",
+      "address": "0x200008f8",
+      "bytes": 1176,
+      "object": "build/runtime.o"
+    },
+    {
+      "section": ".bss.huart2",
+      "address": "0x20000d90",
+      "bytes": 144,
+      "object": "build/main.o"
+    },
+    {
+      "section": ".bss.hi2c1",
+      "address": "0x20000e20",
+      "bytes": 76,
+      "object": "build/main.o"
+    },
+    {
+      "section": ".bss.hadc1",
+      "address": "0x20000e6c",
+      "bytes": 100,
+      "object": "build/main.o"
+    },
+    {
+      "section": ".bss.__sbrk_heap_end",
+      "address": "0x20000ed0",
+      "bytes": 4,
+      "object": "build/sysmem.o"
+    },
+    {
+      "section": ".bss.uwTick",
+      "address": "0x20000ed4",
+      "bytes": 4,
+      "object": "build/stm32c0xx_hal.o"
+    },
+    {
+      "section": ".bss.pFlash",
+      "address": "0x20000ed8",
+      "bytes": 24,
+      "object": "build/stm32c0xx_hal_flash.o"
+    }
+  ],
+  "static_frames": [
+    {
+      "function": "Board/runtime.c:243:6:vendguard_poll",
+      "bytes": 208,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/audit.c:33:6:vg_audit_open",
+      "bytes": 104,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/audit.c:54:6:vg_audit_append",
+      "bytes": 88,
+      "kind": "static"
+    },
+    {
+      "function": "Board/runtime.c:109:13:status",
+      "bytes": 80,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/impact.c:10:6:impact_sample",
+      "bytes": 72,
+      "kind": "static"
+    },
+    {
+      "function": "Board/runtime.c:70:13:stats",
+      "bytes": 72,
+      "kind": "static"
+    },
+    {
+      "function": "Board/runtime.c:218:6:vendguard_start",
+      "bytes": 72,
+      "kind": "static"
+    },
+    {
+      "function": "Sensors/mpu6050.c:26:14:mpu_read",
+      "bytes": 64,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/main.c:81:5:main",
+      "bytes": 64,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/stm32c0xx_hal_msp.c:85:6:HAL_I2C_MspInit",
+      "bytes": 64,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2373:19:HAL_I2C_Mem_Write",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2510:19:HAL_I2C_Mem_Read",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2647:19:HAL_I2C_Mem_Write_IT",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2741:19:HAL_I2C_Mem_Read_IT",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2833:19:HAL_I2C_Mem_Write_DMA",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2980:19:HAL_I2C_Mem_Read_DMA",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:3123:19:HAL_I2C_IsDeviceReady",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:3352:19:HAL_I2C_Master_Seq_Transmit_DMA",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:3607:19:HAL_I2C_Master_Seq_Receive_DMA",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "Board/instrument.c:8:6:vg_clock_init",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/main.c:130:6:SystemClock_Config",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1354:19:HAL_I2C_Slave_Transmit",
+      "bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1497:19:HAL_I2C_Slave_Receive",
+      "bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1869:19:HAL_I2C_Master_Transmit_DMA",
+      "bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2016:19:HAL_I2C_Master_Receive_DMA",
+      "bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function": "Sensors/mpu6050.c:11:14:mpu_begin",
+      "bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1124:19:HAL_UART_Transmit",
+      "bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1229:19:HAL_UART_Receive",
+      "bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function": "Board/instrument.c:92:11:vg_heap_read",
+      "bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/impact.c:3:16:distance_squared",
+      "bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:785:6:HAL_RCC_MCOConfig",
+      "bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function": "Board/runtime.c:36:13:print_event",
+      "bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function": "Board/runtime.c:118:13:identify",
+      "bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc_ex.c:92:19:HAL_RCCEx_PeriphCLKConfig",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc_ex.c:434:6:HAL_RCCEx_EnableLSCO",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:593:19:HAL_DMA_PollForTransfer",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6545:26:I2C_IsErrorOccurred",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1117:19:HAL_I2C_Master_Transmit",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1236:19:HAL_I2C_Master_Receive",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1627:19:HAL_I2C_Master_Transmit_IT",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1698:19:HAL_I2C_Master_Receive_IT",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:3265:19:HAL_I2C_Master_Seq_Transmit_IT",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:3520:19:HAL_I2C_Master_Seq_Receive_IT",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:3773:19:HAL_I2C_Slave_Seq_Transmit_IT",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:3869:19:HAL_I2C_Slave_Seq_Transmit_DMA",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4146:19:HAL_I2C_Slave_Seq_Receive_DMA",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:170:6:HAL_GPIO_Init",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:298:6:HAL_GPIO_DeInit",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4310:13:UART_RxISR_8BIT_FIFOEN",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4458:13:UART_RxISR_16BIT_FIFOEN",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:105:19:HAL_ADCEx_Calibration_Start",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:425:19:HAL_UARTEx_StopModeWakeUpSourceConfig",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/audit.c:23:6:vg_audit_decode",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/event_log.c:9:6:log_event",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/controller.c:26:6:controller_acceleration",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:387:19:HAL_ADC_Init",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2200:19:HAL_ADC_ConfigChannel",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/stm32c0xx_hal_msp.c:162:6:HAL_UART_MspInit",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/stm32c0xx_hal_msp.c:225:6:HAL_ADC_MspInit",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:346:19:HAL_DMA_Start",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:393:19:HAL_DMA_Start_IT",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5315:26:I2C_RequestMemoryWrite",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5370:26:I2C_RequestMemoryRead",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2161:19:HAL_I2C_Slave_Transmit_DMA",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:2265:19:HAL_I2C_Slave_Receive_DMA",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4050:19:HAL_I2C_Slave_Seq_Receive_IT",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4380:19:HAL_I2C_Master_Abort_IT",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5419:13:I2C_ITAddrCplt.isra",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5641:13:I2C_ITMasterCplt",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4743:26:I2C_Master_ISR_IT",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5030:26:I2C_Master_ISR_DMA",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5784:13:I2C_ITSlaveCplt.constprop",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5170:26:I2C_Slave_ISR_DMA",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4889:26:I2C_Slave_ISR_IT",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/cadence.c:15:6:vg_cadence_due",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1477:19:HAL_UART_Transmit_DMA",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2326:6:HAL_UART_IRQHandler",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3506:19:UART_Start_Receive_DMA",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Board/instrument.c:26:17:clock_snapshot",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Board/instrument.c:66:13:flash_erase",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:1027:13:UARTEx_SetNbDataToProcess",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:166:19:HAL_RS485Ex_Init",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:716:19:HAL_UARTEx_ReceiveToIdle",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:139:19:HAL_FLASHEx_Erase",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:46:21:transfer.part.0",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:72:21:write_register",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:120:6:board_console_irq",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/controller.c:40:6:controller_light",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1296:19:HAL_ADC_PollForConversion",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2733:19:ADC_Enable",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1694:19:HAL_ADC_Start_DMA",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2400:19:HAL_ADC_AnalogWDGConfig",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:136:19:HAL_EXTI_SetConfigLine",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:352:19:HAL_EXTI_ClearConfigLine",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:589:19:HAL_RCC_ClockConfig",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:161:19:HAL_FLASH_Program",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:222:19:HAL_FLASH_Program_IT",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Board/runtime.c:59:13:span_print",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Board/runtime.c:42:13:event_sink",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Board/runtime.c:64:13:memory_report",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Board/runtime.c:180:13:rx_gap",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:151:19:HAL_DMA_Init",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:242:19:HAL_DMA_DeInit",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:528:19:HAL_DMA_Abort_IT",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:725:6:HAL_DMA_IRQHandler",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6399:26:I2C_WaitOnTXISFlagUntilTimeout",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6437:26:I2C_WaitOnSTOPFlagUntilTimeout",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6472:26:I2C_WaitOnRXNEFlagUntilTimeout",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6368:26:I2C_WaitOnFlagUntilTimeout",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1767:19:HAL_I2C_Slave_Transmit_IT",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:1817:19:HAL_I2C_Slave_Receive_IT",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/cadence.c:10:6:vg_cadence_init",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4154:13:UART_RxISR_8BIT",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4231:13:UART_RxISR_16BIT",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3366:19:UART_WaitOnFlagUntilTimeout",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3314:19:UART_CheckIdleState",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:548:19:HAL_MultiProcessor_Init",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Board/instrument.c:79:13:flash_program",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:605:19:HAL_UARTEx_SetTxFifoThreshold",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:654:19:HAL_UARTEx_SetRxFifoThreshold",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:270:19:HAL_FLASHEx_OBProgram",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:206:19:HAL_FLASHEx_Erase_IT",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:27:21:await_flag",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:65:21:read_register",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:103:5:board_console_putchar",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/controller.c:3:13:access_event",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/controller.c:14:6:controller_mode",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/controller.c:21:6:controller_pir",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1423:19:HAL_ADC_PollForEvent",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1893:6:HAL_ADC_IRQHandler",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:284:19:HAL_RCC_OscConfig",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:580:19:FLASH_WaitForLastOperation",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:987:13:DMA_SetConfig",
+      "bytes": 20,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:467:19:HAL_DMA_Abort",
+      "bytes": 20,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c:96:19:HAL_I2CEx_ConfigAnalogFilter",
+      "bytes": 20,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c:140:19:HAL_I2CEx_ConfigDigitalFilter",
+      "bytes": 20,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1331:19:HAL_UART_Transmit_IT",
+      "bytes": 20,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1615:19:HAL_UART_DMAPause",
+      "bytes": 20,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2940:19:HAL_HalfDuplex_EnableTransmitter",
+      "bytes": 20,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2963:19:HAL_HalfDuplex_EnableReceiver",
+      "bytes": 20,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3430:19:UART_Start_Receive_IT",
+      "bytes": 20,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/audit.c:9:10:vg_crc32",
+      "bytes": 20,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:258:19:HAL_EXTI_GetConfigLine",
+      "bytes": 20,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:524:19:HAL_I2C_Init",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:634:19:HAL_I2C_DeInit",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4347:19:HAL_I2C_DisableListen_IT",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5514:13:I2C_ITMasterSeqCplt",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5994:13:I2C_ITError",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4461:6:HAL_I2C_ER_IRQHandler",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c:208:19:HAL_I2CEx_EnableWakeUp",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c:247:19:HAL_I2CEx_DisableWakeUp",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/cadence.c:3:6:vg_span_add",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/cadence.c:36:6:vg_cadence_finish",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:236:26:HAL_InitTick",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:332:19:HAL_SetTickFreq",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:372:13:HAL_Delay",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:491:6:HAL_GPIO_EXTI_IRQHandler",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4048:13:UART_TxISR_8BIT_FIFOEN",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4088:13:UART_TxISR_16BIT_FIFOEN",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:622:19:HAL_UART_DeInit",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1684:19:HAL_UART_DMAStop",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1759:19:HAL_UART_Abort",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1862:19:HAL_UART_AbortTransmit",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1921:19:HAL_UART_AbortReceive",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3608:13:UART_DMATransmitCplt",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3751:13:UART_DMAError",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1989:19:HAL_UART_Abort_IT",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2142:19:HAL_UART_AbortTransmit_IT",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2233:19:HAL_UART_AbortReceive_IT",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3660:13:UART_DMAReceiveCplt",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3094:19:UART_SetConfig",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:305:19:HAL_UART_Init",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:378:19:HAL_HalfDuplex_Init",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:451:19:HAL_LIN_Init",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2890:19:HAL_MultiProcessor_EnableMuteMode",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2910:19:HAL_MultiProcessor_DisableMuteMode",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1421:19:HAL_UART_Receive_IT",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1569:19:HAL_UART_Receive_DMA",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:67:27:_read",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:80:27:_write",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:241:19:HAL_ADCEx_Calibration_SetValue",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma_ex.c:239:6:HAL_DMAEx_MUX_IRQHandler",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:387:19:HAL_MultiProcessorEx_AddressLength_Set",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:518:19:HAL_UARTEx_EnableFifoMode",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:559:19:HAL_UARTEx_DisableFifoMode",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:857:19:HAL_UARTEx_ReceiveToIdle_IT",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:935:19:HAL_UARTEx_ReceiveToIdle_DMA",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:86:6:board_light",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:133:6:board_console_byte",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:145:6:HAL_GPIO_EXTI_Rising_Callback",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/event_log.c:3:6:log_init",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/controller.c:8:6:controller_init",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2878:13:ADC_DMAConvCplt",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2683:19:ADC_ConversionStop",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1172:19:HAL_ADC_Start",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1550:19:HAL_ADC_Start_IT",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2820:19:ADC_Disable",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:759:19:HAL_ADC_DeInit",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1242:19:HAL_ADC_Stop",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1644:19:HAL_ADC_Stop_IT",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1792:19:HAL_ADC_Stop_DMA",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:495:6:HAL_EXTI_IRQHandler",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:196:19:HAL_RCC_DeInit",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:279:6:HAL_FLASH_IRQHandler",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Board/runtime.c:49:13:measure_start",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:819:19:HAL_DMA_RegisterCallback",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:871:19:HAL_DMA_UnRegisterCallback",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6689:13:I2C_TransferConfig",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3566:13:UART_EndTxTransfer",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3582:13:UART_EndRxTransfer",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3987:13:UART_TxISR_8BIT.part.0",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:1649:19:HAL_UART_DMAResume",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2828:19:HAL_UART_EnableReceiverTimeout",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2859:19:HAL_UART_DisableReceiverTimeout",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3240:6:UART_AdvFeatureConfig",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Board/instrument.c:22:6:TIM3_IRQHandler",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Board/instrument.c:90:10:vg_internal_flash",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma_ex.c:94:19:HAL_DMAEx_ConfigMuxSync",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:373:6:HAL_FLASHEx_OBGetConfig",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:82:16:board_bus",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:137:6:board_console_timed",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:1005:6:HAL_RCC_GetClockConfig",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:653:24:FLASH_Program_Fast",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc_ex.c:265:10:HAL_RCCEx_GetPeriphCLKFreq",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:1030:13:DMA_CalcDMAMUXChannelBaseAndMask",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6716:13:I2C_Enable_IRQ",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6787:13:I2C_Disable_IRQ",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4323:19:HAL_I2C_EnableListen_IT",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4442:6:HAL_I2C_EV_IRQHandler",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5567:13:I2C_ITSlaveSeqCplt",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6215:13:I2C_DMASlaveTransmitCplt",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6293:13:I2C_DMASlaveReceiveCplt",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:5943:13:I2C_ITListenCplt",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6106:13:I2C_TreatErrorCallback",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6321:13:I2C_DMAError",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6165:13:I2C_DMAMasterTransmitCplt",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6243:13:I2C_DMAMasterReceiveCplt",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6339:13:I2C_DMAAbort",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c:308:6:HAL_I2CEx_EnableFastModePlus",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c_ex.c:331:6:HAL_I2CEx_DisableFastModePlus",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:176:19:HAL_DeInit",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:139:19:HAL_Init",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/stm32c0xx_it.c:126:6:SysTick_Handler",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/stm32c0xx_it.c:147:6:EXTI4_15_IRQHandler",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/stm32c0xx_it.c:160:6:USART2_IRQHandler",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:459:19:HAL_GPIO_LockPin",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3987:13:UART_TxISR_8BIT",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:4016:13:UART_TxISR_16BIT",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3642:13:UART_DMATxHalfCplt",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3791:13:UART_DMAAbortOnError",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3869:13:UART_DMARxAbortCallback",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3814:13:UART_DMATxAbortCallback",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3921:13:UART_DMATxOnlyAbortCallback",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3954:13:UART_DMARxOnlyAbortCallback",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3717:13:UART_DMARxHalfCplt",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2987:19:HAL_LIN_SendBreak",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:53:5:_kill",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:61:6:_exit",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:128:5:_wait",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:135:5:_unlink",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:155:5:_link",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:163:5:_fork",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:169:5:_execve",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Board/instrument.c:60:13:flash_read",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Board/instrument.c:44:10:vg_now",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Board/instrument.c:45:10:vg_millis",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/main.c:70:5:__io_putchar",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma_ex.c:144:19:HAL_DMAEx_ConfigMuxRequestGenerator",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:480:19:HAL_UARTEx_EnableStopMode",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:499:19:HAL_UARTEx_DisableStopMode",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/impact.c:9:6:impact_reset",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:132:6:HAL_NVIC_SetPriority",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:309:6:HAL_SYSTICK_IRQHandler",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:368:6:HAL_MPU_ConfigRegion",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/sysmem.c:53:7:_sbrk",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:96:6:board_customer",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:97:6:board_console_start",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:152:6:board_customer_event",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:165:6:board_heartbeat",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Inc/stm32c0xx_ll_adc.h:3670:22:LL_ADC_SetAnalogWDMonitChannels",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2956:13:ADC_DMAHalfConvCplt",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2974:13:ADC_DMAError",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:549:10:HAL_EXTI_GetPending",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:593:6:HAL_EXTI_ClearPending",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:935:6:HAL_RCC_GetOscConfig",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:1075:6:HAL_RCC_NMI_IRQHandler",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/stm32c0xx_hal_msp.c:63:6:HAL_MspInit",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/stm32c0xx_hal_msp.c:131:6:HAL_I2C_MspDeInit",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/stm32c0xx_hal_msp.c:198:6:HAL_UART_MspDeInit",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:115:19:HAL_PWREx_EnableGPIOPullUp",
+      "bytes": 4,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:171:19:HAL_PWREx_DisableGPIOPullUp",
+      "bytes": 4,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:228:19:HAL_PWREx_EnableGPIOPullDown",
+      "bytes": 4,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:284:19:HAL_PWREx_DisableGPIOPullDown",
+      "bytes": 4,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc_ex.c:227:6:HAL_RCCEx_GetPeriphCLKConfig",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc_ex.c:459:6:HAL_RCCEx_DisableLSCO",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:949:22:HAL_DMA_GetState",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma.c:961:10:HAL_DMA_GetError",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6144:13:I2C_Flush_TXDR",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:6850:13:I2C_ConvertOtherXferOptions",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:680:13:HAL_I2C_MspInit",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:696:13:HAL_I2C_MspDeInit",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4513:13:HAL_I2C_MasterTxCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4529:13:HAL_I2C_MasterRxCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4544:13:HAL_I2C_SlaveTxCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4560:13:HAL_I2C_SlaveRxCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4578:13:HAL_I2C_AddrCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4596:13:HAL_I2C_ListenCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4612:13:HAL_I2C_MemTxCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4628:13:HAL_I2C_MemRxCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4644:13:HAL_I2C_ErrorCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4660:13:HAL_I2C_AbortCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4695:22:HAL_I2C_GetState",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4707:21:HAL_I2C_GetMode",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_i2c.c:4718:10:HAL_I2C_GetError",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:202:13:HAL_MspInit",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:213:13:HAL_MspDeInit",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:303:13:HAL_IncTick",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:314:17:HAL_GetTick",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:323:10:HAL_GetTickPrio",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:356:10:HAL_GetTickFreq",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:398:13:HAL_SuspendTick",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:414:13:HAL_ResumeTick",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:424:10:HAL_GetHalVersion",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:433:10:HAL_GetREVID",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:442:10:HAL_GetDEVID",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:451:10:HAL_GetUIDw0",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:460:10:HAL_GetUIDw1",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:469:10:HAL_GetUIDw2",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:497:6:HAL_DBGMCU_EnableDBGStopMode",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:506:6:HAL_DBGMCU_DisableDBGStopMode",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:515:6:HAL_DBGMCU_EnableDBGStandbyMode",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:524:6:HAL_DBGMCU_DisableDBGStandbyMode",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:552:6:HAL_SYSCFG_EnableIOAnalogSwitchBooster",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:561:6:HAL_SYSCFG_DisableIOAnalogSwitchBooster",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:574:6:HAL_SYSCFG_EnableRemap",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:589:6:HAL_SYSCFG_DisableRemap",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:602:6:HAL_SYSCFG_SetPinBinding",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal.c:613:10:HAL_SYSCFG_GetPinBinding",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/stm32c0xx_it.c:70:6:NMI_Handler",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/stm32c0xx_it.c:85:6:HardFault_Handler",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/stm32c0xx_it.c:100:6:SVC_Handler",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/stm32c0xx_it.c:113:6:PendSV_Handler",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:378:15:HAL_GPIO_ReadPin",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:412:6:HAL_GPIO_WritePin",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:434:6:HAL_GPIO_TogglePin",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:512:13:HAL_GPIO_EXTI_Rising_Callback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_gpio.c:527:13:HAL_GPIO_EXTI_Falling_Callback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Sensors/mpu6050.c:41:13:mpu_result_name",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:668:13:HAL_UART_MspInit",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:683:13:HAL_UART_MspDeInit",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2646:13:HAL_UART_TxCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2661:13:HAL_UART_TxHalfCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2676:13:HAL_UART_RxCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2691:13:HAL_UART_RxHalfCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2706:13:HAL_UART_ErrorCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2721:13:HAL_UART_AbortCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2736:13:HAL_UART_AbortTransmitCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2751:13:HAL_UART_AbortReceiveCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2768:13:HAL_UARTEx_RxEventCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2816:6:HAL_UART_ReceiverTimeout_Config",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:2930:6:HAL_MultiProcessor_EnterMuteMode",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3032:23:HAL_UART_GetState",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart.c:3048:10:HAL_UART_GetError",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:44:6:initialise_monitor_handles",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:48:5:_getpid",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:92:5:_close",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:99:5:_fstat",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:106:5:_isatty",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:112:5:_lseek",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:120:5:_open",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:142:5:_times",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/syscalls.c:148:5:_stat",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Board/instrument.c:46:6:vg_probe",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Board/instrument.c:48:6:vg_stack_paint",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Board/instrument.c:54:10:vg_stack_used",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/main.c:337:6:Error_Handler",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:225:10:HAL_ADCEx_Calibration_GetValue",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:287:13:HAL_ADCEx_LevelOutOfWindow2Callback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:302:13:HAL_ADCEx_LevelOutOfWindow3Callback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:318:13:HAL_ADCEx_EndOfSamplingCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:333:13:HAL_ADCEx_ChannelConfigReadyCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc_ex.c:356:19:HAL_ADCEx_DisableVoltageRegulator",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma_ex.c:183:19:HAL_DMAEx_EnableMuxRequestGenerator",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_dma_ex.c:211:19:HAL_DMAEx_DisableMuxRequestGenerator",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:272:13:HAL_UARTEx_WakeupCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:287:13:HAL_UARTEx_RxFifoFullCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_uart_ex.c:302:13:HAL_UARTEx_TxFifoEmptyCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:401:6:HAL_FLASHEx_EnableDebugger",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:412:6:HAL_FLASHEx_DisableDebugger",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:423:10:HAL_FLASHEx_FlashEmptyCheck",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:437:6:HAL_FLASHEx_ForceFlashEmpty",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:456:6:HAL_FLASHEx_EnableSecMemProtection",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:491:6:FLASH_PageErase",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash_ex.c:509:6:FLASH_FlushCaches",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:149:6:HAL_NVIC_EnableIRQ",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:166:6:HAL_NVIC_DisableIRQ",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:179:6:HAL_NVIC_SystemReset",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:192:10:HAL_SYSTICK_Config",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:224:10:HAL_NVIC_GetPriority",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:238:6:HAL_NVIC_SetPendingIRQ",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:257:10:HAL_NVIC_GetPendingIRQ",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:274:6:HAL_NVIC_ClearPendingIRQ",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:291:6:HAL_SYSTICK_CLKSourceConfig",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:318:13:HAL_SYSTICK_Callback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:337:6:HAL_MPU_Enable",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_cortex.c:352:6:HAL_MPU_Disable",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:118:6:board_tx_stats",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:157:6:board_rx_stats",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Board/board.c:159:6:board_console_discard",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/audit.c:5:17:word",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/audit.c:7:13:put",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/event_log.c:22:16:log_at",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/event_log.c:28:13:event_name",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/event_log.c:34:13:category_name",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Logic/event_log.c:39:13:source_name",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:73:6:HAL_PWR_DeInit",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:205:6:HAL_PWR_EnableWakeUpPin",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:226:6:HAL_PWR_DisableWakeUpPin",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:251:6:HAL_PWR_EnterSLEEPMode",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:300:6:HAL_PWR_EnterSTOPMode",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:344:6:HAL_PWR_EnterSTANDBYMode",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:371:6:HAL_PWR_EnableSleepOnExit",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:385:6:HAL_PWR_DisableSleepOnExit",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:399:6:HAL_PWR_EnableSEVOnPend",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr.c:412:6:HAL_PWR_DisableSEVOnPend",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:80:6:HAL_PWREx_EnableInternalWakeUpLine",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:90:6:HAL_PWREx_DisableInternalWakeUpLine",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:332:6:HAL_PWREx_EnablePullUpPullDownConfig",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:343:6:HAL_PWREx_DisablePullUpPullDownConfig",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:357:6:HAL_PWREx_EnableFlashPowerDown",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:373:6:HAL_PWREx_DisableFlashPowerDown",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:398:6:HAL_PWREx_EnterSHUTDOWNMode",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:442:6:HAL_PWREx_BKUPWrite",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_pwr_ex.c:463:10:HAL_PWREx_BKUPRead",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Inc/stm32c0xx_ll_adc.h:4430:26:LL_ADC_REG_IsConversionOngoing",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:888:13:HAL_ADC_MspInit",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:905:13:HAL_ADC_MspDeInit",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:1876:10:HAL_ADC_GetValue",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2102:13:HAL_ADC_ConvCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2117:13:HAL_ADC_ConvHalfCpltCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2132:13:HAL_ADC_LevelOutOfWindowCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2154:13:HAL_ADC_ErrorCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2642:10:HAL_ADC_GetState",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_adc.c:2656:10:HAL_ADC_GetError",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:418:19:HAL_EXTI_RegisterCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:454:19:HAL_EXTI_GetHandle",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_exti.c:629:6:HAL_EXTI_GenerateSWI",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/system_stm32c0xx.c:136:6:SystemInit",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Core/Src/system_stm32c0xx.c:184:6:SystemCoreClockUpdate",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:867:10:HAL_RCC_GetSysClockFreq",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:911:10:HAL_RCC_GetHCLKFreq",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:922:10:HAL_RCC_GetPCLK1Freq",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:1038:6:HAL_RCC_EnableCSS",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:1054:6:HAL_RCC_EnableLSECSS",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:1065:6:HAL_RCC_DisableLSECSS",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:1101:13:HAL_RCC_CSSCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_rcc.c:1112:13:HAL_RCC_LSECSSCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:374:13:HAL_FLASH_EndOfOperationCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:392:13:HAL_FLASH_OperationErrorCallback",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:425:19:HAL_FLASH_Unlock",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:449:19:HAL_FLASH_Lock",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:469:19:HAL_FLASH_OB_Unlock",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:493:19:HAL_FLASH_OB_Lock",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:513:19:HAL_FLASH_OB_Launch",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "Drivers/STM32C0xx_HAL_Driver/Src/stm32c0xx_hal_flash.c:556:10:HAL_FLASH_GetError",
+      "bytes": 0,
+      "kind": "static"
+    }
+  ],
+  "stack_reserve": 2048,
+  "heap_linker_minimum": 512,
+  "notes": [
+    "Input sections discarded by the linker are excluded.",
+    "All final .rodata is reported once as shared constants; overlapping pre-merge string rows are not summed per object.",
+    "Alignment and linker-generated bytes are not assigned to a source module.",
+    "Initialized RAM and RamFunc also occupy a flash load image.",
+    "A single compiler frame is not a complete stack depth. Newlib static call frames are not in these .su files.",
+    "Runtime stack high-water and heap require actual MCU MEM output."
+  ]
+}

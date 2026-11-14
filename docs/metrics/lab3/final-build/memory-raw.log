@@ -1,0 +1,388 @@
+firmware/build/firmware.elf  :
+section               size        addr
+.isr_vector            192   134217728
+.text                24520   134217920
+.rodata               2904   134242440
+.ARM                     8   134245344
+.init_array              4   134245352
+.fini_array              4   134245356
+.data                  160   536870912
+.bss                  3664   536871072
+._user_heap_stack     2560   536874736
+.ARM.attributes         40           0
+.comment                38           0
+.debug_info         204012           0
+.debug_abbrev        38313           0
+.debug_loc           72788           0
+.debug_aranges        5528           0
+.debug_ranges         6768           0
+.debug_line         104910           0
+.debug_str           26706           0
+.debug_frame         13012           0
+.debug_loclists      15627           0
+.debug_rnglists        647           0
+.debug_line_str        312           0
+Total               522717
+
+
+   text	   data	    bss	    dec	    hex	filename
+    720	      0	      0	    720	    2d0	firmware/build/audit.o
+   1014	      0	    408	   1422	    58e	firmware/build/board.o
+    272	      0	      0	    272	    110	firmware/build/cadence.o
+    614	      0	      0	    614	    266	firmware/build/controller.o
+    554	      0	      0	    554	    22a	firmware/build/event_log.o
+    602	      0	      0	    602	    25a	firmware/build/impact.o
+    742	      0	     16	    758	    2f6	firmware/build/instrument.o
+    602	      0	    320	    922	    39a	firmware/build/main.o
+    350	      0	      0	    350	    15e	firmware/build/mpu6050.o
+   5427	      0	   2469	   7896	   1ed8	firmware/build/runtime.o
+    294	      0	      0	    294	    126	firmware/build/startup_stm32c031xx.o
+    548	      8	      4	    560	    230	firmware/build/stm32c0xx_hal.o
+   4186	      0	      0	   4186	   105a	firmware/build/stm32c0xx_hal_adc.o
+    420	      0	      0	    420	    1a4	firmware/build/stm32c0xx_hal_adc_ex.o
+    518	      0	      0	    518	    206	firmware/build/stm32c0xx_hal_cortex.o
+   1484	      0	      0	   1484	    5cc	firmware/build/stm32c0xx_hal_dma.o
+    290	      0	      0	    290	    122	firmware/build/stm32c0xx_hal_dma_ex.o
+    754	      0	      0	    754	    2f2	firmware/build/stm32c0xx_hal_exti.o
+    680	      0	     24	    704	    2c0	firmware/build/stm32c0xx_hal_flash.o
+    940	      0	      0	    940	    3ac	firmware/build/stm32c0xx_hal_flash_ex.o
+    736	      0	      0	    736	    2e0	firmware/build/stm32c0xx_hal_gpio.o
+  11630	      0	      0	  11630	   2d6e	firmware/build/stm32c0xx_hal_i2c.o
+    362	      0	      0	    362	    16a	firmware/build/stm32c0xx_hal_i2c_ex.o
+    464	      0	      0	    464	    1d0	firmware/build/stm32c0xx_hal_msp.o
+    264	      0	      0	    264	    108	firmware/build/stm32c0xx_hal_pwr.o
+    548	      0	      0	    548	    224	firmware/build/stm32c0xx_hal_pwr_ex.o
+   1664	      0	      0	   1664	    680	firmware/build/stm32c0xx_hal_rcc.o
+    780	      0	      0	    780	    30c	firmware/build/stm32c0xx_hal_rcc_ex.o
+   8655	      0	      0	   8655	   21cf	firmware/build/stm32c0xx_hal_uart.o
+   1338	      0	      0	   1338	    53a	firmware/build/stm32c0xx_hal_uart_ex.o
+     44	      0	      0	     44	     2c	firmware/build/stm32c0xx_it.o
+    216	      4	      4	    224	     e0	firmware/build/syscalls.o
+     64	      0	      4	     68	     44	firmware/build/sysmem.o
+    192	      4	      0	    196	     c4	firmware/build/system_stm32c0xx.o
+536873160 00000001 b adc_valid
+536871908 00000001 b command_overflow
+536871072 00000001 b completed.1
+536871897 00000001 b console_head
+536871896 00000001 b console_tail
+536872156 00000001 b first_mechanical
+536873164 00000001 b imu_status
+536872158 00000001 b measuring
+536873161 00000001 b mpu_ready
+536871489 00000001 b pir_in
+536871488 00000001 b pir_out
+536872157 00000001 b telemetry
+134242392 00000002 W ADC1_IRQHandler
+134242392 00000002 W DMA1_Channel1_IRQHandler
+134242392 00000002 W DMA1_Channel2_3_IRQHandler
+134242392 00000002 W DMAMUX1_IRQHandler
+134242392 00000002 T Default_Handler
+134242392 00000002 W EXTI0_1_IRQHandler
+134242392 00000002 W EXTI2_3_IRQHandler
+134242392 00000002 W FLASH_IRQHandler
+134240692 00000002 W HAL_GPIO_EXTI_Falling_Callback
+134237602 00000002 T HardFault_Handler
+134242392 00000002 W I2C1_IRQHandler
+134237600 00000002 T NMI_Handler
+134237606 00000002 T PendSV_Handler
+134242392 00000002 W RCC_IRQHandler
+134242392 00000002 W RTC_IRQHandler
+134242392 00000002 W SPI1_IRQHandler
+134237604 00000002 T SVC_Handler
+134242392 00000002 W TIM14_IRQHandler
+134242392 00000002 W TIM16_IRQHandler
+134242392 00000002 W TIM17_IRQHandler
+134242392 00000002 W TIM1_BRK_UP_TRG_COM_IRQHandler
+134242392 00000002 W TIM1_CC_IRQHandler
+134242392 00000002 W USART1_IRQHandler
+134242392 00000002 W WWDG_IRQHandler
+134225712 00000002 W __aeabi_idiv0
+134225712 00000002 W __aeabi_ldiv0
+134220496 00000002 T __malloc_lock
+134220500 00000002 T __malloc_unlock
+134218856 00000002 T __sfp_lock_acquire
+134218860 00000002 T __sfp_lock_release
+536873162 00000002 b adc_counts
+134245040 00000003 r CSWTCH.66
+134237596 00000004 T Error_Handler
+536871012 00000004 T SystemCoreClock
+134218312 00000004 t __fp_lock
+134218404 00000004 t __fp_unlock
+536871420 00000004 B __malloc_free_list
+536871416 00000004 B __malloc_sbrk_start
+536874704 00000004 b __sbrk_heap_end
+134222372 00000004 T __seofread
+536871100 00000004 B __stdio_exit_handler
+536870924 00000004 T _impure_ptr
+134238072 00000004 T _isatty
+134238076 00000004 T _lseek
+134222500 00000004 T _mallopt_r
+536871968 00000004 b audit_dropped
+536871964 00000004 b audit_failed
+536871912 00000004 b command_length
+536871464 00000004 B errno
+536872168 00000004 b measure_generation
+536872176 00000004 b measured_since
+536871564 00000004 b pir_dropped
+536872172 00000004 b previous_loop
+536871900 00000004 b previous_overrun.0
+536871904 00000004 b previously_lost.1
+536871976 00000004 b qread
+536871980 00000004 b queued
+536871972 00000004 b qwrite
+536871572 00000004 b rx_dropped
+536871568 00000004 b rx_overrun
+536871556 00000004 b tx_errors
+536871560 00000004 b tx_timeouts
+536874708 00000004 B uwTick
+536871004 00000004 T uwTickFreq
+536871008 00000004 T uwTickPrio
+134235592 00000006 T HAL_ADC_GetValue
+134238056 00000006 T _close
+134234804 00000008 t LL_ADC_REG_IsConversionOngoing
+134237608 00000008 T SysTick_Handler
+134237636 00000008 T USART2_IRQHandler
+134225704 00000008 T __aeabi_idivmod
+134225236 00000008 T __aeabi_uidivmod
+134236996 00000008 T __io_putchar
+536872160 00000008 b occupied
+536871472 00000008 b previous_clock
+536871480 00000008 b timer_epoch
+134228532 00000008 T vg_now
+134238062 00000010 T _fstat
+134240652 00000012 T HAL_GPIO_ReadPin
+134240664 00000012 T HAL_GPIO_WritePin
+134238272 00000012 W HAL_GetTick
+134219504 00000012 T __errno
+134222488 00000012 T __sclose
+536870912 00000012 T __sglue
+134229560 00000012 T category_name
+134229548 00000012 T event_name
+134229654 00000012 T impact_reset
+134244900 00000012 r names.1
+134229572 00000012 T source_name
+134231456 00000014 T board_heartbeat
+134240676 00000016 T HAL_GPIO_TogglePin
+134242296 00000016 T SystemInit
+134242424 00000016 t __FLASH_Program_Fast_veneer
+134230832 00000016 T board_bus
+134219536 00000016 T malloc_stats
+536873188 00000016 b mpu
+134227002 00000016 t put
+134224928 00000018 T __gnu_thumb1_case_uqi
+134224908 00000018 T _malloc_usable_size_r
+134228540 00000018 T vg_millis
+134228558 00000018 T vg_probe
+134244956 00000020 r CSWTCH.8
+134237616 00000020 T EXTI4_15_IRQHandler
+134224948 00000020 T __gnu_thumb1_case_uhi
+536873168 00000020 b acceleration
+134219516 00000020 T mallinfo
+134244880 00000020 r names.0
+134218292 00000020 T puts
+134228652 00000020 T vg_internal_flash
+134226980 00000022 t word
+134239884 00000024 T HAL_FLASH_Lock
+134238248 00000024 W HAL_IncTick
+134238224 00000024 T HAL_Init
+134238368 00000024 T HAL_NVIC_EnableIRQ
+134245044 00000024 R UARTPrescTable
+134218864 00000024 T __fp_lock_all
+134218888 00000024 T __fp_unlock_all
+134222272 00000024 T __swbuf
+134220436 00000024 T _fiprintf_r
+134220436 00000024 T _fprintf_r
+134230928 00000024 T board_customer
+134231060 00000024 T board_tx_stats
+536872208 00000024 b clock_cost
+536872184 00000024 b command_complete_latency
+536872232 00000024 b command_latency
+536872304 00000024 b loop_execution
+536872280 00000024 b loop_interval
+134219552 00000024 T mallopt
+134230452 00000024 T mpu_result_name
+536871076 00000024 b object.0
+536874712 00000024 B pFlash
+536872256 00000024 b pir_latency
+134222092 00000024 T vfiprintf
+134222092 00000024 T vfprintf
+134221240 00000026 T _iprintf_r
+134221240 00000026 T _printf_r
+134238004 00000026 W _read
+134238030 00000026 W _write
+134240108 00000028 T FLASH_PageErase
+134219576 00000028 T _mstats_r
+134218316 00000028 t stdio_exit_handler
+134227750 00000030 T vg_cadence_init
+134228672 00000030 T vg_heap_read
+134245068 00000032 R APBPrescTable
+134221424 00000032 T __sprint_r
+134231424 00000032 T board_console_discard
+134231392 00000032 T board_rx_stats
+134228856 00000032 T controller_pir
+134219604 00000032 T mstats
+134244976 00000032 r periods
+134245008 00000032 r task_names
+134227944 00000032 T vg_cadence_finish
+134239848 00000036 T HAL_FLASH_Unlock
+134218820 00000036 T __sinit
+134223364 00000036 T _close_r
+134221304 00000036 T _isatty_r
+134222296 00000036 T _sbrk_r
+134230952 00000036 T board_console_start
+134220460 00000036 T fiprintf
+134220460 00000036 T fprintf
+134221268 00000036 T iprintf
+134229512 00000036 T log_at
+134229320 00000036 T log_init
+134221268 00000036 T printf
+134228576 00000036 T vg_stack_paint
+134228752 00000038 T controller_init
+134240696 00000040 T HAL_GPIO_EXTI_IRQHandler
+134239532 00000040 T HAL_RCC_GetPCLK1Freq
+536871424 00000040 B __malloc_current_mallinfo
+134221340 00000040 t __sfputc_r
+134222332 00000040 T __sread
+134224672 00000040 T _fstat_r
+134224712 00000040 T _lseek_r
+134223576 00000040 T _read_r
+134224868 00000040 T _write_r
+134228080 00000040 t flash_read
+134231852 00000040 t memory_report
+134228612 00000040 T vg_stack_used
+134221380 00000042 T __sfputs_r
+134228488 00000044 T TIM3_IRQHandler
+536872112 00000044 b audit
+134244912 00000044 r names.2
+134230736 00000044 t write_register
+134227704 00000046 T vg_span_add
+134237644 00000048 T HAL_MspInit
+134222440 00000048 T __sseek
+134228704 00000048 t access_event
+536871916 00000048 b command
+134219368 00000050 T _fflush_r
+134230780 00000050 t read_register
+134238392 00000052 T HAL_SYSTICK_Config
+134231472 00000052 t span_print
+134227020 00000052 T vg_crc32
+536871016 00000056 t FLASH_Program_Fast
+134242312 00000056 W Reset_Handler
+134231336 00000056 T board_customer_event
+134226352 00000058 T __gnu_ldivmod_helper
+134236652 00000060 T HAL_ADC_Stop
+134226920 00000060 T __clzsi2
+134230476 00000060 t await_flag
+134218344 00000060 t cleanup_stdio
+134225788 00000062 T __aeabi_uldivmod
+134245100 00000064 R AHBPrescTable
+134222376 00000064 T __swrite
+134238080 00000064 T _sbrk
+536871832 00000064 b console_rx
+134228792 00000064 T controller_mode
+536871492 00000064 b pir_edges
+134220164 00000068 T _fwalk_sglue
+134231196 00000068 T board_console_timed
+134225716 00000070 T __aeabi_ldivmod
+134229584 00000070 t distance_squared
+134221168 00000070 T memcmp
+134231264 00000072 T HAL_GPIO_EXTI_Rising_Callback
+134240984 00000072 T HAL_I2CEx_ConfigDigitalFilter
+134239104 00000072 T HAL_RCC_GetSysClockFreq
+134218072 00000072 T __libc_init_array
+134230988 00000072 T board_console_putchar
+134231524 00000072 t print_event
+134219636 00000072 t sbrk_aligned
+134240908 00000076 T HAL_I2CEx_ConfigAnalogFilter
+134220700 00000076 T __swhatbuf_r
+536870928 00000076 T _impure_data
+134222504 00000076 T _malloc_stats_r
+536874528 00000076 B hi2c1
+134232068 00000076 t rx_gap
+134238144 00000080 W HAL_InitTick
+134230848 00000080 T board_light
+134237004 00000082 T SystemClock_Config
+134238284 00000084 T HAL_NVIC_SetPriority
+134219420 00000084 T fflush
+134236184 00000088 T ADC_ConversionStop
+134237916 00000088 T HAL_ADC_MspInit
+134225852 00000090 T __aeabi_lmul
+134225852 00000090 T __muldi3
+134236448 00000092 T HAL_ADC_Start
+134237824 00000092 T HAL_UART_MspInit
+134231596 00000092 t event_sink
+134239908 00000096 T FLASH_WaitForLastOperation
+134228888 00000096 T controller_acceleration
+134228228 00000100 t flash_erase
+536874604 00000100 B hadc1
+134240004 00000104 T HAL_FLASH_Program
+134242192 00000104 T HAL_UART_Init
+134227976 00000104 t clock_snapshot
+134242084 00000108 T UART_CheckIdleState
+134228120 00000108 t flash_program
+134232516 00000108 t identify
+134236540 00000112 T ADC_Disable
+134231084 00000112 T board_console_irq
+134221052 00000116 T _mallinfo_r
+134224752 00000116 T memchr
+134223616 00000118 T _realloc_r
+134230188 00000128 T mpu_begin
+536871984 00000128 b pending
+134237692 00000132 T HAL_I2C_MspInit
+134220776 00000132 T strcmp
+134230316 00000136 T mpu_read
+134220912 00000140 T memcpy
+134240136 00000144 T HAL_FLASHEx_Erase
+536874384 00000144 B huart2
+134218144 00000148 T _puts_r
+134222116 00000156 T __swbuf_r
+134229356 00000156 T log_event
+134218660 00000160 T __sfp
+134228328 00000160 T vg_clock_init
+134231688 00000164 t status
+134227780 00000164 T vg_cadence_due
+134218912 00000166 T memset
+134240736 00000172 T HAL_I2C_Init
+134223400 00000174 T memmove
+134236272 00000176 T ADC_Enable
+134231892 00000176 t measure_start
+134227072 00000176 T vg_audit_decode
+134219980 00000184 T _free_r
+134235400 00000192 T HAL_ADC_PollForConversion
+134220504 00000196 T __smakebuf_r
+134230536 00000200 t transfer.part.0
+134241652 00000204 T UART_WaitOnFlagUntilTimeout
+134220232 00000204 T __swsetup_r
+134241444 00000208 T UART_AdvFeatureConfig
+134227248 00000214 T vg_audit_open
+134241856 00000228 T HAL_UART_Transmit
+134227464 00000240 T vg_audit_append
+134218408 00000252 t global_stdio_init.part.0
+536871576 00000256 b console_stamp
+134224968 00000266 T __udivsi3
+134219708 00000272 T _malloc_r
+134239572 00000276 T HAL_RCCEx_PeriphCLKConfig
+134236712 00000284 T HAL_ADCEx_Calibration_Start
+134219080 00000288 T __sflush_r
+134232624 00000296 T vendguard_start
+536871104 00000312 B __sf
+134223736 00000328 T _printf_common
+134228984 00000336 T controller_light
+134239176 00000356 T HAL_RCC_ClockConfig
+134240280 00000372 T HAL_GPIO_Init
+134232144 00000372 t stats
+134241056 00000388 T UART_SetConfig
+134225944 00000408 T __udivmoddi4
+134225244 00000460 T __divsi3
+134226436 00000482 T __divdi3
+134237088 00000508 T main
+134229668 00000520 T impact_sample
+134235600 00000584 T HAL_ADC_ConfigChannel
+134234812 00000588 T HAL_ADC_Init
+134224064 00000608 T _printf_i
+134221456 00000636 T _vfiprintf_r
+134221456 00000636 T _vfprintf_r
+134238444 00000660 T HAL_RCC_OscConfig
+134222580 00000784 T __sfvwrite_r
+536872328 00000832 b tasks
+536873208 00001176 b controller
+134232920 00001882 T vendguard_poll

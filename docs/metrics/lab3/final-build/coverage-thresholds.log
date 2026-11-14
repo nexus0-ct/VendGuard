@@ -1,0 +1,4 @@
+PASS: controller.c: lines=100.00% branch outcomes=97.92%
+PASS: event_log.c: lines=100.00% branch outcomes=100.00%
+PASS: impact.c: lines=100.00% branch outcomes=95.24%
+PASS: mpu6050.c: lines=100.00% branch outcomes=100.00%

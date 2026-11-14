@@ -1,0 +1,356 @@
+{
+  "build": "vg3-eed2dae477f4fd8f",
+  "resets": 30,
+  "first_clock_us": {
+    "LDR_ADC": {
+      "min": 42130,
+      "avg": 42130,
+      "max": 42130
+    },
+    "PIR": {
+      "min": 49257,
+      "avg": 49257,
+      "max": 49257
+    },
+    "MPU6050": {
+      "min": 88260,
+      "avg": 88260,
+      "max": 88260
+    }
+  },
+  "before_uart_heap_all_zero": true,
+  "trials": [
+    {
+      "index": 1,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "cc21c0b6563260877811c325d29bf402e1fe2234384bcc893989e493a8b5c3f9",
+      "decoded_sha256": "289fab3ad7370ca5c79d051efca1a7e65b584a188e712ab30d1a7687e5a1b7ef"
+    },
+    {
+      "index": 2,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "0ea11d5be2f7c76eb51ad029d27286c992f412a054b18cb739efe8f8ca93ca27",
+      "decoded_sha256": "4b9fc3818b559f3967a432c562067303de50d46588e89e1bd0f019fbd77db0dc"
+    },
+    {
+      "index": 3,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "ce87e3410c23acf8f1bef1ee3756856f58fe6a41e85dbd106e34a6c55bc0a2f2",
+      "decoded_sha256": "e1b741c87aa61d4af15559923d13060d7504ed469b96454f9ecc40b51d4e0d85"
+    },
+    {
+      "index": 4,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "8a5c02ee0612d63bff22142262b96c5850079778ace7a147a45416abae91eda1",
+      "decoded_sha256": "e22321bb5ca418a034330dddce07a974522e848b68500892da0b669ced3eadc1"
+    },
+    {
+      "index": 5,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "8ec72804436afb2b707602ef37769b8713184edee21c5a85100d567a6ee17957",
+      "decoded_sha256": "0d5c63c0420144358844007edc44f5337b30c0e22843f24fbb7254ecbf0631c6"
+    },
+    {
+      "index": 6,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "c196cd626200cc125f1f34111c701917f67219ba64aa8f4c9d6402accf5034f7",
+      "decoded_sha256": "ab016da321d701453c7d70be208c7583f17322effe7a1f1328d78f0e8629db3a"
+    },
+    {
+      "index": 7,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "e78858fa8690c848c39f40e95b3aaf5e14f5e91ab82788cc84bc41b65150513f",
+      "decoded_sha256": "9cc70fc3ed54aa5d73ce14c829a9e549d99991b48178adae8efd8679c5c1f998"
+    },
+    {
+      "index": 8,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "bcd3bea6f76b1e23b00375f9d1ae6cb6310bb66e315e40897cd2a05b1b6bda06",
+      "decoded_sha256": "9852c9cce5a5d7eb3bf5074efcccebcb27576462bbe297a693245446ec66876a"
+    },
+    {
+      "index": 9,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "25feb2f45964bf41b21598ba20dc7375a5a3ca13394572a7c02ac73eddd53614",
+      "decoded_sha256": "b85270233689bad7cbbb0f785dc15247980d912790b433daa3e80a122e55753a"
+    },
+    {
+      "index": 10,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "dba448fbc7b354b44fba69419555d2bfdd8f923e6d3cfc07c3aa0b2c8c2b83bb",
+      "decoded_sha256": "4ef3cf2e57a8bc2b027f6c63f322a6b153dda80c435db6052acf62d5c332d691"
+    },
+    {
+      "index": 11,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "997b4559edaefe46fc83ed3e82182002bd6356db17a0e89db65905642b5fa275",
+      "decoded_sha256": "90da6f5e694634116934107432282f2a03ac980265dbdfd64d4fd1477dd7e0a1"
+    },
+    {
+      "index": 12,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "adf12243d3aeeef1bd2e57c5bf21da7c62867fb6ac5e302fd2721b75db6df390",
+      "decoded_sha256": "2eb1169fbf761c4f3b9937ac7dbf1794a61397b3a0e39f8cb4a43f6b5b3c9109"
+    },
+    {
+      "index": 13,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "dd9cb13d9dd50ed4ff7f878e4608681a67cc5222d4aa16bafb4331f8dce89db7",
+      "decoded_sha256": "599009df48727703c04398ed14551de61f03ed0d9fe7b1cd10d0a0d2a21cd643"
+    },
+    {
+      "index": 14,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "03a97b200e9f5e5db6fc010b692344a7b6fa0e7a6679fdb48058b4c568dc09ea",
+      "decoded_sha256": "a6f1cf431064d1f49770c842bdeaed2f2da6658f2772b27ac7e7c53add59a26e"
+    },
+    {
+      "index": 15,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "fcc7f8e006af6e2ddae63441ab4c0e2adcca51ef60761c50b49be4bdf02b53b3",
+      "decoded_sha256": "5791772af916f8c1ce3fe6a1c0b3238ad39412ac6ab49a258a6f00960b55a3da"
+    },
+    {
+      "index": 16,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "982eaa9e08d14ad81e605156209c9053620a37cb4a2d52fe8ac8242af0409db2",
+      "decoded_sha256": "3aee9a3297a4e81d3b1e599a84e144b1f6679a7c38b0ac87dc325d618bf7502f"
+    },
+    {
+      "index": 17,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "276a983540b9083799c779d0e9d491f3136f00b6fabada9318efd6f62452d18d",
+      "decoded_sha256": "ae3a402784fdf2b7ef1142b4ca3348894ca22cfeb188e5b801c4bfae953d8acb"
+    },
+    {
+      "index": 18,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "accb812efd010bdabfe7c77a2a8ccc1e079716574d5605cac2f1d8fe9ffaa4c8",
+      "decoded_sha256": "fac9e8683e962a8fc1072a1cdbc1408259ae6a63ab7f1827155b7c8d23942802"
+    },
+    {
+      "index": 19,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "4c4dc399768a3ce3fa78bfca22cfdb8d3400f8dd636ce21cf813045bc04502e1",
+      "decoded_sha256": "385969aead54a7c3758214ebbae6f8e0d5f2422a07f56bfe13e4a45c87993f29"
+    },
+    {
+      "index": 20,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "4c7b85cf368bd32d50ce47e716de097b48ed1d78c8e97cdc20fd3f77fde36a7e",
+      "decoded_sha256": "506481cbad39e9c7f0333ba9180a075462743e7fa6e91a3abfa0174d772d6905"
+    },
+    {
+      "index": 21,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "e50b7df767ab262ec921657e35c29182c25dcc64686fcc742cc739da5fa03d8d",
+      "decoded_sha256": "8bb5729a7bb733e3e8df3042955e73aced28e96921f497952472d97c7b636d0a"
+    },
+    {
+      "index": 22,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "c71eac126701142cfe7e577fd0881e9c0a36c98d31d185448eec9a1bac1801e5",
+      "decoded_sha256": "8d5e03848063d75580e074c0f46028fd5db8ecbdbc71d4ad422a42ca260b12ed"
+    },
+    {
+      "index": 23,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "8173d3d90e29d40340ad232e212b049c82de0fe2d8e293a11c3513abd04b223a",
+      "decoded_sha256": "bc265ec6d7ff9b23aa10f41b3c91e4e16e0fa2d9870083bf64b2beb8ffc9e2a3"
+    },
+    {
+      "index": 24,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "6f9291dfd18d6c19be0d73b0dd600df05593eb84d6636003b9488779a2bff2bf",
+      "decoded_sha256": "5926d490effaad04c4e9b7c1f749864eb28104a8df25ea2cae56ca90aab97099"
+    },
+    {
+      "index": 25,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "41ba72ba9419895673a29928be8a52e9e4032284f1a6b9257ac1633ef0df6b18",
+      "decoded_sha256": "9a95e5124bb93a62d45b87180d92cb781485a012bd6ebe7d78f954c5eba00251"
+    },
+    {
+      "index": 26,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "cdee9c7316632c9bf6992a8b0a6e2b409244cc446b495c2b0bc17d66e5598cec",
+      "decoded_sha256": "597c6c2cd19202bc7a264f0949bea4457ef1575118f7362127fb886ad388b600"
+    },
+    {
+      "index": 27,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "7fdc1903275b6f74b50fd42f05a6dff2b3657b3480c1fe6bf0e05ba262b51bc6",
+      "decoded_sha256": "e1f0662434b539b994dd464776c18410cafef71339147c1dfa585a8cf8d5b293"
+    },
+    {
+      "index": 28,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "f4d1ffe8c0ce70bee93d1e8ac1197fffabe73658262b795d0e29a0c2d9718c9f",
+      "decoded_sha256": "f4e2c1b3e75694ca117daec81a57323ec71e9e5c4e98a316ecd865a930469218"
+    },
+    {
+      "index": 29,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "5459f6ba05dbdad348ff102e6edf3b1c430481f8365d95f484ab52c79b1b50ca",
+      "decoded_sha256": "952fa28ee18bbfffe3e9a6097339577dd7d60138354727d5ced81382e6174b86"
+    },
+    {
+      "index": 30,
+      "first_clock_us": {
+        "LDR_ADC": 42130,
+        "PIR": 49257,
+        "MPU6050": 88260
+      },
+      "before_uart_heap_zero": true,
+      "source_vcd_sha256": "f3619d68c60bad960cfd1ad5e72e3b9e2cfb33ac8296bb6f17c1deafc6c09f21",
+      "decoded_sha256": "50ec548886039f4f181c07959062b225ec4b5479ecb0e92365ea225b7982af18"
+    }
+  ],
+  "method": "Actual UART decoded from30 independently native-started VCDs. Late/incomplete direct RFC2217 captures remain negative artifacts and are not substituted as successful direct captures.",
+  "limit": "Timer-relative first sample/check markers in Wokwi, not physical power-on timing. PIR marker is an initial digital check, not a motion response. Deterministic simulator initial conditions."
+}
