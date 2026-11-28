@@ -24,8 +24,17 @@ void vg_trace_out(void *);
 #define configUSE_RECURSIVE_MUTEXES 0
 #define configUSE_COUNTING_SEMAPHORES 0
 #define configUSE_TASK_NOTIFICATIONS 1
+#ifdef VG_QP
+void vend_queue_receive(void const *,unsigned);
+#define traceQUEUE_RECEIVE(q) vend_queue_receive((q),(unsigned)(q)->uxMessagesWaiting)
+#define configSUPPORT_STATIC_ALLOCATION 1
+#define configSUPPORT_DYNAMIC_ALLOCATION 0
+#define configUSE_TICK_HOOK 1
+#else
+#define configUSE_TICK_HOOK 0
 #define configSUPPORT_STATIC_ALLOCATION 0
 #define configSUPPORT_DYNAMIC_ALLOCATION 1
+#endif
 #ifndef VG_HEAP_BYTES
 #define VG_HEAP_BYTES 5120
 #endif
@@ -35,8 +44,11 @@ void vg_trace_out(void *);
 #define VG_STACK_CHECK 2
 #endif
 #define configCHECK_FOR_STACK_OVERFLOW VG_STACK_CHECK
+#ifdef VG_QP
+#define configUSE_IDLE_HOOK 1
+#else
 #define configUSE_IDLE_HOOK 0
-#define configUSE_TICK_HOOK 0
+#endif
 #define configUSE_TIMERS 0
 #define configUSE_TRACE_FACILITY 1
 #define configGENERATE_RUN_TIME_STATS 1

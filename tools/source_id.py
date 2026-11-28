@@ -10,4 +10,4 @@ files += [root / 'diagram.json', root / 'wokwi.toml']
 h = hashlib.sha256()
 for p in sorted(files):
     h.update(str(p.relative_to(root)).encode() + b'\0' + p.read_bytes())
-print(('vg4-' if (root/'firmware/Board/runtime_rtos.c').exists() else 'vg3-') + h.hexdigest()[:16])
+print(('vg5-' if (root/'firmware/Vend').is_dir() else 'vg4-' if (root/'firmware/Board/runtime_rtos.c').exists() else 'vg3-') + h.hexdigest()[:16])

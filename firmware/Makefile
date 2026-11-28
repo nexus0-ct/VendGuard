@@ -149,6 +149,14 @@ CFLAGS += -flto
 LDFLAGS += -flto
 endif
 
+ifeq ($(QP),1)
+QPC = Middlewares/QPC
+C_SOURCES := $(filter-out Board/runtime_rtos.c Middlewares/FreeRTOS/portable/MemMang/heap_4.c,$(C_SOURCES))
+C_SOURCES += $(wildcard Vend/*.c) $(addprefix $(QPC)/src/qf/,qep_hsm.c qf_act.c qf_qact.c qf_dyn.c qf_mem.c qf_time.c) $(QPC)/ports/freertos/qf_port.c
+C_INCLUDES := -IVend -I$(QPC)/include -I$(QPC)/ports/freertos $(C_INCLUDES)
+C_DEFS += -DVG_QP=1
+endif
+
 # compile gcc flags
 ASFLAGS = $(MCU) $(AS_DEFS) $(AS_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
 

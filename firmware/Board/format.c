@@ -2,6 +2,10 @@
  * s,c,p,u,d,x with optional 0/width and l. No floating-point conversion exists
  * in the command/log contract. All normal output belongs to console_task. */
 #include "board.h"
+#ifdef VG_QP
+int vend_putchar(int);
+#define board_console_putchar vend_putchar
+#endif
 #include <stdarg.h>
 #include <stdint.h>
 #include <stddef.h>

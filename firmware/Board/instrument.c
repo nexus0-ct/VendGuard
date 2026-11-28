@@ -128,6 +128,11 @@ vg_heap_t vg_heap_read(void)
 #ifdef VG_HAL_TIM14
 void TIM14_IRQHandler(void)
 {
-  if(TIM14->SR&TIM_SR_UIF){TIM14->SR=0;HAL_IncTick();}
+  if(TIM14->SR&TIM_SR_UIF){
+    TIM14->SR=0;HAL_IncTick();
+#ifdef VG_QP
+    extern void vend_tx_request(void);vend_tx_request();
+#endif
+  }
 }
 #endif

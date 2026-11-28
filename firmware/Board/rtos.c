@@ -2,6 +2,12 @@
 #include "task.h"
 #include "queue.h"
 #include "rtos.h"
+#ifdef VG_QP
+#define xPortGetFreeHeapSize() 0U
+#define xPortGetMinimumEverFreeHeapSize() 0U
+#undef configTOTAL_HEAP_SIZE
+#define configTOTAL_HEAP_SIZE 0U
+#endif
 #include "instrument.h"
 #include "cadence.h"
 #include "main.h"

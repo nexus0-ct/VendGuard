@@ -51,6 +51,13 @@ bool vg_audit_open(vg_audit_t *a, vg_nvm_t io)
   a->available = true;
   return true;
 }
+void vg_audit_encode(uint8_t b[VG_AUDIT_RECORD], const vg_audit_t *a, const event_t *e)
+{
+  put(b,VG_AUDIT_MAGIC); put(b+4,a->serial+1); put(b+8,a->boot);
+  put(b+12,e->ms); put(b+16,(uint32_t)e->value);
+  b[20] = (uint8_t)e->kind; b[21] = (uint8_t)e->category; b[22] = (uint8_t)e->source; b[23] = 1;
+  put(b+24,vg_crc32(b,24)); put(b+28,VG_AUDIT_COMMIT);
+}
 bool vg_audit_append(vg_audit_t *a, const event_t *e)
 {
   if (!a->available) return false;
@@ -61,10 +68,7 @@ bool vg_audit_append(vg_audit_t *a, const event_t *e)
     a->page = target; a->slot = 0;
   }
   uint8_t b[VG_AUDIT_RECORD] = {0}, verify[VG_AUDIT_RECORD];
-  put(b,VG_AUDIT_MAGIC); put(b+4,a->serial+1); put(b+8,a->boot);
-  put(b+12,e->ms); put(b+16,(uint32_t)e->value);
-  b[20] = (uint8_t)e->kind; b[21] = (uint8_t)e->category; b[22] = (uint8_t)e->source; b[23] = 1;
-  put(b+24,vg_crc32(b,24)); put(b+28,VG_AUDIT_COMMIT);
+  vg_audit_encode(b,a,e);
   uint32_t off = a->page*VG_AUDIT_PAGE + a->slot++*VG_AUDIT_RECORD;
   /* CRC+commit occupy the last doubleword. Never rewrite a used doubleword. */
   for (unsigned i = 0; i < sizeof(b); i += 8) {

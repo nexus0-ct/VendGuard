@@ -21,5 +21,6 @@ uint32_t vg_crc32(const uint8_t *p, size_t n);
 bool vg_audit_decode(const uint8_t bytes[VG_AUDIT_RECORD], event_t *event,
                      uint32_t *serial, uint32_t *boot);
 bool vg_audit_open(vg_audit_t *a, vg_nvm_t io);
+void vg_audit_encode(uint8_t b[VG_AUDIT_RECORD], const vg_audit_t *a, const event_t *e);
 bool vg_audit_append(vg_audit_t *a, const event_t *event);
 #endif

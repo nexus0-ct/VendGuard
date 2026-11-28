@@ -157,6 +157,9 @@ void board_tx_stats(uint32_t *timeouts, uint32_t *errors)
 void board_console_irq(void)
 {
   uint32_t flags = USART2->ISR;
+#ifdef VG_QP
+  extern void vend_tx_irq(void);vend_tx_irq();
+#endif
   if (flags & USART_ISR_RXNE_RXFNE) {
     char ch = (char)USART2->RDR;
     uint8_t next = (uint8_t)((console_head + 1U) % sizeof(console_rx));
@@ -182,6 +185,10 @@ bool board_console_timed(char *ch, uint32_t *us)
 void HAL_GPIO_EXTI_Rising_Callback(uint16_t pin)
 {
   if (pin != PIR_Pin) return;
+#ifdef VG_QP
+  extern void vend_pir_irq(void);
+  vend_pir_irq();
+#else
   uint8_t next = (uint8_t)((pir_in+1U)%16U);
   if (next == pir_out) { ++pir_dropped; return; }
   pir_edges[pir_in] = vg_now();
@@ -191,6 +198,7 @@ void HAL_GPIO_EXTI_Rising_Callback(uint16_t pin)
   pir_in = next;
 #ifdef VG_FREERTOS
   vg_customer_wake();
+#endif
 #endif
 }
 bool board_customer_event(uint32_t *us)
