@@ -1,0 +1,118 @@
+{
+  "date": "2026-11-13",
+  "board": "Nucleo-C031C6",
+  "files": [
+    {
+      "version": "lab3",
+      "scenario": "S1",
+      "elf_sha256": "b6681b1a211dcd06cc175925fb4d651db004903671e63df4c761d41684c46ca0",
+      "file": "lab3/S1/capture.vcd.gz",
+      "raw_sha256": "b4c25969cfa3876cf3a1c1c3bca25128530c0e0808366dceaa3a7361ebe702ac"
+    },
+    {
+      "version": "lab3",
+      "scenario": "S1",
+      "elf_sha256": "b6681b1a211dcd06cc175925fb4d651db004903671e63df4c761d41684c46ca0",
+      "file": "lab3/S1/uart.log.gz",
+      "raw_sha256": "21ef931729e0adb8713ae0f23e4307108b8be0108bc32ec2a08af7554b42a9c6"
+    },
+    {
+      "version": "lab3",
+      "scenario": "S3-A",
+      "elf_sha256": "b6681b1a211dcd06cc175925fb4d651db004903671e63df4c761d41684c46ca0",
+      "file": "lab3/S3-A/capture.vcd.gz",
+      "raw_sha256": "ef9b377bc6573b357d39c7091dabc828e02c9a75cab7991fdc733828f72fc457"
+    },
+    {
+      "version": "lab3",
+      "scenario": "S3-A",
+      "elf_sha256": "b6681b1a211dcd06cc175925fb4d651db004903671e63df4c761d41684c46ca0",
+      "file": "lab3/S3-A/uart.log.gz",
+      "raw_sha256": "98a3efcf3081e27b404052623ee210754c48b3712a55093d8791576e7f88967b"
+    },
+    {
+      "version": "lab3",
+      "scenario": "S3-B",
+      "elf_sha256": "b6681b1a211dcd06cc175925fb4d651db004903671e63df4c761d41684c46ca0",
+      "file": "lab3/S3-B/capture.vcd.gz",
+      "raw_sha256": "f523c0d982696a53134ae45980fb36cffe352f16f0dfdefd7445c504e2182657"
+    },
+    {
+      "version": "lab3",
+      "scenario": "S3-B",
+      "elf_sha256": "b6681b1a211dcd06cc175925fb4d651db004903671e63df4c761d41684c46ca0",
+      "file": "lab3/S3-B/uart.log.gz",
+      "raw_sha256": "8162baea614bbfddbf75d7be210ddcfd1f47f5553834f8e887b074e366828e81"
+    },
+    {
+      "version": "lab3",
+      "scenario": "S3-LDR",
+      "elf_sha256": "b6681b1a211dcd06cc175925fb4d651db004903671e63df4c761d41684c46ca0",
+      "file": "lab3/S3-LDR/capture.vcd.gz",
+      "raw_sha256": "6899c5af0bb249cd8aa239101a64a9006fde601d495a17bd46891866cf59155d"
+    },
+    {
+      "version": "lab3",
+      "scenario": "S3-LDR",
+      "elf_sha256": "b6681b1a211dcd06cc175925fb4d651db004903671e63df4c761d41684c46ca0",
+      "file": "lab3/S3-LDR/uart.log.gz",
+      "raw_sha256": "252335a1edf8e6a4dbfd328a5f19ad799876d2f4617070a37be20213f8ba7d28"
+    },
+    {
+      "version": "lab4",
+      "scenario": "S1",
+      "elf_sha256": "140512a6a13ad10f3e883d48d0d23f7ccc51bd055ec9bc6a9c2a6c187539d130",
+      "file": "lab4/S1/capture.vcd.gz",
+      "raw_sha256": "8822ed238609cb349427df453bb6c9037fb2520ddff441be8e3c2cddce6c8cdd"
+    },
+    {
+      "version": "lab4",
+      "scenario": "S1",
+      "elf_sha256": "140512a6a13ad10f3e883d48d0d23f7ccc51bd055ec9bc6a9c2a6c187539d130",
+      "file": "lab4/S1/uart.log.gz",
+      "raw_sha256": "ad83c0bd0089d59a6fcd978e714be018ec980d804aa0236d72f00aa11a4dc05d"
+    },
+    {
+      "version": "lab4",
+      "scenario": "S3-A",
+      "elf_sha256": "140512a6a13ad10f3e883d48d0d23f7ccc51bd055ec9bc6a9c2a6c187539d130",
+      "file": "lab4/S3-A/capture.vcd.gz",
+      "raw_sha256": "28deb155c8175826889122b7be0e735848887c11e6c50ffd0659a91650cc51d3"
+    },
+    {
+      "version": "lab4",
+      "scenario": "S3-A",
+      "elf_sha256": "140512a6a13ad10f3e883d48d0d23f7ccc51bd055ec9bc6a9c2a6c187539d130",
+      "file": "lab4/S3-A/uart.log.gz",
+      "raw_sha256": "09f8310f83264072d2a9de07fe547016aa6ce1e92674e2b0c3f434294909e71e"
+    },
+    {
+      "version": "lab4",
+      "scenario": "S3-B",
+      "elf_sha256": "140512a6a13ad10f3e883d48d0d23f7ccc51bd055ec9bc6a9c2a6c187539d130",
+      "file": "lab4/S3-B/capture.vcd.gz",
+      "raw_sha256": "6a84a09ef70253bbbb1a3bbf0ddb66df7cd5ffe33c9cf89b534a091f117020f2"
+    },
+    {
+      "version": "lab4",
+      "scenario": "S3-B",
+      "elf_sha256": "140512a6a13ad10f3e883d48d0d23f7ccc51bd055ec9bc6a9c2a6c187539d130",
+      "file": "lab4/S3-B/uart.log.gz",
+      "raw_sha256": "ed8a76e217522b8ebabad8a89803ad32847603da599edbbf47a69cf8b9b94a7f"
+    },
+    {
+      "version": "lab4",
+      "scenario": "S3-LDR",
+      "elf_sha256": "140512a6a13ad10f3e883d48d0d23f7ccc51bd055ec9bc6a9c2a6c187539d130",
+      "file": "lab4/S3-LDR/capture.vcd.gz",
+      "raw_sha256": "489885ac6561127eeb9e62c8e427c59181659fc4bbc844631e3c00dac884143a"
+    },
+    {
+      "version": "lab4",
+      "scenario": "S3-LDR",
+      "elf_sha256": "140512a6a13ad10f3e883d48d0d23f7ccc51bd055ec9bc6a9c2a6c187539d130",
+      "file": "lab4/S3-LDR/uart.log.gz",
+      "raw_sha256": "1df674c6a9b824ae7042337a0eb71ec726e061efbb53a340df51d12759fae25c"
+    }
+  ]
+}

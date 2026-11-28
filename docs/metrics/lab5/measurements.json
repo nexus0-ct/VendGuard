@@ -1,0 +1,76 @@
+{
+  "commands": [
+    {
+      "cmd": "version",
+      "wire_completion_ms": 33.599475
+    },
+    {
+      "cmd": "status",
+      "wire_completion_ms": 79.948275
+    },
+    {
+      "cmd": "probe",
+      "wire_completion_ms": 50.9105
+    },
+    {
+      "cmd": "QSTAT",
+      "wire_completion_ms": 116.68625
+    },
+    {
+      "cmd": "TASKS",
+      "wire_completion_ms": 199.543
+    },
+    {
+      "cmd": "status",
+      "wire_completion_ms": 92.7549
+    },
+    {
+      "cmd": "status",
+      "wire_completion_ms": 92.24295
+    },
+    {
+      "cmd": "status",
+      "wire_completion_ms": 92.1302
+    }
+  ],
+  "wire_ms_range": [
+    33.599475,
+    199.543
+  ],
+  "pir_ns": [
+    10000000000
+  ],
+  "response_ns": [
+    10006620525
+  ],
+  "pir_pair_ms": [
+    6.620525
+  ],
+  "adc_rises": 535,
+  "mpu_rises": 11,
+  "tasks": [
+    "TASK name=Console priority=1 runtime_us=4000 total_us=6149000 free_min_bytes=576",
+    "TASK name=IDLE priority=0 runtime_us=0 total_us=6149000 free_min_bytes=304",
+    "TASK name=Audit priority=2 runtime_us=0 total_us=6149000 free_min_bytes=232",
+    "TASK name=Guard priority=3 runtime_us=2000 total_us=6149000 free_min_bytes=192",
+    "TASK name=Sensors priority=4 runtime_us=6141000 total_us=6149000 free_min_bytes=292"
+  ],
+  "qstat": [
+    "QSTAT name=Console peak=7 capacity=16 pending=1",
+    "QSTAT name=Audit peak=1 capacity=16 pending=0",
+    "QSTAT name=Guard peak=1 capacity=16 pending=0",
+    "QSTAT name=Sensors peak=1 capacity=16 pending=0",
+    "QSTAT pool_min=16 pool_free=24"
+  ],
+  "io_errors": 12,
+  "status": 4,
+  "events": [
+    "VG EVENT seq=1 ms=6 category=FAULT source=LDR_ADC event=ADC_FAILED value=0",
+    "VG EVENT seq=2 ms=22 category=INFO source=LDR_ADC event=ADC_RECOVERED value=2596",
+    "VG EVENT seq=3 ms=26 category=FAULT source=MPU6050 event=MPU_FAILED value=3",
+    "VG EVENT seq=4 ms=1002 category=INFO source=LDR_ADC event=LIGHT_READY value=2596",
+    "VG EVENT seq=5 ms=10002 category=INFO source=PIR event=CUSTOMER_DETECTED value=1"
+  ],
+  "first_boot_end_ms": 40.713630555555554,
+  "method": "Independent center-of-bit decoding. RX end LF to TX end DONE is wire completion, not start latency."
+}

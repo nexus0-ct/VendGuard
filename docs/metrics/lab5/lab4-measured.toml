@@ -1,0 +1,6 @@
+[wokwi]
+version = 1
+firmware = 'firmware/build-lab4/firmware.hex'
+elf = 'firmware/build-lab4/firmware.elf'
+rfc2217ServerPort = 48447
+vcdFile = 'docs/captures/lab4/live.vcd'

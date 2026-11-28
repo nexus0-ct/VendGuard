@@ -7,3 +7,6 @@ tests/coverage/
 *.gcov
 __pycache__/
 docs/captures/lab3/vendguard-current.vcd
+firmware/build-lab5/*
+!firmware/build-lab5/firmware.elf
+!firmware/build-lab5/firmware.hex

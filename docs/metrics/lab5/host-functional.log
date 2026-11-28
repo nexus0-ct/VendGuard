@@ -1,0 +1,194 @@
+tests/active/Posix/port.c:58: warning: "_GNU_SOURCE" redefined
+   58 |     #define _GNU_SOURCE
+      | 
+<command-line>: note: this is the location of the previous definition
+PASS HOST RTOS: real RTOS tasks complete independent IMU and ADC calibration
+PASS HOST RTOS: held-high customer creates one INFO and no alarm
+PASS HOST RTOS: service light opening is INFO
+PASS HOST RTOS: impact remains ALARM in service mode
+PASS HOST RTOS: PIR, impact and light conditions preserve all three independent events in guard
+PASS HOST RTOS: real audit module persists CRC-valid records through host NVM adapter
+PASS HOST RTOS: MPU NACK is one FAULT without a fabricated impact
+PASS HOST RTOS: PIR and ADC keep working during simultaneous MPU and writer faults
+PASS HOST RTOS: MPU recovers and recalibrates on the real RTOS scheduler
+PASS HOST RTOS: service combination retains all three events
+PASS HOST RTOS: RX gap discards damaged command through delimiter
+PASS HOST RTOS: first clean line after gap accepted
+PASS HOST RTOS: heartbeat and memory command
+PASS HOST RTOS: paced exports from both owners complete
+PASS HOST RTOS: pool diagnostics and bus reply
+PASS HOST RTOS: bus timeout and automatic recovery
+PASS HOST RTOS: writer failure is counted
+PASS HOST RTOS: finite audit queue exposes dropped records during a sustained storage fault
+PASS HOST RTOS: host kernel executed thousands of real context switches
+HOST ONLY: official POSIX port; all peripheral/NVM adapters were fake. No ARM timing or hardware claims.
+VG BOOT version=5 build=vg5-host mode=guard timer=TIM3_1MHz
+VG CHECK device=PIR result=READABLE level=0 t_us=339
+VG READY imu_hz=100 light_hz=50 log=64
+VG MEASURE start
+VG STORE available=1 valid=0 damaged=0 serial=0 boot=1
+VG EVENT seq=1 ms=982 category=INFO source=LDR_ADC event=LIGHT_READY value=3938
+VG EVENT seq=2 ms=1001 category=INFO source=MPU6050 event=BACKGROUND_READY value=100
+VG STATUS ms=2674 mode=guard pir=0 adc=3938 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=0 records=2 overwritten=0
+VG DONE op=status t_us=2674108
+VG MEASURE start
+MEM stack_used=0 stack_reserve=1024 heap_arena=0 heap_used=0 heap_free=0
+VG DONE op=memory t_us=2794326
+VG EVENT seq=3 ms=2854 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG DONE op=service t_us=2997529
+VG EVENT seq=4 ms=2997 category=INFO source=OPERATOR event=MODE_CHANGED value=1
+VG EVENT seq=5 ms=3463 category=INFO source=LDR_ADC event=SERVICE_ACCESS value=3430
+VG EVENT seq=6 ms=4181 category=ALARM source=MPU6050 event=IMPACT_ALARM value=638401
+VG DONE op=guard t_us=6116329
+VG EVENT seq=7 ms=6116 category=INFO source=OPERATOR event=MODE_CHANGED value=0
+VG EVENT seq=8 ms=6175 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=9 ms=6182 category=ALARM source=MPU6050 event=IMPACT_ALARM value=638401
+VG EVENT seq=10 ms=6582 category=ALARM source=LDR_ADC event=SERVICE_OPEN_SUSPECTED value=3430
+VG DONE op=mpu 69 t_us=7398390
+VG PROBE addr=0x69 id=0x00 result=NACK raw=000000000000 ax=0 ay=0 az=0
+VG EVENT seq=11 ms=7400 category=FAULT source=MPU6050 event=MPU_FAILED value=1
+VG PROBE addr=0x69 id=0x00 result=NACK raw=000000000000 ax=0 ay=0 az=0
+VG PROBE addr=0x69 id=0x00 result=NACK raw=000000000000 ax=0 ay=0 az=0
+VG EVENT seq=12 ms=9721 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG STORE available=0 valid=11 damaged=0 serial=11 boot=1
+VG EVENT seq=13 ms=9769 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=14 ms=9817 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=15 ms=9865 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=16 ms=9913 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=17 ms=9961 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=18 ms=10013 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=19 ms=10070 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=20 ms=10128 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=21 ms=10176 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=22 ms=10224 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=23 ms=10272 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=24 ms=10320 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=25 ms=10368 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG PROBE addr=0x69 id=0x00 result=NACK raw=000000000000 ax=0 ay=0 az=0
+VG EVENT seq=26 ms=10418 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=27 ms=10466 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=28 ms=10524 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=29 ms=10572 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=30 ms=10620 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=31 ms=10669 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=32 ms=10716 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=33 ms=10770 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=34 ms=10818 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=35 ms=10866 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=36 ms=10914 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=37 ms=10975 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=38 ms=11023 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=39 ms=11071 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=40 ms=11119 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=41 ms=11166 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=42 ms=11233 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=43 ms=11293 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG PROBE addr=0x69 id=0x00 result=NACK raw=000000000000 ax=0 ay=0 az=0
+VG PROBE addr=0x69 id=0x00 result=NACK raw=000000000000 ax=0 ay=0 az=0
+VG EVENT seq=44 ms=12942 category=ALARM source=LDR_ADC event=SERVICE_OPEN_SUSPECTED value=3432
+VG PROBE addr=0x69 id=0x00 result=NACK raw=000000000000 ax=0 ay=0 az=0
+VG DONE op=mpu 68 t_us=13647145
+VG EVENT seq=45 ms=13663 category=INFO source=MPU6050 event=MPU_RECOVERED value=0
+VG EVENT seq=46 ms=14652 category=INFO source=MPU6050 event=BACKGROUND_READY value=100
+VG STATUS ms=16300 mode=guard pir=0 adc=500 adc_ok=1 imu=OK ax=0 ay=0 az=1000 calibrated=1 light_ready=1 alarms=4 records=46 overwritten=0
+VG DONE op=status t_us=16300430
+VG DONE op=service t_us=17686397
+VG EVENT seq=47 ms=17686 category=INFO source=OPERATOR event=MODE_CHANGED value=1
+VG EVENT seq=48 ms=17951 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG EVENT seq=49 ms=17964 category=ALARM source=MPU6050 event=IMPACT_ALARM value=638401
+VG EVENT seq=50 ms=18383 category=INFO source=LDR_ADC event=SERVICE_ACCESS value=3482
+VG DONE op=guard t_us=19397404
+VG EVENT seq=51 ms=19397 category=INFO source=OPERATOR event=MODE_CHANGED value=0
+VG EVENT seq=52 ms=19397 category=ALARM source=LDR_ADC event=SERVICE_OPEN_SUSPECTED value=3488
+VG COMMAND result=DISCARDED reason=overflow_or_rx_gap
+VG DONE op=service t_us=19548407
+VG EVENT seq=53 ms=19548 category=INFO source=OPERATOR event=MODE_CHANGED value=1
+VG EVENT seq=54 ms=19548 category=INFO source=LDR_ADC event=SERVICE_ACCESS value=3488
+VG METRICS build=vg5-host elapsed_us=16872147 clock=TIM3_1MHz
+STAT name=command_latency n=10 min_us=0 avg_us=0 max_us=1
+STAT name=pir_latency n=35 min_us=25 max_us=238
+STAT name=mechanical n=1061 max_us=3094
+SCHED name=mechanical skipped=626 deadline_miss=1 jitter_min_us=-2506 jitter_max_us=6260979
+COUNTERS rx_dropped=1 rx_overrun=1 pir_dropped=0 audit_dropped=35 audit_failed=1 audit_queued=8 tx_errors=0
+MEM stack_used=0 stack_reserve=1024 heap_arena=0 heap_used=0 heap_free=0
+VG DONE op=memory t_us=19668348
+VG RECORD seq=1 ms=982 category=INFO source=LDR_ADC event=LIGHT_READY value=3938
+VG RECORD seq=2 ms=1001 category=INFO source=MPU6050 event=BACKGROUND_READY value=100
+VG RECORD seq=3 ms=2854 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=4 ms=2997 category=INFO source=OPERATOR event=MODE_CHANGED value=1
+VG RECORD seq=5 ms=3463 category=INFO source=LDR_ADC event=SERVICE_ACCESS value=3430
+VG RECORD seq=6 ms=4181 category=ALARM source=MPU6050 event=IMPACT_ALARM value=638401
+VG RECORD seq=7 ms=6116 category=INFO source=OPERATOR event=MODE_CHANGED value=0
+VG RECORD seq=8 ms=6175 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=9 ms=6182 category=ALARM source=MPU6050 event=IMPACT_ALARM value=638401
+VG RECORD seq=10 ms=6582 category=ALARM source=LDR_ADC event=SERVICE_OPEN_SUSPECTED value=3430
+VG RECORD seq=11 ms=7400 category=FAULT source=MPU6050 event=MPU_FAILED value=1
+VG RECORD seq=12 ms=9721 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=13 ms=9769 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=14 ms=9817 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=15 ms=9865 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=16 ms=9913 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=17 ms=9961 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=18 ms=10013 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=19 ms=10070 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=20 ms=10128 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=21 ms=10176 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=22 ms=10224 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=23 ms=10272 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=24 ms=10320 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=25 ms=10368 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=26 ms=10418 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=27 ms=10466 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=28 ms=10524 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=29 ms=10572 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=30 ms=10620 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=31 ms=10669 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=32 ms=10716 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=33 ms=10770 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=34 ms=10818 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=35 ms=10866 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=36 ms=10914 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=37 ms=10975 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=38 ms=11023 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=39 ms=11071 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=40 ms=11119 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=41 ms=11166 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=42 ms=11233 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=43 ms=11293 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=44 ms=12942 category=ALARM source=LDR_ADC event=SERVICE_OPEN_SUSPECTED value=3432
+VG RECORD seq=45 ms=13663 category=INFO source=MPU6050 event=MPU_RECOVERED value=0
+VG RECORD seq=46 ms=14652 category=INFO source=MPU6050 event=BACKGROUND_READY value=100
+VG RECORD seq=47 ms=17686 category=INFO source=OPERATOR event=MODE_CHANGED value=1
+VG RECORD seq=48 ms=17951 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG RECORD seq=49 ms=17964 category=ALARM source=MPU6050 event=IMPACT_ALARM value=638401
+VG RECORD seq=50 ms=18383 category=INFO source=LDR_ADC event=SERVICE_ACCESS value=3482
+VG RECORD seq=51 ms=19397 category=INFO source=OPERATOR event=MODE_CHANGED value=0
+VG RECORD seq=52 ms=19397 category=ALARM source=LDR_ADC event=SERVICE_OPEN_SUSPECTED value=3488
+VG RECORD seq=53 ms=19548 category=INFO source=OPERATOR event=MODE_CHANGED value=1
+VG RECORD seq=54 ms=19548 category=INFO source=LDR_ADC event=SERVICE_ACCESS value=3488
+VG DONE op=journal t_us=19843388
+VG DURABLE serial=1 boot=1 VG PERSISTED seq=1 ms=982 category=INFO source=LDR_ADC event=LIGHT_READY value=3938
+VG DURABLE serial=2 boot=1 VG PERSISTED seq=2 ms=1001 category=INFO source=MPU6050 event=BACKGROUND_READY value=100
+VG DURABLE serial=3 boot=1 VG PERSISTED seq=3 ms=2854 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG DURABLE serial=4 boot=1 VG PERSISTED seq=4 ms=2997 category=INFO source=OPERATOR event=MODE_CHANGED value=1
+VG DURABLE serial=5 boot=1 VG PERSISTED seq=5 ms=3463 category=INFO source=LDR_ADC event=SERVICE_ACCESS value=3430
+VG DURABLE serial=6 boot=1 VG PERSISTED seq=6 ms=4181 category=ALARM source=MPU6050 event=IMPACT_ALARM value=638401
+VG DURABLE serial=7 boot=1 VG PERSISTED seq=7 ms=6116 category=INFO source=OPERATOR event=MODE_CHANGED value=0
+VG DURABLE serial=8 boot=1 VG PERSISTED seq=8 ms=6175 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG DURABLE serial=9 boot=1 VG PERSISTED seq=9 ms=6182 category=ALARM source=MPU6050 event=IMPACT_ALARM value=638401
+VG DURABLE serial=10 boot=1 VG PERSISTED seq=10 ms=6582 category=ALARM source=LDR_ADC event=SERVICE_OPEN_SUSPECTED value=3430
+VG DURABLE serial=11 boot=1 VG PERSISTED seq=11 ms=7400 category=FAULT source=MPU6050 event=MPU_FAILED value=1
+VG DONE op=durable t_us=20224339
+QSTAT name=Console peak=3 capacity=16 pending=0
+QSTAT name=Audit peak=2 capacity=16 pending=0
+QSTAT name=Guard peak=2 capacity=16 pending=0
+QSTAT name=Sensors peak=2 capacity=16 pending=0
+QSTAT pool_min=19 pool_free=24
+VG DONE op=QSTAT t_us=20684317
+VG DONE op=STACK t_us=20744319
+VG PROBE addr=0x68 id=0x68 result=OK raw=000000004000 ax=0 ay=0 az=1000
+VG DONE op=probe t_us=20811280
+VG PROBE addr=0x68 id=0x68 result=TIMEOUT raw=000000000000 ax=0 ay=0 az=0
+VG EVENT seq=55 ms=20889 category=FAULT source=MPU6050 event=MPU_FAILED value=2
+VG EVENT seq=56 ms=21906 category=INFO source=MPU6050 event=MPU_RECOVERED value=0
+VG EVENT seq=57 ms=22894 category=INFO source=MPU6050 event=BACKGROUND_READY value=100

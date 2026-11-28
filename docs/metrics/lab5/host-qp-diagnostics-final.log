@@ -1,0 +1,37 @@
+RESULT mode=owner attempts=32 handled=32 pending_checks=0 pir_max_us=58 bus_starts=349 bus_call_max_us=7 flash_starts=136 medium_runs=0 rule_peak=2 store_peak=2 pool_min=20
+PASS diagnostic owner
+owner status=0
+RESULT mode=mutex attempts=32 handled=32 pending_checks=0 pir_max_us=150 bus_starts=344 bus_call_max_us=6028 flash_starts=136 medium_runs=0 rule_peak=3 store_peak=2 pool_min=18
+PASS diagnostic mutex
+mutex status=0
+RESULT mode=owner-inversion attempts=32 handled=32 pending_checks=0 pir_max_us=2277 bus_starts=341 bus_call_max_us=20 flash_starts=136 medium_runs=678 rule_peak=3 store_peak=2 pool_min=20
+PASS diagnostic owner-inversion
+owner-inversion status=0
+RESULT mode=mutex-inversion attempts=32 handled=32 pending_checks=0 pir_max_us=2272 bus_starts=344 bus_call_max_us=6002 flash_starts=136 medium_runs=692 rule_peak=3 store_peak=2 pool_min=19
+PASS diagnostic mutex-inversion
+mutex-inversion status=0
+RESULT mode=blocking-flash attempts=32 handled=32 pending_checks=0 pir_max_us=100 bus_starts=343 bus_call_max_us=17 flash_starts=136 medium_runs=0 rule_peak=3 store_peak=2 pool_min=19
+PASS diagnostic blocking-flash
+blocking-flash status=0
+RESULT mode=blocking-bus attempts=32 handled=32 pending_checks=0 pir_max_us=536 bus_starts=328 bus_call_max_us=15074 flash_starts=136 medium_runs=0 rule_peak=3 store_peak=2 pool_min=19
+PASS diagnostic blocking-bus
+blocking-bus status=0
+RESULT mode=long-rtc attempts=32 handled=32 pending_checks=0 pir_max_us=28041 bus_starts=365 bus_call_max_us=3 flash_starts=136 medium_runs=0 rule_peak=6 store_peak=3 pool_min=16
+PASS diagnostic long-rtc
+long-rtc status=0
+starvation high_busy_us=1500000 tick_delta=714 heartbeat_before=1 after_busy=1 after_release=4
+PASS diagnostic starvation
+starvation status=0
+queue burst=50 accepted=15 declined=35
+PASS diagnostic queue-margin
+queue-margin status=0
+HOST ASSERT qf_port:630
+Aborted
+queue-contract status=134
+PASS pool capacity=1 outstanding=1 next_from_isr=NULL min_free=0 free_after_gc=1
+pool-margin status=0
+HOST ASSERT qf_dyn:630
+Aborted
+pool-contract status=134
+PASS diagnostic late-row
+late-row status=0

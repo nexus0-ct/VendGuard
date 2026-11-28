@@ -1,0 +1,1 @@
+{"name":"VendGuard deterministic inputs","author":"VendGuard","pins":["VCC","GND","SCL","SDA","PIR","AO","DO"],"controls":[{"id":"profile","label":"0 idle, 1 nominal, 2 stress, 3 light, 4 impact, 5 SDA fault","type":"range","min":0,"max":5,"step":1},{"id":"delayReady","label":"NACK for first 3 s","type":"range","min":0,"max":1,"step":1}]}

@@ -1,0 +1,10 @@
+[wokwi]
+version=1
+firmware="../../../../firmware/build-lab5/firmware.hex"
+elf="../../../../firmware/build-lab5/firmware.elf"
+rfc2217ServerPort=48447
+vcdFile="../../../../local/demo/startup.vcd"
+
+[[chip]]
+name="stimulus"
+binary="stimulus.chip.wasm"

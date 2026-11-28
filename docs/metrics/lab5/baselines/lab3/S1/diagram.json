@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "author": "Шостак Богдан",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-st-nucleo-c031c6",
+      "id": "nucleo",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "sclPull",
+      "top": -80,
+      "left": 220,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "sdaPull",
+      "top": -30,
+      "left": 220,
+      "attrs": {
+        "value": "4700"
+      }
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "capture",
+      "top": -160,
+      "left": -230,
+      "attrs": {
+        "bufferSize": "30000000",
+        "channelNames": "UART_TX,UART_RX,PIR,ADC_SAMPLE,MPU_TASK,AUDIT_TASK,CUSTOMER_RESPONSE,LDR_DO",
+        "filename": "vendguard-lab3"
+      }
+    },
+    {
+      "type": "chip-stimulus",
+      "id": "stim",
+      "top": 200,
+      "left": 350,
+      "attrs": {
+        "profile": "0",
+        "delayReady": "0"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "$serialMonitor:TX",
+      "nucleo:PA3",
+      "",
+      []
+    ],
+    [
+      "$serialMonitor:RX",
+      "nucleo:PA2",
+      "",
+      []
+    ],
+    [
+      "stim:VCC",
+      "nucleo:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "stim:GND",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "stim:SCL",
+      "nucleo:PB8",
+      "orange",
+      []
+    ],
+    [
+      "stim:SDA",
+      "nucleo:PB9",
+      "green",
+      []
+    ],
+    [
+      "sclPull:1",
+      "nucleo:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "sclPull:2",
+      "nucleo:PB8",
+      "orange",
+      []
+    ],
+    [
+      "sdaPull:1",
+      "nucleo:3V3.1",
+      "red",
+      []
+    ],
+    [
+      "sdaPull:2",
+      "nucleo:PB9",
+      "green",
+      []
+    ],
+    [
+      "stim:AO",
+      "nucleo:PA0",
+      "blue",
+      []
+    ],
+    [
+      "stim:PIR",
+      "nucleo:PA10",
+      "purple",
+      []
+    ],
+    [
+      "capture:GND",
+      "nucleo:GND.1",
+      "black",
+      []
+    ],
+    [
+      "capture:D0",
+      "nucleo:PA2",
+      "gray",
+      []
+    ],
+    [
+      "capture:D1",
+      "nucleo:PA3",
+      "gray",
+      []
+    ],
+    [
+      "capture:D2",
+      "nucleo:PA10",
+      "gray",
+      []
+    ],
+    [
+      "capture:D3",
+      "nucleo:PA4",
+      "gray",
+      []
+    ],
+    [
+      "capture:D4",
+      "nucleo:PA6",
+      "gray",
+      []
+    ],
+    [
+      "capture:D5",
+      "nucleo:PA7",
+      "gray",
+      []
+    ],
+    [
+      "capture:D6",
+      "nucleo:PA8",
+      "gray",
+      []
+    ],
+    [
+      "capture:D7",
+      "stim:DO",
+      "gray",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

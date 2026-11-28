@@ -1,0 +1,46 @@
+VG BOOT version=5 build=vg5-61787494d6b35439 mode=guard timer=TIM3_1MHz
+VG CHECK device=PIR result=READABLE level=0 t_us=20283
+VG READY imu_hz=100 light_hz=50 log=64
+VG MEASURE start
+VG EVENT seq=1 ms=6 category=FAULT source=LDR_ADC event=ADC_FAILED value=0
+VG STORE available=1 valid=0 damaged=128 serial=0 boot=1
+VG STORE available=0 valid=0 damaged=128 serial=0 boot=1
+VG EVENT seq=2 ms=22 category=INFO source=LDR_ADC event=ADC_RECOVERED value=2596
+VG PROBE addr=0x68 id=0x68 result=IO_ERROR raw=000000000000 ax=0 ay=0 az=0
+VG EVENT seq=3 ms=26 category=FAULT source=MPU6050 event=MPU_FAILED value=3
+VG EVENT seq=4 ms=1002 category=INFO source=LDR_ADC event=LIGHT_READY value=2596
+VG PROBE addr=0x68 id=0x68 result=IO_ERROR raw=000000000000 ax=0 ay=0 az=0
+VG VERSION build=vg5-61787494d6b35439
+VG DONE op=version t_us=1998413
+VG PROBE addr=0x68 id=0x68 result=IO_ERROR raw=000000000000 ax=0 ay=0 az=0
+VG STATUS ms=3040 mode=guard pir=0 adc=2596 adc_ok=1 imu=IO_ERROR ax=0 ay=0 az=0 calibrated=0 light_ready=1 alarms=0 records=4 overwritten=0
+VG DONE op=status t_us=3048308
+VG PROBE addr=0x68 id=0x68 result=IO_ERROR raw=000000000000 ax=0 ay=0 az=0
+VG PROBE addr=0x68 id=0x68 result=IO_ERROR raw=000000000000 ax=0 ay=0 az=0
+VG DONE op=probe t_us=4095211
+VG PROBE addr=0x68 id=0x68 result=IO_ERROR raw=000000000000 ax=0 ay=0 az=0
+QSTAT name=Console peak=7 capacity=16 pending=1
+QSTAT name=Audit peak=1 capacity=16 pending=0
+QSTAT name=Guard peak=1 capacity=16 pending=0
+QSTAT name=Sensors peak=1 capacity=16 pending=0
+QSTAT pool_min=16 pool_free=24
+VG DONE op=QSTAT t_us=5132308
+VG PROBE addr=0x68 id=0x68 result=IO_ERROR raw=000000000000 ax=0 ay=0 az=0
+TASK name=Console priority=1 runtime_us=4000 total_us=6149000 free_min_bytes=576
+TASK name=IDLE priority=0 runtime_us=0 total_us=6149000 free_min_bytes=304
+TASK name=Audit priority=2 runtime_us=0 total_us=6149000 free_min_bytes=232
+TASK name=Guard priority=3 runtime_us=2000 total_us=6149000 free_min_bytes=192
+TASK name=Sensors priority=4 runtime_us=6141000 total_us=6149000 free_min_bytes=292
+VG DONE op=TASKS t_us=6172121
+VG PROBE addr=0x68 id=0x68 result=IO_ERROR raw=000000000000 ax=0 ay=0 az=0
+VG STATUS ms=7163 mode=guard pir=0 adc=2596 adc_ok=1 imu=IO_ERROR ax=0 ay=0 az=0 calibrated=0 light_ready=1 alarms=0 records=4 overwritten=0
+VG DONE op=status t_us=7171089
+VG PROBE addr=0x68 id=0x68 result=IO_ERROR raw=000000000000 ax=0 ay=0 az=0
+VG STATUS ms=8163 mode=guard pir=0 adc=2596 adc_ok=1 imu=IO_ERROR ax=0 ay=0 az=0 calibrated=0 light_ready=1 alarms=0 records=4 overwritten=0
+VG DONE op=status t_us=8170232
+VG PROBE addr=0x68 id=0x68 result=IO_ERROR raw=000000000000 ax=0 ay=0 az=0
+VG STATUS ms=9203 mode=guard pir=0 adc=2596 adc_ok=1 imu=IO_ERROR ax=0 ay=0 az=0 calibrated=0 light_ready=1 alarms=0 records=4 overwritten=0
+VG DONE op=status t_us=9210216
+VG PROBE addr=0x68 id=0x68 result=IO_ERROR raw=000000000000 ax=0 ay=0 az=0
+VG EVENT seq=5 ms=10002 category=INFO source=PIR event=CUSTOMER_DETECTED value=1
+VG PROBE addr=0x68 id=0x68 result=IO_ERROR raw=000000000000 ax=0 ay=0 az=0
